@@ -641,5 +641,12 @@
     "scanned": 24,
     "completed": 18,
     "newsSignals": 18
+  },
+  {
+    "at": "2026-11-29T03:34:58Z",
+    "status": "ok",
+    "scanned": 24,
+    "completed": 24,
+    "newsSignals": 22
   }
 ]

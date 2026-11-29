@@ -1,10 +1,10 @@
 {
   "schema": "snowball.ai_discovery.v1",
-  "generatedAt": "2026-11-28T18:01:27Z",
-  "status": "partial",
+  "generatedAt": "2026-11-29T03:34:58Z",
+  "status": "ok",
   "scanned": 24,
-  "completed": 18,
-  "newsSignalCount": 18,
+  "completed": 24,
+  "newsSignalCount": 22,
   "scope": "curated_public_news_seeds_KR_US",
   "officialChecked": 0,
   "officialNotConfigured": 24,
@@ -39,15 +39,45 @@
       "name": "SK하이닉스",
       "market": "KR",
       "theme": "AI·HBM",
-      "searchStatus": "error",
-      "received": 0,
-      "matches": 0,
-      "stage": "unavailable",
-      "evidence": [],
-      "error": "HTTPError",
+      "searchStatus": "ok",
+      "received": 45,
+      "matches": 5,
+      "stage": "news_signal",
+      "evidence": [
+        {
+          "title": "SK하이닉스, 2026년 3분기 경영실적 발표 - SK hynix",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RbWFPRmUyMjltVDdGN0JoYnVham1kVHJuLWY0NmxVYUxMckNGWTl3NUdDcFlma1k1RTBwZmFZNWVPb25oQWpPR09BRkFxMEM1a0NzYlhwR3hmcFFCdGFoallB?oc=5",
+          "date": "2026-10-28",
+          "publisher": "SK hynix"
+        },
+        {
+          "title": "SK하이닉스, '파격적 성과급' 기대감 속 하반기 생산직 채용 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vdGd0a2hvcUc3TFl1SUlOVExDa3NnQUVkaUQ3WE41MjlPLThmSnBxU1NmLVc5RkY2OU4wbl9vZEZkS21BV1JRNGxYQmQxS2Y1LV9nRW9aaVJoSzjSAWBBVV95cUxPQy1lUlk1RDh5aW1tQktCQ09Ed1NjSnM2ZXZWWWJXWW9Id01nQm9BN3htb0hJWVRUR0l4X2xMb3MwS2tkOEVibEw0SG9rbVBWaU4xMUJXUkNrUnhIckpkcWI?oc=5",
+          "date": "2026-11-11",
+          "publisher": "연합뉴스"
+        },
+        {
+          "title": "\"SK하이닉스, 3분기 영업익 80조 '깜짝 실적'…목표가↑\"-메리츠 - 한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80UzRVZmRBMDItcXlRemt0N1h0d3doTFgtajFOeHFBVlQzSEFBV3JPdmxDeFJ0dHhIYVpjWnhvanJnYkNjekxIOU1ubmhfMUFjWWZ5LXp1N3U2Zw?oc=5",
+          "date": "2026-10-12",
+          "publisher": "한국경제"
+        },
+        {
+          "title": "삼성전자·SK하이닉스 메모리 장기계약 확대…마이크론 공시가 짚은 재고 위험 - 글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTB0V0RSbFBXOG5raHcxZDR1N3QyQngxaXZpNkN2SV9mR3NRcjQyZmVFRmVOWEdNNERRRzBKQmpKUjRWZFR3NVpzUGhTV2hZSjRvNEtaUU82dFN3T0VTZlkyVUF3WTc4cUFheENaaVBKUlEtcjFHb2llLWRORkNRb3VuTWFNdVhl?oc=5",
+          "date": "2026-11-27",
+          "publisher": "글로벌이코노믹"
+        },
+        {
+          "title": "삼성전자·SK하이닉스 장기공급계약 '물음표'…장부에 받은 돈이 없다 - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NT1hlbmtET1VLb3pxMUtHZ0xUR0VZNjZsajFSSGFJTnFkZ05YMGlJQ2V1Q3RGTHFBX2ZGRGNSUDZQd1U5WW5oTXBaeVQ3bjR3Mnh5U25ET3NSbFh2SzRyLXZGNG9QSnYzT1ktdWctLXU?oc=5",
+          "date": "2026-11-26",
+          "publisher": "연합인포맥스"
+        }
+      ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -84,6 +114,12 @@
           "publisher": "시사저널e"
         },
         {
+          "title": "“삼성그룹 환영”…15년 전 ‘특허 악연’ 털어낸 한미반도체 - 한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiekhCRkwwb0c4U2tXdzNVTG9DbU1PSVhZeVVhZ1VGWTJLWVZlY2FuTi1ENm5sdkszLWJ1aVZVOEFnTEo1NjR4LU10LXZzeUZ3RzFZRmx2Q25wQnhxSXlfdjc4UjhLT0NfZ2c?oc=5",
+          "date": "2026-10-07",
+          "publisher": "한겨레"
+        },
+        {
           "title": "한미반도체, 세미콘 웨스트 출격… HBM4 본더·2.5D 패키징 장비로 美 정조준 - 디지털데일리",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oNHd2ZE4wcVVFU2YtcUp6STFOOHpsZnVibnB3SnF1QzdfR2szMEY0aFVWSldCOXBYdzktOG1vblNXanV3WjRqTlhwUGQzdUI1N0RadFhjNV9vSUxpdkwxaTNR?oc=5",
           "date": "2026-10-14",
@@ -94,17 +130,11 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZbDlRNlg0dktEQmxYMHpfajBYU1hUZFRYS2hFalFFTENXS1p1QzF6RlFWdW5LWnZGbGJmTzNZSmpHVmVLRTh5a1FtcTk5M1paUGdzV1dVRUJoTlM0QUdSUlNSRjJCWWFuYkFzTQ?oc=5",
           "date": "2026-09-26",
           "publisher": "비즈워치"
-        },
-        {
-          "title": "“삼성그룹 환영”…15년 전 ‘특허 악연’ 털어낸 한미반도체 - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiekhCRkwwb0c4U2tXdzNVTG9DbU1PSVhZeVVhZ1VGWTJLWVZlY2FuTi1ENm5sdkszLWJ1aVZVOEFnTEo1NjR4LU10LXZzeUZ3RzFZRmx2Q25wQnhxSXlfdjc4UjhLT0NfZ2c?oc=5",
-          "date": "2026-10-07",
-          "publisher": "한겨레"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -125,7 +155,7 @@
       "theme": "유리기판·첨단소재",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 22,
+      "matches": 18,
       "stage": "news_signal",
       "evidence": [
         {
@@ -161,7 +191,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -192,9 +222,9 @@
           "publisher": "매일경제 마켓"
         },
         {
-          "title": "원자로 실물 제작 나선 두산에너빌리티…뉴스케일은 대형 계약 전 숨고르기 - 글로벌이코노믹",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGVpQU1xc0hpTG9jZEFZTGFHY3JUeHc1aTdOZEROMW1oX1B1LWEySDBNTXg1RF9wVlpfSzAxNjc5N2hQWks5eGFET3V3YVZjbV9SblBQakE0c3M4Y2paejJuLTVoQ25UVGJpRjNQTnBTblIyc0ZSeDN5SkdVelhKbDJPc25TYUU?oc=5",
-          "date": "2026-11-07",
+          "title": "기후 위기 탈출구 찾는 인도네시아, 두산에너빌리티 창원 원전 주기기 공장 직접 살폈다 - 글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY25QSkxCbnRNbTViR2VuYjN4RG5CRFl3RHRkUnMweWwwaUpiR3pOWEpWZDM0Xy1JWFdidWtIRlNlV2ZXX3l2VlF0WGtyMjdTY01EQ05COEJtVGRVaFNhOEtDSml2dkV1ZjJ5aFFkNVhJWWh3elhtS3lfNExSQXNtbTQ2ZkI3aVk2?oc=5",
+          "date": "2026-11-09",
           "publisher": "글로벌이코노믹"
         },
         {
@@ -218,7 +248,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -239,7 +269,7 @@
       "theme": "전력망",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 13,
+      "matches": 14,
       "stage": "news_signal",
       "evidence": [
         {
@@ -275,7 +305,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -294,15 +324,45 @@
       "name": "효성중공업",
       "market": "KR",
       "theme": "전력기기",
-      "searchStatus": "error",
-      "received": 0,
-      "matches": 0,
-      "stage": "unavailable",
-      "evidence": [],
-      "error": "HTTPError",
+      "searchStatus": "ok",
+      "received": 45,
+      "matches": 21,
+      "stage": "news_signal",
+      "evidence": [
+        {
+          "title": "효성중공업, 3분기 실적 눈높이 하향에 6%대 약세 - 한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNmpXbG5kSUcxT01VMkpFZ1llVmF0SU9BUHJjV2hOWlFjYWhXTXFWdlVmdjFsVnBIZEN2SUpROEFBdUc5XzU5UndRT3Q0MU84MnREQjhaX1JCUQ?oc=5",
+          "date": "2026-10-12",
+          "publisher": "한국경제"
+        },
+        {
+          "title": "효성중공업 사무직노조 파업 앞두고 협상 재개하나, 쟁점은 '생산직과 복지 차등' '성과급 인상' - 비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50cGNnOWpaUDlnRHBWczQtU0xkSmxtS0N3MmdFYXY4Z0JzUWxmSmJuSEFGRERNVk9ydDFmNlRyaFpHRXNwVFFhUmlCa1ZGRFRSeEJNRUFoTVVJSDl0RnYxMTA1eGpaalRLQlVaNXpXN3djeXM?oc=5",
+          "date": "2026-11-11",
+          "publisher": "비즈니스포스트"
+        },
+        {
+          "title": "효성중공업, 미국 빅테크와 3천865억원 변압기 공급 계약 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pZG5qWmY1UnFMenVSazFveHozZlVCbXNfY0JzSUlqeWF6ZmdTWE00WWNLSkpGaE9pYm5COFI0aFZoMXVhakVFX24zTWw5MzR2Tlg1cGQwYmhlaEnSAWBBVV95cUxPQnZhcGV4NU9lVW1NQVZrZzVtcXJTZ1ZIZlgzN3V1M2Jfa29NUjc0X2xyNU40SVVrMXQ0Q0U0Q3VsRWl2YzZ3Tk9wYkZBQ29ra2dVWU5fN29LdDRDR3duR0E?oc=5",
+          "date": "2026-09-15",
+          "publisher": "연합뉴스"
+        },
+        {
+          "title": "\"흔들리지 마세요, 400만닉스 갑니다\"…\"효성중공업, 실적 하회에도 중장기 이익성장 의심할 여지 없다\" [株토피아] - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NWGtuM3l4a1AzN1VSdnlZbDN4enBsb21jTlpkVFlyWk85a1ZzcmxQQjdyOWNxdFNKMkJQZVNLa281UTFnNmxfbzJTczdTRFRnRElnZzVaRnJwUQ?oc=5",
+          "date": "2026-10-07",
+          "publisher": "파이낸셜뉴스"
+        },
+        {
+          "title": "\"효성중공업, 3분기 실적 기대치 밑돌 전망…목표가↓\"-대신 - 한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15OW5HakZqZ0RHdzlJNHo0Z3JQNjlsaC0wVFRzMkxEU2ZBUjBTdGNsLU5ubW0tMTFucElEejE2WDd6c0F2a2Jhc2JKMnhxWDhWYWgxUVBUdEJsdw?oc=5",
+          "date": "2026-10-08",
+          "publisher": "한국경제"
+        }
+      ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -323,7 +383,7 @@
       "theme": "로봇",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 28,
+      "matches": 22,
       "stage": "news_signal",
       "evidence": [
         {
@@ -333,33 +393,33 @@
           "publisher": "연합인포맥스"
         },
         {
-          "title": "[K-피지컬AI] ①삼성 품에 안긴 레인보우로보틱스…로봇 사업 역할 어디까지 - 스마트투데이",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43Qi1icGpXc2JadFBjempmWWxDdGtHTUJQVllILXFRM0NUdVpac2o1aWp3eWhsU1I5VDVSZmtxWW5aWWdRMjBxTVQ5Wk9yS0hsMzBKWWI3MG90YS15aHcw?oc=5",
-          "date": "2026-10-01",
-          "publisher": "스마트투데이"
+          "title": "유진투자 \"레인보우로보틱스 성장 궤도, 삼성전자와 휴머노이드 협력이 핵심\" - 비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqTEVyZVNsdGg3ZFEwNEoteFJZN2VDX1Y2TmJRUU9oX00yVm1aY3F3S3dvaFJnb1BQWkhvODBQMnd1dTYwUS1BRDVLTWlfSmhrVF9QN3R3aVdWS3R5MG9naGRad3FHYXVtNk9ER2NnY2hTTU0?oc=5",
+          "date": "2026-11-23",
+          "publisher": "비즈니스포스트"
         },
         {
-          "title": "레인보우로보틱스, 협동로봇 넘어 휴머노이드…상반기 매출비 40% 돌파 - 녹색경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRVFwbEl0UmlLMEZhN0NqN0NnUkV2bG9hYkR4aHpqLWk5TTQ1aDcyMDlWZklPNDNDbjYyQjBHNjRfSmRFNWdyY1RUQ2RSWURuSFI0MTJDOG1oc2NxNi1xZmJYQW1xaDZT?oc=5",
-          "date": "2026-08-31",
-          "publisher": "녹색경제신문"
+          "title": "레인보우로보틱스, 삼성전자 협력에 성장 본격화…로봇 양산 기대감↑ - 프라임경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sV3EtdW85NTA3VVcwWlpFWVJvTEJXUEMzWlktOTBhNWlOOXgyWlRYVy1VUTdKYkdvdkM1R045U1U4VEdUZXViSzk0MUNJRzBUMC1nVXNyNDdmbGM1bmNnRGFtMkNqMWlINmV6TQ?oc=5",
+          "date": "2026-11-22",
+          "publisher": "프라임경제"
         },
         {
-          "title": "삼성 레인보우로보틱스, 美 대형 SI와 맞손…북미 협동로봇 시장 제패 시동 - 더구루",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpTjlMVWRUcGFLVUNzeVY1SzJQcDlvY0lSQXM1MnM0RnFrN1BxMTNRbk9Na2k1TzMyZlRtMVpHSV9LOVZrZ2F2bldoZlFSakwzMUJYSEI2VWRiLXRsaU9RWU5qaw?oc=5",
-          "date": "2026-09-23",
-          "publisher": "더구루"
+          "title": "[2026 로보월드] 레인보우로보틱스, 1m 단상 성큼 오르는 사족보행 로봇 RBQ - 로봇신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwN2pUTVA3WFFYVWFzamRnY3VJTXJmbTVDOGxHVmlocVAyRmFadnUycmtmRjQwTHhicE03bkRwdUNJeXZuXzRMcjdWbUxyQ1BieHVobHJkeVJPNHVqci1yTENsOFpxSlg1UUFOYg?oc=5",
+          "date": "2026-11-07",
+          "publisher": "로봇신문"
         },
         {
-          "title": "레인보우로보틱스와 로봇 공동개발 나선 SFA - 한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PWHNkbEtXbDJhcW10eUlxVFNuQXlLN3dmZ0piVXl4SFVTYXdGM1VMYkNmR2xDY0FIdzZmZ2ZpUXNHdzZjWkpyakVWd2JEZXI3SkZjdmJOUFVydw?oc=5",
-          "date": "2026-09-30",
-          "publisher": "한국경제"
+          "title": "[특징주] 레인보우로보틱스, 엔비디아 호실적·로봇 투자 기대에 19%대 급등 - 아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SdVk3eEhIT3BMSlhtY2VvbG12aUFkTkFlUmpXbkFoV0NnUDJSaUZfLVpfRC1fbnc3S2FuUnA5ZTB0dHNtV2UtRHJwRUw2RXo4OGsyTjhiQ3pYUdIBWEFVX3lxTE5YbHJkdjJBeDNQdk9OeWFrR0lFMmxVczBUX2xDdnpaOXB5dUFXTTlSRnFRUW1NMXM1OG1rTW1VcEFsYV9rdXh2R290eFpZcVlpeGU4bWJtRkk?oc=5",
+          "date": "2026-11-18",
+          "publisher": "아주경제"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -380,7 +440,7 @@
       "theme": "방산",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 21,
+      "matches": 20,
       "stage": "news_signal",
       "evidence": [
         {
@@ -416,7 +476,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -435,15 +495,45 @@
       "name": "한화에어로스페이스",
       "market": "KR",
       "theme": "방산·우주",
-      "searchStatus": "error",
-      "received": 0,
-      "matches": 0,
-      "stage": "unavailable",
-      "evidence": [],
-      "error": "HTTPError",
+      "searchStatus": "ok",
+      "received": 45,
+      "matches": 15,
+      "stage": "news_signal",
+      "evidence": [
+        {
+          "title": "한화에어로스페이스, 유도미사일 ‘천무’ 폴란드 공장 착공…“방산 협력 확대 이정표” - 동아일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0ZNeWkwMndhdGFQLUZJbC03QWJPWHE4Mlo4Y1lQNElmT3BkY1JQbWRnemlpRGJHUi1wNnNIVVY3SUV4bk50QlkxZElSMnVQV0ptcUREZWM5U0RkQVJwU2NXU0tfOGdabmNiWHVoRDNsWEJtWjhTSHZZdnR4RHlOaERzSXJ1UTZ5QnRZWWVB0gFmQVVfeXFMT1plb1dBUm9nNk9idy14OGF0NExNWE1kTDllSHJDU1dLcVg1RDM3UXJlVmgwS2VLNEtqQTZ4S2VYQXo4WkZUSTJLTDY5ZjJaalFHNF92VV92M0lQRFpSUkF2dmNMTkJR?oc=5",
+          "date": "2026-11-05",
+          "publisher": "동아일보"
+        },
+        {
+          "title": "천무, 지상 넘어 바다로…한화에어로스페이스, 美 해양방산 시장 공략 - 뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EY1QtX3Fzcy1nY1BJU2lNdktfemxldVJYRGFDTWNvbXFucHZScEJ4WkEtVmVoSXpUZGRLMzg1YzZHZlpveVhBd3JGblBlWm9pZndqclU2N25VekRkV3c?oc=5",
+          "date": "2026-11-09",
+          "publisher": "뉴스투데이"
+        },
+        {
+          "title": "대신證 \"한화에어로스페이스, 3분기 실적 기대 하회…목표가 4.6%↓\" - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xaDd3YmVadTljWjBqeEZXM1hRVm5NTTBJazJXQU1yZXRGSkZkbFhTcEtvNGEwa2VDeDhMUmlRV2t2cmNZN1Y2RnZBM1E2cmFPSU5RTDRnV25OaGhPY1pV?oc=5",
+          "date": "2026-10-12",
+          "publisher": "뉴스1"
+        },
+        {
+          "title": "한화에어로스페이스, 폴란드 유도미사일 생산공장 착공 - 머니투데이 - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BczZKYlE1d08yQ2xRTVlJYXRlWU56WmlMU01aVkxrSUtsMU9TcGg3azhnbHM5OFdQb2g4RTU5RjZ4TFQ5M1JFaFhDT3loc0RETlNTYVgxTFREYWtaWVlheFhfWnNvaWY5anF2V9IBckFVX3lxTE5pbFFtVDVmb3ZFSEM5dWlvRjdBUlBqa3QtU2t0aDlyOG5oZzU4RGtFeFI3ZHlmaGZ2ZzVzM1dfV0VWaFdKeTAzLXpjdHA1VnRwVU5HZTNsUE9vd3J6YlVONnhZX0gyOWpwd2VtMC1mTFRPUQ?oc=5",
+          "date": "2026-11-05",
+          "publisher": "머니투데이"
+        },
+        {
+          "title": "한화에어로스페이스, 3분기 영업이익 46%↓…물량인도 지연 영향 - 연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12QVJNNFZ6ZW5ORHNVQlRmNlRYeGRDWmpVcU12OVg0TEJXQjlLTVpfcm4xZ0haVk80Qzl4QUF4MzBRck8xQnBvSGhjN1dLMzR4aWpuQUVFSGdOWGRWcmdFZ0hpVUd6dFU?oc=5",
+          "date": "2026-10-29",
+          "publisher": "연합뉴스TV"
+        }
+      ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -464,7 +554,7 @@
       "theme": "방산",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 11,
+      "matches": 15,
       "stage": "news_signal",
       "evidence": [
         {
@@ -500,7 +590,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -521,7 +611,7 @@
       "theme": "플랜트·자동화",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 27,
+      "matches": 25,
       "stage": "news_signal",
       "evidence": [
         {
@@ -549,15 +639,15 @@
           "publisher": "매일일보"
         },
         {
-          "title": "삼성E&A 사상 첫 영업이익 1조 가능성, 남궁홍 체질 개선에 반도체 특수 더해 - 비즈니스포스트",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZcmttS1IteE4tWk81cnFRQVp5c1VzU2g0RHMzeDhtbzlUMk85YWg5WVlYY01XNVZlQXNLYV9kVmlDcF9Sa0czbm43d3N1ZEpPV0dtZVhZVnVOVExPdmhFSHlCUlIwdFpCMnZPNnFJazB6Z0U?oc=5",
-          "date": "2026-08-31",
-          "publisher": "비즈니스포스트"
+          "title": "해외건설 수주 반토막에도 삼성E&A '독주'…화공·반도체·LNG로 성장축 확대 - 오피니언뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wZnV0SzM1ejljd0ZVQVFOSTVsVm50anNDVDZQZ2ZHU2RmX0dwbktEclkwNnN3OG9jNjU5WUc3VGVIcElHTkg0RFVNV0xjQ0tOWUtjN0NNVHIwMWJmVDRiaklra1BIQTJWUmFpZDc4X3dBZw?oc=5",
+          "date": "2026-10-16",
+          "publisher": "오피니언뉴스"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -578,7 +668,7 @@
       "theme": "배터리",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 12,
+      "matches": 10,
       "stage": "news_signal",
       "evidence": [
         {
@@ -600,21 +690,21 @@
           "publisher": "CEO스코어데일리"
         },
         {
-          "title": "에코프로비엠, 2027년 전고체 상용화 ‘원팀’ 띄운다 - 비즈워치",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBSER4aEdkUnpudk9JY29hMWE1VGtTZjdXbE9kM2FtZUVuT1FnTi1rYnByM2JJTUpzZDBIQUFfNVZBZmxGXzJ3bF9TdmNIU0hmQTR4U3gxVDBEek9Dd1pOOW5nZ0ZTYWlCUHRWcQ?oc=5",
-          "date": "2026-08-31",
-          "publisher": "비즈워치"
+          "title": "에코프로비엠 \"조 단위 수주 임박…LFP 시장도 진출\" - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoYXotb1BmY2VPWlBuNldud3pldVFhWWdOWXpxblZybFhXcjhackhKbU9aUlpXMEhkaGg0ZnNoSkhjU0YtNVIxcEoybjQySmx5X0NMNzd3?oc=5",
+          "date": "2026-11-05",
+          "publisher": "지디넷코리아"
         },
         {
-          "title": "에코프로비엠 3천억 줄어든 8천861억 유증 확정…해외 시설투자(종합) - 연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZNHhoZkY4VDFMT1JCZ0txYl9iclk1VjUzTVljbzlXVGlCelpOb0RRWWJZdnpLUkZudmVBVVlrTlFjV2tZRE1TZGdFNG1fSzlicmVHakRmWU9ka01VaHFGcGw3MVJiWE9aa216Q1YzZ0s?oc=5",
-          "date": "2026-09-02",
-          "publisher": "연합인포맥스"
+          "title": "에코프로비엠·삼성SDI, 전고체 배터리 소재 맞손…2027년 양산 목표 - 스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2RGlhMEFFOEQzay1nMHh6RXl5VklNY3E0emdlS3NtY0t4eEktTkIyRTdfQk5NT0pNWWloemlIcE44N3BCREpSdjlndTB3eEpyWjFmRVMtaWdvOEhiT2pxOW9VeFFYd3AyWFlYS0pjME16UEXSAXdBVV95cUxPRkI2UUpsM19oZG5DY0hNa1h5TGlQcWhiSl9ZTW1YVE9YLXRQRTZfN28zYjA1Z01oUFdOR1lwT2I1NEJyNWpVa1hETVlzUFNYQ1d1SEFZcmJOVm9fSUtWN1Z3cEFvTzFYM3pKZEVUQkk0Q3FiNUtlUQ?oc=5",
+          "date": "2026-10-06",
+          "publisher": "스트레이트뉴스"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -635,43 +725,43 @@
       "theme": "배터리",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 14,
+      "matches": 16,
       "stage": "news_signal",
       "evidence": [
+        {
+          "title": "3분기 K배터리 실적전망은…LG엔솔·삼성SDI '맑음' SK온 '흐림' - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5May1ZSUxYaGRFdWFCVXZtWkpjQmJfdi1HXzVpUmtLTEM4cC1ab1BQM2ZNTkhXUXpVYUxQWmZReXlXWjh6VHJkU2lrdTNxRXUzUnhpaTBqaHZGcHfSAWBBVV95cUxOOUR3RFNLTkpjMGVGQkhzLWxIRW9BY1pMOE0yaWRWTDZJOGVKSGRYSjNZYTlZVFpYaUxuSnh6ZkU4LVR4MlRmQTBNOWcyd3dwTnVZc1U4WlNYOHdjWE1PcEE?oc=5",
+          "date": "2026-10-19",
+          "publisher": "연합뉴스"
+        },
+        {
+          "title": "ESS 올라탄 K배터리…LG엔솔·삼성SDI 3분기 실적 기대감↑ - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YdU1PUVpGQ1FyZlJ4UzZ6bWVNeWROS3FyNGQ3ZzdXWmtVOWtUSWJtUXhTcWVDbE1hSmtqUHhNV0pvVTdyR1pkSUFOZkxyQQ?oc=5",
+          "date": "2026-10-12",
+          "publisher": "전자신문"
+        },
+        {
+          "title": "증권가, 삼성SDI 3Q 실적 호조 예상…\"일회성 요인 반영\" - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRmxiWi1tV1V6My1zOXpoZEhJUmxNb2g4SF9wUHdrUmNaSmQtWUtvYW1RNGtEMVliSUR0Qlk3RHp5UjVUNzBPSWxZQVZWbXhsVVNYTml5ZkgwYXR0YVM2QlpGX1hXQXVYS2pYY29jbUo?oc=5",
+          "date": "2026-10-11",
+          "publisher": "연합인포맥스"
+        },
+        {
+          "title": "삼성SDI, 전고체 배터리 2027년 양산 추진…휴머노이드 첫 적용 가능성 - 글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlNCSHJvdkxtR0NMVWJpeldjTlY2eUFfdEtmemhuaE11NldyZ3E5RVRnaUZGb2p1YkJadmxKampmWlFMU2FmcXBsaTdDZXEwSGxXNURwNlZMeGxZQ3JnaXNudnZ2b05jT3A1bS1Xdi15Wkg1aE11V3k4UDY1U2VkNjlOdTlBdDlI?oc=5",
+          "date": "2026-10-11",
+          "publisher": "글로벌이코노믹"
+        },
         {
           "title": "삼성SDI, '역대 최대' ESS 정부계약 63% 수주 - 한국경제",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95cVY4eXFBX25VTXE2X05SY1VSM1l5NmxBZGNQdDV5NG4zYTNaa241STg5SUIyQVJhbU1Xai1Qd1pPYXAydC1iNnhYZkhkTEhXWkZYSnV3cUliZw?oc=5",
           "date": "2026-11-27",
           "publisher": "한국경제"
-        },
-        {
-          "title": "삼성SDI, 美서 수조원대 ESS 배터리 수주…블랙록 소유 에너지 기업에 공급 - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjNiT0ZxRGlqeFBkYnZvSl93UFJlakhWcXhfbGdfVUR0alFoNkdTbU9Mby1VeEF2eVpkeUtMeURPWTFTNlFZZm9pQjdxcTdhYkxiWUJ3VHNBekh5Mll6NUR3bDB1LWhsNnNrU0pnZVhkdDJJNFBtN1NaOTlScDdsaW5UaWlNTE55TzNIUXlGYw?oc=5",
-          "date": "2026-11-16",
-          "publisher": "조선일보"
-        },
-        {
-          "title": "삼성SDI, 美서 총 27GWH·수조원 규모 LFP 배터리 수주…'탈중국 각형 LFP'로 신뢰 구축 - 위키리크스한국",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Qb29iMmdxR2RocHpISW9XX2VrakhJSnRVM0hIVVM4Uzd5NTBVYlJXYUJ0UHgtRFRQTjRlV0lGWTBLYU5ycW0wdjc4NE5LNHota091azZzcGxSUTJsM1ZSbjUxTC1LUFZQZVl4cC1Udm8?oc=5",
-          "date": "2026-11-16",
-          "publisher": "위키리크스한국"
-        },
-        {
-          "title": "보스턴다이내믹스 '아틀라스', 삼성SDI 배터리 70개 탑재 전망…용량 1.3kWh - 로봇신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5alNXM0ZyY2Y4dTE1T2dHV29yT3RfZVZycnBaSk1OUmRlWkZTZVFvT3pQaVNJcGRMRW5HeEVaeVZoRnk5aTZlbmRxaWFYNjdxNzFHVkpfNE1HQm9zUjh3eUhGY25haEp6a2FoMQ?oc=5",
-          "date": "2026-11-08",
-          "publisher": "로봇신문"
-        },
-        {
-          "title": "[단독] 3차 ESS 중앙계약시장, 삼성SDI가 웃었다 - 전기신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjdmVrTWN2NnYtWkM2YW0xQ0g5QzZNMUFxSjNzWnp1dlhDcXRudm5aZm5aSENwWm5VclJYa2N2SjlDekg1V1B6bHl5T240d0Z1aklNZXZzc0NJTFQzekw4NjdacURlalFqZmY3ZNIBcEFVX3lxTE9NRFZyNFZ0RkxDVmpvX2lSQ000UW1PakxtN3RHSy1fUHRrbTJxMVhaWG5QT2xzd3lrMXVUdmQ5VWlnRVFGX1BHbkJndTZpc2dLVk5xMGxlVTJ1eWpvZ3E4M2FhazRNZnQ4V0ZyNVdPU2g?oc=5",
-          "date": "2026-11-26",
-          "publisher": "전기신문"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -728,7 +818,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -749,7 +839,7 @@
       "theme": "바이오",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 15,
+      "matches": 16,
       "stage": "news_signal",
       "evidence": [
         {
@@ -759,16 +849,16 @@
           "publisher": "히트뉴스"
         },
         {
-          "title": "셀트리온, 코센틱스 바이오시밀러 호주 품목허가 신청 - 데일리팜",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZnRvRVZvckhVN2M1WTJlb1d6dHNUREQ3dlZZWmZpNDZ0Q0RUUmVKNXFmZXNhTTM3d1BUbDRQRzRwTEs1OFNDS3hZTldjOUhMVE1EdkpR?oc=5",
-          "date": "2026-11-12",
-          "publisher": "데일리팜"
-        },
-        {
           "title": "씽크풀 : [실적속보]셀트리온, 올해 3Q 매출액 급증 1조5755억원... 전년동기比 53%↑ (연결) - ThinkPool",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrTHNwckRnNnp3YVpJQ0h4WDY4czRYSlV5STYyVjAyd3Y2Z2FkeHpXSjAzNE9mRWs5OUc1d0o0ZkRzdmljNVBPbTRCMkNZRENRSS1fQUtKb19vLXpjUE9KR0hRNThZN25J?oc=5",
           "date": "2026-11-16",
           "publisher": "ThinkPool"
+        },
+        {
+          "title": "셀트리온, 코센틱스 바이오시밀러 호주 품목허가 신청 - 데일리팜",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZnRvRVZvckhVN2M1WTJlb1d6dHNUREQ3dlZZWmZpNDZ0Q0RUUmVKNXFmZXNhTTM3d1BUbDRQRzRwTEs1OFNDS3hZTldjOUhMVE1EdkpR?oc=5",
+          "date": "2026-11-12",
+          "publisher": "데일리팜"
         },
         {
           "title": "셀트리온, 롯데·삼성바이오 위탁 생산 동맹 - Chosunbiz",
@@ -785,7 +875,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -806,7 +896,7 @@
       "theme": "전고체",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 12,
+      "matches": 15,
       "stage": "news_signal",
       "evidence": [
         {
@@ -834,15 +924,15 @@
           "publisher": "남도일보"
         },
         {
-          "title": "이수스페셜티케미컬·후성 주가 신바람… 2차전지 전반 투자심리 회복 - 핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xc3lRS1JDRk9YNVRNTWNvdlZZTlhVaEhwenZDVWZDV3EzM0w5WW1XZVBXOWlnNkN4b0pQQTk4bFVYMFdRTnRjaWFQdDNQVXpkY1lXM3k2d2pMVnI3U2JCX2M1MGtzOWlHVTE1ejgzMnpfYk3SAXdBVV95cUxQMEVKc1JJck1aLWZqVXZQT29JcnVieFY1MWZpU3VoeUhwNjlUTVFfVUl4TXF5VmM3UzJsblVMZGk0Wnh0b2pTY1pZWFpFVVdDMHBIWWViU3VmbDViZFdkSkFqejFjazdJdjdmNUNObXJlLVNwRFVJbw?oc=5",
+          "title": "[특징주] 이수스페셜티케미컬, 전고체 배터리 상용화 로드맵 구체화 소식에 급등세 - 와이드경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10cjAyR29fRHRpd1JTQ1JqVUtpc1FrOEhMTktUT1N0WHdwX1lWdXFFQV9wNVpkTDg2UUk5SG1xZXZkUDZoMkJ1WC1xRmVZeU9JcXBqQVhYdmRKLWlOLWNwbXJTNThzOTJrUE9SRw?oc=5",
           "date": "2026-09-30",
-          "publisher": "핀포인트뉴스"
+          "publisher": "와이드경제"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "OpenDART"
@@ -861,15 +951,21 @@
       "name": "NVIDIA",
       "market": "US",
       "theme": "AI·반도체",
-      "searchStatus": "error",
-      "received": 0,
-      "matches": 0,
-      "stage": "unavailable",
-      "evidence": [],
-      "error": "HTTPError",
+      "searchStatus": "ok",
+      "received": 45,
+      "matches": 1,
+      "stage": "insufficient",
+      "evidence": [
+        {
+          "title": "Nvidia has lost $2 trillion in value. Here's what options traders expect from earnings - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjBiQUg3VVN0cDlzaU5DNGp0ZThlaFQ2dndpWEc0ZUF5MzAzSEZnRGdtUzRhbk83SzdUYTZ4eFNhVlZ1R0JLNklKOXB1TlN1LVA2c0hWU0pJcUVMZkY1OUFfWnhFaFhFa19GZ2VnbnFRRlExVGFDUFM3b2JCdmZsQmVVY2FCT3BENlpUYXhTRmNRanViREpDZm1lY2hYZDd0ZVFqazRRX09CM1Jma0tyRElKbVhXWDBCanFiYtIBwgFBVV95cUxOdjlsLUhnLVpFR192T0poM3pERkNBcDVpYmx5YmtkV3VCS0FPdURyZC1kbldHVkpRcXlBLXROMWY4UzZ4dUlGdmNPcHh5V1hjTnp2eUwtWXBjd3Nfa3B4THJlLUNuN29wdWY2aFNGWUVKaDdfVTZfOXVwY1VreUtLNmpkQm9nYTVwYXJZVXg4ODFEYkNwQjcxck5CampyMjUwVjRXUWp3QkhXZEV5Y1lvalR5bGZiZEpwblBXUjMtS3F5UQ?oc=5",
+          "date": "2026-11-17",
+          "publisher": "CNBC"
+        }
+      ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "SEC EDGAR"
@@ -888,15 +984,14 @@
       "name": "Microsoft",
       "market": "US",
       "theme": "AI·클라우드",
-      "searchStatus": "error",
-      "received": 0,
+      "searchStatus": "ok",
+      "received": 45,
       "matches": 0,
-      "stage": "unavailable",
+      "stage": "insufficient",
       "evidence": [],
-      "error": "HTTPError",
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "SEC EDGAR"
@@ -917,7 +1012,7 @@
       "theme": "AI·클라우드",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 8,
+      "matches": 9,
       "stage": "news_signal",
       "evidence": [
         {
@@ -927,33 +1022,33 @@
           "publisher": "Alphabet Inc."
         },
         {
-          "title": "Alphabet’s Revenue Rises 25% as Profit Falls - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE5iQ1RBMElPMEZPMXU2bzJoYWM2V0Nsakp5Y2NQVFBJQ1dRTU5wVmxFTE4wZDk5a1J1akZxRTBQVnJwTEpQRC1ENkF6WFFCbUZIV2lpdVR5NGZhM3ZvVUhHRzI5UTZRcm82dFJvOV85VGhRNG83UEJOa0x2bHhaNDlUYlk?oc=5",
-          "date": "2026-10-28",
-          "publisher": "The New York Times"
-        },
-        {
           "title": "Alphabet stock sinks as search woes cause revenue miss, cash burn worsens - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajBhM1htcElGckpqVEh4RzlEdTM3emlCNXFUUHhWd2JBSTROUEYzOUNrSkxSWm1wVHZNbEl0TDVCbEZ5WnBSMVRkY3ZQZTJOQTgxYXJXa1daRDZMRmUwc1c0bWExV29zcGhJM1Q3eWc0M2RCblVoTUxzX19qUG0wVUNlT1N3QU5uNE02aDhjNW13LVlaY0dib203U3J2Um9PUWsySlEzTFlLbkFRc25jbHA5TkFpbzlBX3pJUmhGX0E?oc=5",
           "date": "2026-10-29",
           "publisher": "Reuters"
         },
         {
-          "title": "Alphabet’s Google Cloud revenue doubles to $31 billion as cash flow stays deep red - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0Q0YVlPZW5LQlJKcXFTOEFremJocUtxWVVTM0RzWlBETjlCdk9IRTZwdkVFeUY5eHE3OUJTNWVEc2k2Mkt0UGRhbVd3cmRtdUtsX0ZEQnFDOFBzWXR0ZTVlei0xbEhZcGJUb0RRNFRGYjJVcG1oaGNlV1BOU2stMGdzUkFTQ0FVN2MydDZoVEYzZ1ZZQk1pZGtuZzFTaUJKMXM0bXRnUzA?oc=5",
-          "date": "2026-10-28",
-          "publisher": "Fortune"
-        },
-        {
           "title": "Alphabet earnings miss reflects first real sign that AI is taking a bite out of search - CNBC",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jam9HMHZIWF9Qa012UFpWSDdXR05uS19yQTdoNnhxQzF5TE9KQ1VSYm1RR2YtZ2pvelkzUnQ4QncyamJtOXEwUk0xMGdFdWJIWFkyM0h4UGFmcVlWRHQ3angtYzl3ZTJsUkJENlpnS3hXWUZNdUh6WlBGNNIBgAFBVV95cUxNNHc4N2kwVENwVmxsU1pPY0FkX1FDd2FlYW83MDlFd2QweG02NkdoQU5lMmZCVVh3bXhLclJzVXAxcTF5ZU5uQXAtZGp3Qy1ZdWFpWUszT1hQNXhIMVhYZFR3aXF3a0NhaUF1T05XcnNIUHVMZEVBdGpKT3NZVFI1WQ?oc=5",
           "date": "2026-10-29",
           "publisher": "CNBC"
+        },
+        {
+          "title": "Wall Street ends lower as Alphabet revenue miss revives AI capex jitters - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTRZdktaNHNaUkc2SG45TFV3V3hKRlMwdWdFTEhyUVFSRnBodWFIM0gxSHh5NWZDVkp3WnJOX3RTZGFtUDVIN3ZPQnB6NlNOQ01OOXhTRnNhNjkyajZ2ejhEZkRBS1IxMkxjVWJmY3FYa3lqcHUxajVqRXpWdS1UWjdxZFZYTW8tUjBtN2NZTGlLSWFiRlpjTDNKaVlVbHRiLVRCcA?oc=5",
+          "date": "2026-10-29",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Alphabet’s Revenue Rises 25% as Profit Falls - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE5iQ1RBMElPMEZPMXU2bzJoYWM2V0Nsakp5Y2NQVFBJQ1dRTU5wVmxFTE4wZDk5a1J1akZxRTBQVnJwTEpQRC1ENkF6WFFCbUZIV2lpdVR5NGZhM3ZvVUhHRzI5UTZRcm82dFJvOV85VGhRNG83UEJOa0x2bHhaNDlUYlk?oc=5",
+          "date": "2026-10-28",
+          "publisher": "The New York Times"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "SEC EDGAR"
@@ -978,6 +1073,12 @@
       "stage": "news_signal",
       "evidence": [
         {
+          "title": "Hock Tan Just Put a $230 Billion Number on Broadcom's 2028 AI Revenue. That Is 4 Times This Year's. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanREUmFuT0RSems3bEUyNFpONmlWMU9xdkZ3S0stcUplY3dTVWhrREY3aHJWcU1vczF0MnJnaWRvMzlscEI4SVpKZl9qQ0NmRmtIUzVfbElqMVRULXdtN0Z2NUZZSHZJaEpwY0RUaFNJRnNZV0NJYlc0b1dtQTZMWUZDbzRHZUlzaEtnXzQ2T1lwSW43M2NfRjVzWFFVSVA2YmNHVUxuSXpKWlZoMzFldVNiOWo0anpwX0gzZEx3VHZiZkpKaXJVc0VvRWtPbk4tTWdUeG16TjRmdw?oc=5",
+          "date": "2026-09-03",
+          "publisher": "The Motley Fool"
+        },
+        {
           "title": "Broadcom Stock Falls on Report Google is Cutting AI Chip Shipments - Barron's",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd2w3NzJtb0xha0ZJazRHS09nRUVPanNPN192RmRWOGVxdW52QThWZzVwbG9VVmNpT1F6MkZaQVdjV09aMU9razJCVUpfckppUllpQWZCN3hIeHh6VkhhLWRWRC11QWRkSjhMaFlQQ1pyWVFCZ0VsQ2RiWmw?oc=5",
           "date": "2026-11-20",
@@ -996,12 +1097,6 @@
           "publisher": "The Motley Fool"
         },
         {
-          "title": "Hock Tan Just Put a $230 Billion Number on Broadcom's 2028 AI Revenue. That Is 4 Times This Year's. - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanREUmFuT0RSems3bEUyNFpONmlWMU9xdkZ3S0stcUplY3dTVWhrREY3aHJWcU1vczF0MnJnaWRvMzlscEI4SVpKZl9qQ0NmRmtIUzVfbElqMVRULXdtN0Z2NUZZSHZJaEpwY0RUaFNJRnNZV0NJYlc0b1dtQTZMWUZDbzRHZUlzaEtnXzQ2T1lwSW43M2NfRjVzWFFVSVA2YmNHVUxuSXpKWlZoMzFldVNiOWo0anpwX0gzZEx3VHZiZkpKaXJVc0VvRWtPbk4tTWdUeG16TjRmdw?oc=5",
-          "date": "2026-09-03",
-          "publisher": "The Motley Fool"
-        },
-        {
           "title": "Broadcom CEO addresses Anthropic's slowdown push, says AI revenue targets haven't changed - CNBC",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOamtMaEl3OW04aFdDZXY3Q0tDMnRWWHNna3h1ak5HTi1INUZIX0h6R1g1Z0JKOC1NSkR1R3VCVUFzTktFR0g0T2V4QzNRQkgtRlZ4YUltRGc0eGdITDhCY3N4M1VaRU5Nd2w1TWJXMnNSNTZPRHBkTUwwM0lUZkhmU1VzNnhtUXl2TTlPcGJ3c2NabEhmTDA3RGNaMGtKTmQzZG1hdm1sbzBDRHlmYXNZZ9IBtgFBVV95cUxQRk56b2o1TFpzTnZKNGpOVm5QeUxNZzk4SC11d1FGUnNNX1ltU0lTaGdYQjB4Qjl5aExrTjVJQ0xpWlVVQ2tqdGE4UU1tajBRZWM5NWVMVXJvcU1zZFFGX254NzV3V3RSLUVUR0E0VVc5REZxM01WbE9IZi1FWkNiaW5VbGJXbmtsdXQyS3Z4d0FNd2VlSDdJRlZDRDJZQnp1dmhyc2hQVDBBMENxaUlYc05IcHhfQQ?oc=5",
           "date": "2026-09-14",
@@ -1010,7 +1105,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "SEC EDGAR"
@@ -1031,20 +1126,26 @@
       "theme": "AI·국방",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 4,
+      "matches": 11,
       "stage": "news_signal",
       "evidence": [
         {
-          "title": "What Does Palantir Technologies (PLTR) Maven Expansion Mean For Its AI Growth? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUk4cTNlaVJoVXctREtOajV2aTExV0VoRGo1MVlfeVVUd2tEeWZnaEx6S1pJTWF1LUphbDc2aXdtZzhHLWRhNzhhN0VRQ2FKbXA2MWc1YmEybXZMOUhfU0ZVR28ycXF3TWtsYmUwQ09VdTZlZzZoR29tbXBxUlFGdkhpYmhlWTExdTBlZ2tnZDBnQ3hGNnVYRzJYeGZiMkk2M0h3?oc=5",
-          "date": "2026-10-07",
+          "title": "Palantir Profit Soars as U.S. Commercial Revenue Overtakes Government Business - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEpWOXlxcGpIbUFqZy1OMXZJSU9fUldSdm10eHU2eFZKaGNPOUZIZ0dfckNSZU56UUtqVlFVc1NIeHgtbERKY2YtOFdnMFNsVDE2N3MybFZma2w4UHVZZS1KNEhrX1lpa2xLNndLS0lHQ1YweWhKNzBtWlZqNVdGZEw1R0JwRjFSWTVYSXFyWjF5d3JOMXQ4WDBnSkFhM0hKX2hlRHdLbmw4enpSZUZjS09rMHh3X3A3Z1VmOFBYU2ZuTGUx?oc=5",
+          "date": "2026-11-03",
+          "publisher": "WSJ"
+        },
+        {
+          "title": "Palantir beats Q3 earnings estimates, stock falls over worries of slowing revenue growth - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQU0VfNkpxZHpZUWR6SGR6ZXcwNzR3emdHQ251V1k0Zy13TGxyOE9NRjlHOHdNZ1NRM18tNTQzNmFSZ1BuRWlxN1Y4SXhjOEJqVF93bG9DdTZ6eHVKMk1SOXIweWRIUTdsbWFmeUlsZVk3LWZJcTNnajFlN09VM3hTSXpRMXlldHZmMmJuUEluM0dnMjhHbUVzazAzaGdmdGV0REpianNYdF9QQ3hTMWdQRE5mWjFSMm5Qc19rVUFLMWJMeEQtR3puckVWZFhDRWNqblhyTG9SeVF1eGNDaEFkZklLdkxUbm40SjVvUFB1UkowN1pyb05GN3VlczVUWHNreFM1QnZCVEpPcWpyUEg0RDZiOFFzckJ5WGhlLQ?oc=5",
+          "date": "2026-11-03",
           "publisher": "Yahoo Finance"
         },
         {
-          "title": "Palantir reports booming U.S. commercial revenue growth, topping government for first time - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wdkIzdGt1UWFvU0E0ZUlmQWhkdG5GaWJvZVc4UDZYaHFnYU9yOWNkdU5xekxFTDJWTERpcDJSN2VIcWI0M01qYlBHSVRhU2FBaE1VOEU1VHJodFgtX2FhYm5IQjBnMkpDSWNlWktFWmlrdFRJSlHSAXtBVV95cUxQVzlMd0xTcFNwb2dGc3dTR1RLYzVWUV9qcGFmRV9TM19rVm9uLWY5OTBkVXRHVFhPa0REbko0dENhaDBNbHduU2pwN2lkT0p3Tll6N0ZPeEQ1emphekVOdlYxSHM4b0NUalZaZGZmM2J6aTVfcnJ4UHQycEU?oc=5",
-          "date": "2026-11-02",
-          "publisher": "CNBC"
+          "title": "Palantir Stock Tumbles as Wall Street Finds Problems in Big Earnings Beat - Barron's",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmaHVqdkxNZVdKWERyTmp6U1VTRHdub05tMHZSRHlrd0MwajF1aDdWeW5YT2JHMXpSeTR5a3RXcG1PeUQ4S244U2xLT1NYTlRaajVDb0RGN1FlTjJINk1QQmdrRzFRMVhpa2ZuNU1PbTR5cWVtcGVtVlIybw?oc=5",
+          "date": "2026-11-03",
+          "publisher": "Barron's"
         },
         {
           "title": "Poland signs contract with Palantir worth $300 mln over 5 years - Reuters",
@@ -1053,15 +1154,15 @@
           "publisher": "Reuters"
         },
         {
-          "title": "Palantir sinks after earnings as analysts point to slowdown in total contract value - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM0xLUm9BNk80ZHdXVFdMX2RJUmtQV3NpNTBoQ0FtRTBQSmhfb1Qxem4xUHJicVUtWlFrNjF5dlhkTXNJblhpbzNqVHl4V1BBN01ORWFSZVF2Qi1rNUV4NmRHUHZpbGVhZXZkMUI5aFMyN3lX0gF6QVVfeXFMUExvb1ZsZk9fQTZvMjltVTBwblFFclFHcHJPOTdlbURXZFQ1UUJpV2daYTVDSVk3dTVyVGtiSGoyMEtMSGVJN2dtVzFFbENwMG1ZNTM5M1ZhbWNIbE5qMkw4OEVONTZUNnpDbVJfUU54c1FIbDBxd29yOUE?oc=5",
-          "date": "2026-11-03",
-          "publisher": "CNBC"
+          "title": "Palantir forecasts strong quarterly revenue on AI demand - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHl2TXR3V1NLdWxVUGFhNHludjhnOGY2M3g4TnktS19Pakw2dkM4VjAxMHQxcDEya0NtXzlGU29qc25GdEdrQ2o1WEI1MjlSc19ZZTBvVVZwRk1XZm9SQTJ5eEdRMm5mQ1p5aVZILWdXREdNU1d3RTBfSGRRRTJYLWVaZk5oR1U1Q0NSNGJHb2h3RUk5czl6bHJKQnBaTUREOWJmZHNKU2VsNGo3bHpldmo3SjRsbUcyRWc?oc=5",
+          "date": "2026-11-02",
+          "publisher": "Reuters"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "SEC EDGAR"
@@ -1080,15 +1181,45 @@
       "name": "Tesla",
       "market": "US",
       "theme": "로봇·자율주행",
-      "searchStatus": "error",
-      "received": 0,
-      "matches": 0,
-      "stage": "unavailable",
-      "evidence": [],
-      "error": "HTTPError",
+      "searchStatus": "ok",
+      "received": 45,
+      "matches": 7,
+      "stage": "news_signal",
+      "evidence": [
+        {
+          "title": "Tesla beats on earnings and sales even as auto revenue declines - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rRTRZdEQyQ0tYemI0R0tuYi04TWhxWEVoRGx6M3h3MWpWTzhRdnpvZTk4R2tSV09GX2dNS0p6ckxOMkpDd3NCbEViY1ZtOUNOU0JjejU5VjhoVTRIRjZ2SHBiOG0wbXY0NmVBUmFUTDFWZ01LSmZraHN4TdIBgAFBVV95cUxPdzZSSklMOG1fb1hCcUpGSmpyVDAxVlZuXzZ4ZDEwdkJhX2xoWXdVb1V5Vkp0b0tkekhaVHhoa2szSC0tejZ6aTYtb1JJUWo4aG90ZTN5UURiS19sMGhCUHFxZUdhdk9rd3JaN0xRVVk3OGZ0VkhZSjFDMU11dUJIVw?oc=5",
+          "date": "2026-10-21",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Italy gives green light to Tesla self-driving system ahead of EU approval - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUs2dGZKcXM0TldoNEJPdjNSbzVQMVB0UkpkTzhreFpwc2VuRjUteDZ2TzNtTGhNZDZkSEd4RTdFMzVsWkxpTWRDOTRzWVNpSlVXOVNkVlVYZU93ZzQ1aGVVUklHdUpLbWxuME1rWEU3WEFkUkgxa3E2TXkwdllpLVNPMjVKYVREV0NRVlFaRjJWQU1KMUxrX2hGRlZiZnJhQ3pLMlpTMk5XMDB5RWc?oc=5",
+          "date": "2026-11-20",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Tesla plans to acquire German manufacturing systems group EMAG - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3Z3REp5RGw2dXhwWEtJNEw2dHh6OUNsX2thc0llSTdDR0kyWUtrVENkOHdJSVhEZThnaC1DdHNvblJXX3BjQWdRTVJfWlMtbUM2U0UwaXFqdmR0QXhwei1tX1VIX0dhZkVkLU1CaEVZQ0xJenZpLU54LTFjNEszT3pJYkREMzI3TjA4RWNPZ1oyQ0FXQXlhTE8ySFQ4bUpzS3h3?oc=5",
+          "date": "2026-11-27",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Tesla proposes $3.1 bln Texas polysilicon plant for solar manufacturing - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHlYSGVWRlplU3QwM1lpeFJ6ZGZsYnN4ZHNjeUp4d1M5ekhZUWlWMU5aVFRqeFlPUkRjV2h1T04tcVcySTM3bU9lR2d5d0tLUm9rcEEzYmN6YmZjaGR2ZXhRYTVBRl95STl1VWlRb0kzVFhCa3h4RTh3azhsVjNaTTlLOFZqUnRYdl9NWHlEeWdETHk1UC1yMmp4TmNKbFlyclp4THNYSmVzdEEtaWNfMXhJSi1uR3NL?oc=5",
+          "date": "2026-11-20",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "SpaceX says potential Tesla merger would need Elon Musk's approval - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekJwbzJpb0hnTHRJeE8yRWNyNzM3QjF2MkQxbzVSak1vNUJmQ3ctRWd2Q2stNTlzcnppeTc4MXRra3pXZHlfVUYtZEptbFN0RWxCa0Jrcl9SRHNaWWJkUkxaUXU3aVRvcGFTRUNwbWdiS2l6RmdpLTdERGdrdzJCMlA4c1hxNHV3a1NYMzRfdUxVRldYc2hkMmxsRXJCY2JCaURRNlZBZTh0UQ?oc=5",
+          "date": "2026-10-22",
+          "publisher": "Reuters"
+        }
+      ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "SEC EDGAR"
@@ -1109,26 +1240,14 @@
       "theme": "전력기기",
       "searchStatus": "ok",
       "received": 45,
-      "matches": 8,
+      "matches": 7,
       "stage": "news_signal",
       "evidence": [
-        {
-          "title": "GE Vernova to Buy Grid-Equipment Manufacturer for $9 Billion as Energy Demand Grows - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFIya25NanlSdXBFYmoydFIzU2NTSDVCaXFBWHFJN1FXaDhoUjBWeFZodkJzZzlRMWwzZHA4NDRhUGxxU202eFBrdnl1bXd1UUZYU0I5NHIyMXFjazJMdUZlTENzcm1EUmV2UUY1eURSZ21KN2E1d0E2QTBPc1JnMGE5Y0hTUjN3Y1BlYWNybDU1TGJoMk1uRkM4ZDlxWUJaMlFQX1JWeDlpaVlRNlJjbFB3VWlwUFVrUEtSLUpn?oc=5",
-          "date": "2026-10-28",
-          "publisher": "WSJ"
-        },
         {
           "title": "GE Vernova in $9B deal to buy high-voltage manufacturer as gas turbine orders slow - Utility Dive",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXQzamUxcm13czNaMEZ4bnRoT2Q5Ykdnd2pGc0tFZW11MGpNaTAzdjl3OENOTU1uM2VoSVBHWE1Ud1ZkcXZwVTB1NFFmQklMSUdKUVpaNXB2c19WdmtoVHJCNjVORXR3cE1ibXVfQ3ZXc002ejBUX2ZhR0VHVmgzbktja29nTnZSNG5HNjVKb1ZlbmdTR3JPUjA5aUdlcW5NeU5nOF9ZbHdfVzZPVkxZbXd6SC1xZw?oc=5",
           "date": "2026-10-29",
           "publisher": "Utility Dive"
-        },
-        {
-          "title": "GE Vernova boosts grid push with $9 billion Trench deal, lifts revenue forecast - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObF9CRlpMQ1Vnb3hHT19ZaXJ2UjFrOVdORXRNVEp6TnZSMjRlcFpKVllVdDNTYWQ2V3FpMnRLMlI0SEhmQmh3bDBrUHI0SEQtaFFiQ0tyTzVteFpWb19lMkZyaThLLS13UExxVG1EaVNaZGxEZHFJYXBDVUI4cVpNU3dGSGc3amJUcEFMdGlES3FFVl9IeHg0X3UtMEQtR25SYWtNTEFSS3pQRGNUZEE?oc=5",
-          "date": "2026-10-28",
-          "publisher": "Reuters"
         },
         {
           "title": "GE Vernova to spend $34.5M expanding Louisiana transformer manufacturing capacity - Utility Dive",
@@ -1137,15 +1256,27 @@
           "publisher": "Utility Dive"
         },
         {
-          "title": "Venture Global inks deals with GE Vernova, Baker Hughes for power expansion - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmpIc2lJTjJSRmFnbU02a0o1amFWYVo1TjRDdGlmQnFERkh0eVlBS2NWNlB5X3VfeC1jdHpEaWRFZUJUVnRjM1JLWVMtdGQ2TDhqaTREdzZBOFQyMjFPN2V5VGNtbjMyMEdPRHoycUZicndsdjU4TFhDbzVXSG52c25lcENzaGRwbjhvTWV4cDNzc3lfQ1FRbmp6ei1pZktFb2xnbWJmWnR3cXN3bDlPeGpYQmJIQWFKSkFXSFpiUQ?oc=5",
-          "date": "2026-10-15",
-          "publisher": "Reuters"
+          "title": "GE Vernova-powered projects receive 2026 POWER Magazine Awards for advancements in energy efficiency and decarbonization - GE Vernova",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnpiZDNtTHd6SzJzTXFHUmJ6RkFsMWxuZ2ZKRDFNRHB6SkpWa1RPbmdUZkM1MUUyck1XR1Fuamh2cnl4LVE5ekdUQWhUZkgxNHAyMFlPZENjTWxWM20yVFFGZlNhSnJyYlhwT21vNERQZUJfeE9hMElaZEV2cW1yZUZqbHAxSDJPSE54SnBnYUcwczA5SXZPajU2YUotZ0gxMlIxUk0xWTJzc3VxaFZrSzlTcngtZDNPYnNRYXF3NzJVaDRZQ1NR?oc=5",
+          "date": "2026-10-05",
+          "publisher": "GE Vernova"
+        },
+        {
+          "title": "GE Vernova's Orders Jumped 96%. The Number Hiding Underneath Is Electrification's 9% Decline. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXk0Q2diOEZYY1hFVm85U1hhRllCUE85OTVjNHVtVHV0cWYyUjhXc1pMM05EU3B6UHpPTXlnb0tGcFRubnRwVy1mX1RHcVlLVlU1S00xamZpRmhWbGttMFZ6OEpIbVp2RE1aNnZuVU5YN1lyaFppREFqZG1hbFVCTTFWVzg4TXR2OEZzdmFwNjhsTVFpZG8tZg?oc=5",
+          "date": "2026-11-11",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "GE Vernova’s Backlog Reached $197 Billion. Can It Turn Orders Into Earnings? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2YwQXZXQ0M4RVgyeVNiTHR0OUpvVkJmRmZwNFhVQ3c0d3VCbVRneHFJdXJKSFV5cGFrTkZaak9YVDVPeGdnSUxsQWRLM0FyeHdya2xpWVlpQ3hVOC1jai13TlpydktVYUJieGN3ZkFFMmdyQUM4OFRYNjdvYlEtLVZWVS1nb1lpQlJzSl9Qb3FMNUcwamQ4RllYVQ?oc=5",
+          "date": "2026-11-27",
+          "publisher": "Yahoo Finance"
         }
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "SEC EDGAR"
@@ -1202,7 +1333,7 @@
       ],
       "official": {
         "status": "not_configured",
-        "checkedAt": "2026-11-28T18:01:27Z",
+        "checkedAt": "2026-11-29T03:34:58Z",
         "filings": [],
         "interpretation": "FILING_EXISTENCE_ONLY_NOT_VALIDATED",
         "source": "SEC EDGAR"
@@ -1217,35 +1348,10 @@
       }
     }
   ],
-  "errors": [
-    {
-      "code": "000660",
-      "type": "HTTPError"
-    },
-    {
-      "code": "298040",
-      "type": "HTTPError"
-    },
-    {
-      "code": "012450",
-      "type": "HTTPError"
-    },
-    {
-      "code": "NVDA",
-      "type": "HTTPError"
-    },
-    {
-      "code": "MSFT",
-      "type": "HTTPError"
-    },
-    {
-      "code": "TSLA",
-      "type": "HTTPError"
-    }
-  ],
+  "errors": [],
   "analysisTracks": {
     "schema": "snowball.analysis_tracks.v1",
-    "generatedAt": "2026-11-28T18:01:27Z",
+    "generatedAt": "2026-11-29T03:34:58Z",
     "coverage": "curated_public_news_seeds_KR_US_not_full_market",
     "leaderThemes": [
       {
@@ -1266,6 +1372,38 @@
           "글로벌 CAPEX·정책·신고가"
         ],
         "relatedStocks": [
+          {
+            "code": "000660",
+            "name": "SK하이닉스",
+            "market": "KR",
+            "theme": "AI·HBM",
+            "newsStage": "news_signal",
+            "newsMatches": 5,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_configured",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_connected",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RbWFPRmUyMjltVDdGN0JoYnVham1kVHJuLWY0NmxVYUxMckNGWTl3NUdDcFlma1k1RTBwZmFZNWVPb25oQWpPR09BRkFxMEM1a0NzYlhwR3hmcFFCdGFoallB?oc=5",
+                "title": "SK하이닉스, 2026년 3분기 경영실적 발표 - SK hynix",
+                "date": "2026-10-28"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vdGd0a2hvcUc3TFl1SUlOVExDa3NnQUVkaUQ3WE41MjlPLThmSnBxU1NmLVc5RkY2OU4wbl9vZEZkS21BV1JRNGxYQmQxS2Y1LV9nRW9aaVJoSzjSAWBBVV95cUxPQy1lUlk1RDh5aW1tQktCQ09Ed1NjSnM2ZXZWWWJXWW9Id01nQm9BN3htb0hJWVRUR0l4X2xMb3MwS2tkOEVibEw0SG9rbVBWaU4xMUJXUkNrUnhIckpkcWI?oc=5",
+                "title": "SK하이닉스, '파격적 성과급' 기대감 속 하반기 생산직 채용 - 연합뉴스",
+                "date": "2026-11-11"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80UzRVZmRBMDItcXlRemt0N1h0d3doTFgtajFOeHFBVlQzSEFBV3JPdmxDeFJ0dHhIYVpjWnhvanJnYkNjekxIOU1ubmhfMUFjWWZ5LXp1N3U2Zw?oc=5",
+                "title": "\"SK하이닉스, 3분기 영업익 80조 '깜짝 실적'…목표가↑\"-메리츠 - 한국경제",
+                "date": "2026-10-12"
+              }
+            ]
+          },
           {
             "code": "042700",
             "name": "한미반도체",
@@ -1292,9 +1430,9 @@
                 "date": "2026-11-05"
               },
               {
-                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oNHd2ZE4wcVVFU2YtcUp6STFOOHpsZnVibnB3SnF1QzdfR2szMEY0aFVWSldCOXBYdzktOG1vblNXanV3WjRqTlhwUGQzdUI1N0RadFhjNV9vSUxpdkwxaTNR?oc=5",
-                "title": "한미반도체, 세미콘 웨스트 출격… HBM4 본더·2.5D 패키징 장비로 美 정조준 - 디지털데일리",
-                "date": "2026-10-14"
+                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiekhCRkwwb0c4U2tXdzNVTG9DbU1PSVhZeVVhZ1VGWTJLWVZlY2FuTi1ENm5sdkszLWJ1aVZVOEFnTEo1NjR4LU10LXZzeUZ3RzFZRmx2Q25wQnhxSXlfdjc4UjhLT0NfZ2c?oc=5",
+                "title": "“삼성그룹 환영”…15년 전 ‘특허 악연’ 털어낸 한미반도체 - 한겨레",
+                "date": "2026-10-07"
               }
             ]
           },
@@ -1336,7 +1474,7 @@
             "market": "US",
             "theme": "AI·클라우드",
             "newsStage": "news_signal",
-            "newsMatches": 8,
+            "newsMatches": 9,
             "officialStatus": "not_configured",
             "filingCount": 0,
             "marketDailyStatus": "not_applicable",
@@ -1351,13 +1489,13 @@
                 "date": "2026-10-28"
               },
               {
-                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE5iQ1RBMElPMEZPMXU2bzJoYWM2V0Nsakp5Y2NQVFBJQ1dRTU5wVmxFTE4wZDk5a1J1akZxRTBQVnJwTEpQRC1ENkF6WFFCbUZIV2lpdVR5NGZhM3ZvVUhHRzI5UTZRcm82dFJvOV85VGhRNG83UEJOa0x2bHhaNDlUYlk?oc=5",
-                "title": "Alphabet’s Revenue Rises 25% as Profit Falls - The New York Times",
-                "date": "2026-10-28"
-              },
-              {
                 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajBhM1htcElGckpqVEh4RzlEdTM3emlCNXFUUHhWd2JBSTROUEYzOUNrSkxSWm1wVHZNbEl0TDVCbEZ5WnBSMVRkY3ZQZTJOQTgxYXJXa1daRDZMRmUwc1c0bWExV29zcGhJM1Q3eWc0M2RCblVoTUxzX19qUG0wVUNlT1N3QU5uNE02aDhjNW13LVlaY0dib203U3J2Um9PUWsySlEzTFlLbkFRc25jbHA5TkFpbzlBX3pJUmhGX0E?oc=5",
                 "title": "Alphabet stock sinks as search woes cause revenue miss, cash burn worsens - Reuters",
+                "date": "2026-10-29"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jam9HMHZIWF9Qa012UFpWSDdXR05uS19yQTdoNnhxQzF5TE9KQ1VSYm1RR2YtZ2pvelkzUnQ4QncyamJtOXEwUk0xMGdFdWJIWFkyM0h4UGFmcVlWRHQ3angtYzl3ZTJsUkJENlpnS3hXWUZNdUh6WlBGNNIBgAFBVV95cUxNNHc4N2kwVENwVmxsU1pPY0FkX1FDd2FlYW83MDlFd2QweG02NkdoQU5lMmZCVVh3bXhLclJzVXAxcTF5ZU5uQXAtZGp3Qy1ZdWFpWUszT1hQNXhIMVhYZFR3aXF3a0NhaUF1T05XcnNIUHVMZEVBdGpKT3NZVFI1WQ?oc=5",
+                "title": "Alphabet earnings miss reflects first real sign that AI is taking a bite out of search - CNBC",
                 "date": "2026-10-29"
               }
             ]
@@ -1378,6 +1516,11 @@
             "legacyFlowDate": null,
             "sourceLinks": [
               {
+                "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanREUmFuT0RSems3bEUyNFpONmlWMU9xdkZ3S0stcUplY3dTVWhrREY3aHJWcU1vczF0MnJnaWRvMzlscEI4SVpKZl9qQ0NmRmtIUzVfbElqMVRULXdtN0Z2NUZZSHZJaEpwY0RUaFNJRnNZV0NJYlc0b1dtQTZMWUZDbzRHZUlzaEtnXzQ2T1lwSW43M2NfRjVzWFFVSVA2YmNHVUxuSXpKWlZoMzFldVNiOWo0anpwX0gzZEx3VHZiZkpKaXJVc0VvRWtPbk4tTWdUeG16TjRmdw?oc=5",
+                "title": "Hock Tan Just Put a $230 Billion Number on Broadcom's 2028 AI Revenue. That Is 4 Times This Year's. - The Motley Fool",
+                "date": "2026-09-03"
+              },
+              {
                 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd2w3NzJtb0xha0ZJazRHS09nRUVPanNPN192RmRWOGVxdW52QThWZzVwbG9VVmNpT1F6MkZaQVdjV09aMU9razJCVUpfckppUllpQWZCN3hIeHh6VkhhLWRWRC11QWRkSjhMaFlQQ1pyWVFCZ0VsQ2RiWmw?oc=5",
                 "title": "Broadcom Stock Falls on Report Google is Cutting AI Chip Shipments - Barron's",
                 "date": "2026-11-20"
@@ -1386,128 +1529,6 @@
                 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnFmSEVidVJwbDBTVjFsaFdzYTFSUnlPVmdnSXVEZ0I2dkhjNnQ0MUZFb2xHU0RpaU1jNzRxNGxUS3U5NlJyVWxiQXRsV1RPdlZLR2tIakNDSEI2ZkZUeFIwekhIQ1RkQVNPeWlaekVKTzh3bm81cDVFWmlRbEXSAYQBQVVfeXFMTWRuaWdHVEM0cXZrNXYwRHVOVmNIVTBnQm5Cejk3ZENUUURlMVZRN3ZPTmtXaVFFbTI3OGR6LXZnWUdOWVhpNWpLNnAxTF93cmVzclJyLXJQTk1MalQ3c25rbkZvNnNMYThxcGoxQ1ozYnVTOVhkRXB0VjhxaGJxYkF0RjY2?oc=5",
                 "title": "Broadcom delivers strong earnings view as CEO touts growth with AI labs - CNBC",
                 "date": "2026-09-02"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHh1WkJDLVhvYm9rSDdOOU5xeUVOSU5rb2QtaUUyOXR4N0xfbDA4WExleC1zRldoME9mNWRxalJZV3JnUTAwZV9XanFJbnVNSE05cHIzTnpsSzFqbTBocnR6UEFYSlZIT2hWWnVrbUNsRHF5OFgta0Nqd1NUN3hweHBPQTFYb19LZE1WcmlTeEhTMVlOaXctbWhiMHBwQnpURllncEVQQi0?oc=5",
-                "title": "Broadcom (AVGO) Q3 2026 Earnings Call Transcript - The Motley Fool",
-                "date": "2026-09-09"
-              }
-            ]
-          }
-        ],
-        "reason": "뉴스·공시 접수·거래대금(설정 시) 관찰. 외국인/기관 수급 등 5대 절대 기준 미검증"
-      },
-      {
-        "theme": "배터리·전고체",
-        "status": "observation_only",
-        "criteria": {
-          "turnover": "not_verified",
-          "flows": "not_verified",
-          "index": "not_verified",
-          "spread": "not_verified",
-          "macro": "not_verified"
-        },
-        "missingIndicators": [
-          "증시 거래대금 순위·시가총액",
-          "외국인·기관/연기금 3~5일 누적 수급",
-          "지수 견인·하방 방어",
-          "대장주→2·3등주→부품·소재 확산",
-          "글로벌 CAPEX·정책·신고가"
-        ],
-        "relatedStocks": [
-          {
-            "code": "247540",
-            "name": "에코프로비엠",
-            "market": "KR",
-            "theme": "배터리",
-            "newsStage": "news_signal",
-            "newsMatches": 12,
-            "officialStatus": "not_configured",
-            "filingCount": 0,
-            "marketDailyStatus": "not_configured",
-            "turnoverRank": null,
-            "marketDataDate": null,
-            "legacyFlowStatus": "not_connected",
-            "legacyFlowDate": null,
-            "sourceLinks": [
-              {
-                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFoxNWRQc1M2RkxTWGZULXV2czFKTFJwa3g3R1V2cnJKNkJSMVgxaWRRMW5VaXJTWFN1Q1NLbFg0Z2xtRk16ZzJnN0prTEJGamNhaTY3ZXdDUE9lOTg1M1RxYmw2VnpfV2JlaGluSUQ0UU85dGtkN0N4c3hiSzRGNW14RUhKMnJQ?oc=5",
-                "title": "[에코프로비엠] 에코프로비엠, 헝가리 공장 정상화와 신규 수주 임박...이제 남은 건 출하 회복 (2026년_3Q) - 네이버 프리미엄콘텐츠",
-                "date": "2026-11-09"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xbnFTRldHcVJmZDRHMGFGaDU5Qmx6bFlSQnhUdU5GODlpNHNYeEdGN1NOakVXOU9Da21LLUQwcHlzV3VzY25BNF9ua2VZNTBVYXlOelZn?oc=5",
-                "title": "에코프로비엠, LFP 본격 참전…수주 속도·캐파 확대 관건 - 지디넷코리아",
-                "date": "2026-11-11"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FMERKaGxoSm1sMFpQc0xnNTB0ckp3QnBfUGtEdjRmWDFwbnBFbF9RRkVwVUlnUDlJa0Z4bkRkc2NUNE1RS1FlZWFMSm45cUVYQk1jNlBXcnBDRFNrQmNMTWJtc0tkU3pR?oc=5",
-                "title": "에코프로비엠, 유증 통해 8861억원 조달한다…인니 니켈 제련소 집중 투자 - CEO스코어데일리",
-                "date": "2026-10-13"
-              }
-            ]
-          },
-          {
-            "code": "006400",
-            "name": "삼성SDI",
-            "market": "KR",
-            "theme": "배터리",
-            "newsStage": "news_signal",
-            "newsMatches": 14,
-            "officialStatus": "not_configured",
-            "filingCount": 0,
-            "marketDailyStatus": "not_configured",
-            "turnoverRank": null,
-            "marketDataDate": null,
-            "legacyFlowStatus": "not_connected",
-            "legacyFlowDate": null,
-            "sourceLinks": [
-              {
-                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95cVY4eXFBX25VTXE2X05SY1VSM1l5NmxBZGNQdDV5NG4zYTNaa241STg5SUIyQVJhbU1Xai1Qd1pPYXAydC1iNnhYZkhkTEhXWkZYSnV3cUliZw?oc=5",
-                "title": "삼성SDI, '역대 최대' ESS 정부계약 63% 수주 - 한국경제",
-                "date": "2026-11-27"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjNiT0ZxRGlqeFBkYnZvSl93UFJlakhWcXhfbGdfVUR0alFoNkdTbU9Mby1VeEF2eVpkeUtMeURPWTFTNlFZZm9pQjdxcTdhYkxiWUJ3VHNBekh5Mll6NUR3bDB1LWhsNnNrU0pnZVhkdDJJNFBtN1NaOTlScDdsaW5UaWlNTE55TzNIUXlGYw?oc=5",
-                "title": "삼성SDI, 美서 수조원대 ESS 배터리 수주…블랙록 소유 에너지 기업에 공급 - 조선일보",
-                "date": "2026-11-16"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Qb29iMmdxR2RocHpISW9XX2VrakhJSnRVM0hIVVM4Uzd5NTBVYlJXYUJ0UHgtRFRQTjRlV0lGWTBLYU5ycW0wdjc4NE5LNHota091azZzcGxSUTJsM1ZSbjUxTC1LUFZQZVl4cC1Udm8?oc=5",
-                "title": "삼성SDI, 美서 총 27GWH·수조원 규모 LFP 배터리 수주…'탈중국 각형 LFP'로 신뢰 구축 - 위키리크스한국",
-                "date": "2026-11-16"
-              }
-            ]
-          },
-          {
-            "code": "457190",
-            "name": "이수스페셜티케미컬",
-            "market": "KR",
-            "theme": "전고체",
-            "newsStage": "news_signal",
-            "newsMatches": 12,
-            "officialStatus": "not_configured",
-            "filingCount": 0,
-            "marketDailyStatus": "not_configured",
-            "turnoverRank": null,
-            "marketDataDate": null,
-            "legacyFlowStatus": "not_connected",
-            "legacyFlowDate": null,
-            "sourceLinks": [
-              {
-                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxWkw2dV9RMG9oQnpVb1ZrSXk2VmN6LUktdEhDTHVGa1ROV21EdjBDQTlaNzNWZF94RVdxS1N2NE05VWZlOG1TWUZnSnFrcS1ObWJvMFNkZU1kY3hQclVsMG11eEZ2dkdlck01SG56eEk?oc=5",
-                "title": "이수스페셜티케미컬, 10월 황화리튬 상업생산 돌입…전고체 배터리 '원가 장벽' 깬다 - 리드경제",
-                "date": "2026-09-30"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LS01XR2tPbFhYZWZJemdPUW9lSkxISFZQcTRreTV5Nld3dGZ5U1pWX2Q0V21VXzZYSUl5aDJjcnkzUFFJMkp0Y01FYl84RmYzeGhfeFE5a2FPUQ?oc=5",
-                "title": "이수스페셜티케미컬, 황화리튬 마더플랜트 준공…전고체 소재 양산 채비 - 브릿지경제",
-                "date": "2026-10-19"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVnlubThOQ2xkS1JWUkxpbnNqQk5DSFZuakgyaWtlaVJFTkNFc3ZqM2I5TTh5aWxacFgyN1VSZHRFOGkyaWJVQlZTNkMycG4wSEt3MGVCTXUtckkwRUR4LVRRZTZEaXFKTWpxbG5CYWxuYzNBcGxQVzZCbWpfQVFQQWw2SENKUQ?oc=5",
-                "title": "이수스페셜티케미컬, 황화리튬 마더플랜트 준공…전고체 배터리 양산 기반 확보 - 글로벌이코노믹",
-                "date": "2026-10-19"
               }
             ]
           }
@@ -1538,7 +1559,7 @@
             "market": "KR",
             "theme": "방산",
             "newsStage": "news_signal",
-            "newsMatches": 21,
+            "newsMatches": 20,
             "officialStatus": "not_configured",
             "filingCount": 0,
             "marketDailyStatus": "not_configured",
@@ -1565,12 +1586,44 @@
             ]
           },
           {
+            "code": "012450",
+            "name": "한화에어로스페이스",
+            "market": "KR",
+            "theme": "방산·우주",
+            "newsStage": "news_signal",
+            "newsMatches": 15,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_configured",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_connected",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0ZNeWkwMndhdGFQLUZJbC03QWJPWHE4Mlo4Y1lQNElmT3BkY1JQbWRnemlpRGJHUi1wNnNIVVY3SUV4bk50QlkxZElSMnVQV0ptcUREZWM5U0RkQVJwU2NXU0tfOGdabmNiWHVoRDNsWEJtWjhTSHZZdnR4RHlOaERzSXJ1UTZ5QnRZWWVB0gFmQVVfeXFMT1plb1dBUm9nNk9idy14OGF0NExNWE1kTDllSHJDU1dLcVg1RDM3UXJlVmgwS2VLNEtqQTZ4S2VYQXo4WkZUSTJLTDY5ZjJaalFHNF92VV92M0lQRFpSUkF2dmNMTkJR?oc=5",
+                "title": "한화에어로스페이스, 유도미사일 ‘천무’ 폴란드 공장 착공…“방산 협력 확대 이정표” - 동아일보",
+                "date": "2026-11-05"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EY1QtX3Fzcy1nY1BJU2lNdktfemxldVJYRGFDTWNvbXFucHZScEJ4WkEtVmVoSXpUZGRLMzg1YzZHZlpveVhBd3JGblBlWm9pZndqclU2N25VekRkV3c?oc=5",
+                "title": "천무, 지상 넘어 바다로…한화에어로스페이스, 美 해양방산 시장 공략 - 뉴스투데이",
+                "date": "2026-11-09"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xaDd3YmVadTljWjBqeEZXM1hRVm5NTTBJazJXQU1yZXRGSkZkbFhTcEtvNGEwa2VDeDhMUmlRV2t2cmNZN1Y2RnZBM1E2cmFPSU5RTDRnV25OaGhPY1pV?oc=5",
+                "title": "대신證 \"한화에어로스페이스, 3분기 실적 기대 하회…목표가 4.6%↓\" - 뉴스1",
+                "date": "2026-10-12"
+              }
+            ]
+          },
+          {
             "code": "079550",
             "name": "LIG넥스원",
             "market": "KR",
             "theme": "방산",
             "newsStage": "news_signal",
-            "newsMatches": 11,
+            "newsMatches": 15,
             "officialStatus": "not_configured",
             "filingCount": 0,
             "marketDailyStatus": "not_configured",
@@ -1602,7 +1655,7 @@
             "market": "US",
             "theme": "AI·국방",
             "newsStage": "news_signal",
-            "newsMatches": 4,
+            "newsMatches": 11,
             "officialStatus": "not_configured",
             "filingCount": 0,
             "marketDailyStatus": "not_applicable",
@@ -1612,18 +1665,337 @@
             "legacyFlowDate": null,
             "sourceLinks": [
               {
-                "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUk4cTNlaVJoVXctREtOajV2aTExV0VoRGo1MVlfeVVUd2tEeWZnaEx6S1pJTWF1LUphbDc2aXdtZzhHLWRhNzhhN0VRQ2FKbXA2MWc1YmEybXZMOUhfU0ZVR28ycXF3TWtsYmUwQ09VdTZlZzZoR29tbXBxUlFGdkhpYmhlWTExdTBlZ2tnZDBnQ3hGNnVYRzJYeGZiMkk2M0h3?oc=5",
-                "title": "What Does Palantir Technologies (PLTR) Maven Expansion Mean For Its AI Growth? - Yahoo Finance",
-                "date": "2026-10-07"
+                "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEpWOXlxcGpIbUFqZy1OMXZJSU9fUldSdm10eHU2eFZKaGNPOUZIZ0dfckNSZU56UUtqVlFVc1NIeHgtbERKY2YtOFdnMFNsVDE2N3MybFZma2w4UHVZZS1KNEhrX1lpa2xLNndLS0lHQ1YweWhKNzBtWlZqNVdGZEw1R0JwRjFSWTVYSXFyWjF5d3JOMXQ4WDBnSkFhM0hKX2hlRHdLbmw4enpSZUZjS09rMHh3X3A3Z1VmOFBYU2ZuTGUx?oc=5",
+                "title": "Palantir Profit Soars as U.S. Commercial Revenue Overtakes Government Business - WSJ",
+                "date": "2026-11-03"
               },
               {
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wdkIzdGt1UWFvU0E0ZUlmQWhkdG5GaWJvZVc4UDZYaHFnYU9yOWNkdU5xekxFTDJWTERpcDJSN2VIcWI0M01qYlBHSVRhU2FBaE1VOEU1VHJodFgtX2FhYm5IQjBnMkpDSWNlWktFWmlrdFRJSlHSAXtBVV95cUxQVzlMd0xTcFNwb2dGc3dTR1RLYzVWUV9qcGFmRV9TM19rVm9uLWY5OTBkVXRHVFhPa0REbko0dENhaDBNbHduU2pwN2lkT0p3Tll6N0ZPeEQ1emphekVOdlYxSHM4b0NUalZaZGZmM2J6aTVfcnJ4UHQycEU?oc=5",
-                "title": "Palantir reports booming U.S. commercial revenue growth, topping government for first time - CNBC",
-                "date": "2026-11-02"
+                "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQU0VfNkpxZHpZUWR6SGR6ZXcwNzR3emdHQ251V1k0Zy13TGxyOE9NRjlHOHdNZ1NRM18tNTQzNmFSZ1BuRWlxN1Y4SXhjOEJqVF93bG9DdTZ6eHVKMk1SOXIweWRIUTdsbWFmeUlsZVk3LWZJcTNnajFlN09VM3hTSXpRMXlldHZmMmJuUEluM0dnMjhHbUVzazAzaGdmdGV0REpianNYdF9QQ3hTMWdQRE5mWjFSMm5Qc19rVUFLMWJMeEQtR3puckVWZFhDRWNqblhyTG9SeVF1eGNDaEFkZklLdkxUbm40SjVvUFB1UkowN1pyb05GN3VlczVUWHNreFM1QnZCVEpPcWpyUEg0RDZiOFFzckJ5WGhlLQ?oc=5",
+                "title": "Palantir beats Q3 earnings estimates, stock falls over worries of slowing revenue growth - Yahoo Finance",
+                "date": "2026-11-03"
               },
               {
-                "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE9acGJ4ZnNpRGhDSXVvN1lpUWNyQTlJalVfQ25acTN3Q0JuTW9ydHFPb3paNUx4MEQxQUhpSnVfV0xwaEVvblo3NG8xOGtMZHlLdEs0Qi1iSGVhM1RYcVg4ZlhjU0VfYW9ReFk2cU1DdXVWMzVweElzQjkyN0ZZUFZjTDNaZmk4TF9jTnhGZDVDRnRuVWxaaUhxckxQTEJQYVJmTERxRFlGaFpNSGc?oc=5",
-                "title": "Poland signs contract with Palantir worth $300 mln over 5 years - Reuters",
+                "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmaHVqdkxNZVdKWERyTmp6U1VTRHdub05tMHZSRHlrd0MwajF1aDdWeW5YT2JHMXpSeTR5a3RXcG1PeUQ4S244U2xLT1NYTlRaajVDb0RGN1FlTjJINk1QQmdrRzFRMVhpa2ZuNU1PbTR5cWVtcGVtVlIybw?oc=5",
+                "title": "Palantir Stock Tumbles as Wall Street Finds Problems in Big Earnings Beat - Barron's",
+                "date": "2026-11-03"
+              }
+            ]
+          }
+        ],
+        "reason": "뉴스·공시 접수·거래대금(설정 시) 관찰. 외국인/기관 수급 등 5대 절대 기준 미검증"
+      },
+      {
+        "theme": "배터리·전고체",
+        "status": "observation_only",
+        "criteria": {
+          "turnover": "not_verified",
+          "flows": "not_verified",
+          "index": "not_verified",
+          "spread": "not_verified",
+          "macro": "not_verified"
+        },
+        "missingIndicators": [
+          "증시 거래대금 순위·시가총액",
+          "외국인·기관/연기금 3~5일 누적 수급",
+          "지수 견인·하방 방어",
+          "대장주→2·3등주→부품·소재 확산",
+          "글로벌 CAPEX·정책·신고가"
+        ],
+        "relatedStocks": [
+          {
+            "code": "247540",
+            "name": "에코프로비엠",
+            "market": "KR",
+            "theme": "배터리",
+            "newsStage": "news_signal",
+            "newsMatches": 10,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_configured",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_connected",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFoxNWRQc1M2RkxTWGZULXV2czFKTFJwa3g3R1V2cnJKNkJSMVgxaWRRMW5VaXJTWFN1Q1NLbFg0Z2xtRk16ZzJnN0prTEJGamNhaTY3ZXdDUE9lOTg1M1RxYmw2VnpfV2JlaGluSUQ0UU85dGtkN0N4c3hiSzRGNW14RUhKMnJQ?oc=5",
+                "title": "[에코프로비엠] 에코프로비엠, 헝가리 공장 정상화와 신규 수주 임박...이제 남은 건 출하 회복 (2026년_3Q) - 네이버 프리미엄콘텐츠",
+                "date": "2026-11-09"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xbnFTRldHcVJmZDRHMGFGaDU5Qmx6bFlSQnhUdU5GODlpNHNYeEdGN1NOakVXOU9Da21LLUQwcHlzV3VzY25BNF9ua2VZNTBVYXlOelZn?oc=5",
+                "title": "에코프로비엠, LFP 본격 참전…수주 속도·캐파 확대 관건 - 지디넷코리아",
+                "date": "2026-11-11"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FMERKaGxoSm1sMFpQc0xnNTB0ckp3QnBfUGtEdjRmWDFwbnBFbF9RRkVwVUlnUDlJa0Z4bkRkc2NUNE1RS1FlZWFMSm45cUVYQk1jNlBXcnBDRFNrQmNMTWJtc0tkU3pR?oc=5",
+                "title": "에코프로비엠, 유증 통해 8861억원 조달한다…인니 니켈 제련소 집중 투자 - CEO스코어데일리",
+                "date": "2026-10-13"
+              }
+            ]
+          },
+          {
+            "code": "006400",
+            "name": "삼성SDI",
+            "market": "KR",
+            "theme": "배터리",
+            "newsStage": "news_signal",
+            "newsMatches": 16,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_configured",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_connected",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5May1ZSUxYaGRFdWFCVXZtWkpjQmJfdi1HXzVpUmtLTEM4cC1ab1BQM2ZNTkhXUXpVYUxQWmZReXlXWjh6VHJkU2lrdTNxRXUzUnhpaTBqaHZGcHfSAWBBVV95cUxOOUR3RFNLTkpjMGVGQkhzLWxIRW9BY1pMOE0yaWRWTDZJOGVKSGRYSjNZYTlZVFpYaUxuSnh6ZkU4LVR4MlRmQTBNOWcyd3dwTnVZc1U4WlNYOHdjWE1PcEE?oc=5",
+                "title": "3분기 K배터리 실적전망은…LG엔솔·삼성SDI '맑음' SK온 '흐림' - 연합뉴스",
+                "date": "2026-10-19"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YdU1PUVpGQ1FyZlJ4UzZ6bWVNeWROS3FyNGQ3ZzdXWmtVOWtUSWJtUXhTcWVDbE1hSmtqUHhNV0pvVTdyR1pkSUFOZkxyQQ?oc=5",
+                "title": "ESS 올라탄 K배터리…LG엔솔·삼성SDI 3분기 실적 기대감↑ - 전자신문",
+                "date": "2026-10-12"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRmxiWi1tV1V6My1zOXpoZEhJUmxNb2g4SF9wUHdrUmNaSmQtWUtvYW1RNGtEMVliSUR0Qlk3RHp5UjVUNzBPSWxZQVZWbXhsVVNYTml5ZkgwYXR0YVM2QlpGX1hXQXVYS2pYY29jbUo?oc=5",
+                "title": "증권가, 삼성SDI 3Q 실적 호조 예상…\"일회성 요인 반영\" - 연합인포맥스",
+                "date": "2026-10-11"
+              }
+            ]
+          },
+          {
+            "code": "457190",
+            "name": "이수스페셜티케미컬",
+            "market": "KR",
+            "theme": "전고체",
+            "newsStage": "news_signal",
+            "newsMatches": 15,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_configured",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_connected",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxWkw2dV9RMG9oQnpVb1ZrSXk2VmN6LUktdEhDTHVGa1ROV21EdjBDQTlaNzNWZF94RVdxS1N2NE05VWZlOG1TWUZnSnFrcS1ObWJvMFNkZU1kY3hQclVsMG11eEZ2dkdlck01SG56eEk?oc=5",
+                "title": "이수스페셜티케미컬, 10월 황화리튬 상업생산 돌입…전고체 배터리 '원가 장벽' 깬다 - 리드경제",
+                "date": "2026-09-30"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LS01XR2tPbFhYZWZJemdPUW9lSkxISFZQcTRreTV5Nld3dGZ5U1pWX2Q0V21VXzZYSUl5aDJjcnkzUFFJMkp0Y01FYl84RmYzeGhfeFE5a2FPUQ?oc=5",
+                "title": "이수스페셜티케미컬, 황화리튬 마더플랜트 준공…전고체 소재 양산 채비 - 브릿지경제",
+                "date": "2026-10-19"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVnlubThOQ2xkS1JWUkxpbnNqQk5DSFZuakgyaWtlaVJFTkNFc3ZqM2I5TTh5aWxacFgyN1VSZHRFOGkyaWJVQlZTNkMycG4wSEt3MGVCTXUtckkwRUR4LVRRZTZEaXFKTWpxbG5CYWxuYzNBcGxQVzZCbWpfQVFQQWw2SENKUQ?oc=5",
+                "title": "이수스페셜티케미컬, 황화리튬 마더플랜트 준공…전고체 배터리 양산 기반 확보 - 글로벌이코노믹",
+                "date": "2026-10-19"
+              }
+            ]
+          }
+        ],
+        "reason": "뉴스·공시 접수·거래대금(설정 시) 관찰. 외국인/기관 수급 등 5대 절대 기준 미검증"
+      },
+      {
+        "theme": "전력망·전력기기",
+        "status": "observation_only",
+        "criteria": {
+          "turnover": "not_verified",
+          "flows": "not_verified",
+          "index": "not_verified",
+          "spread": "not_verified",
+          "macro": "not_verified"
+        },
+        "missingIndicators": [
+          "증시 거래대금 순위·시가총액",
+          "외국인·기관/연기금 3~5일 누적 수급",
+          "지수 견인·하방 방어",
+          "대장주→2·3등주→부품·소재 확산",
+          "글로벌 CAPEX·정책·신고가"
+        ],
+        "relatedStocks": [
+          {
+            "code": "267260",
+            "name": "HD현대일렉트릭",
+            "market": "KR",
+            "theme": "전력망",
+            "newsStage": "news_signal",
+            "newsMatches": 14,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_configured",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_connected",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTjhHeVFGXy1zUmZuUFMwbmJMUzlwUjJmdmdvcUZqdl8wQmpuZjV4Z1hEUWZvZk9HeElQLWRJVW9mYUtRSWp5SHFMUHdVT0pUMG94WjhyQnB2QjBic1NBekhGWlhlbDhUbG9zcTN2OW81Zw?oc=5",
+                "title": "HD현대일렉트릭, 美 전력시장 입지 강화…AI 데이터센터 수주 확대 - 프라임경제",
+                "date": "2026-10-13"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jNUdQRjZ3eXNyWFduS1JlWmlxRkVBSzRwNWxYTGVfaDFoOWV4ZjQtNlZ3WlE3dVc3WmlwdEVMTU8tVmNLM3c4TFVuRWRJalRHUm5ucWFpd0VsZw?oc=5",
+                "title": "美서 수주 쏟아지는데 주가는 반토막…HD현대일렉트릭, 회복 가능성은? - 한국경제",
+                "date": "2026-10-02"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSWEF0OEJBZkFnTnNaZV9rS1ZLSU5keXJNUkpmbVhRUWY4d2hNVUdTUzJfQ3NMRDdzV1RJRUFMdFdKZXNnQmZaWEpUbEoySUtWUWxPUHZJV3F1UGVkVkxz?oc=5",
+                "title": "HD현대일렉트릭 \"빅테크 발주 요구 계속…내년 배전변압기 매출 3000억원 전망\" - MTN 머니투데이방송",
+                "date": "2026-10-27"
+              }
+            ]
+          },
+          {
+            "code": "298040",
+            "name": "효성중공업",
+            "market": "KR",
+            "theme": "전력기기",
+            "newsStage": "news_signal",
+            "newsMatches": 21,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_configured",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_connected",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNmpXbG5kSUcxT01VMkpFZ1llVmF0SU9BUHJjV2hOWlFjYWhXTXFWdlVmdjFsVnBIZEN2SUpROEFBdUc5XzU5UndRT3Q0MU84MnREQjhaX1JCUQ?oc=5",
+                "title": "효성중공업, 3분기 실적 눈높이 하향에 6%대 약세 - 한국경제",
+                "date": "2026-10-12"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50cGNnOWpaUDlnRHBWczQtU0xkSmxtS0N3MmdFYXY4Z0JzUWxmSmJuSEFGRERNVk9ydDFmNlRyaFpHRXNwVFFhUmlCa1ZGRFRSeEJNRUFoTVVJSDl0RnYxMTA1eGpaalRLQlVaNXpXN3djeXM?oc=5",
+                "title": "효성중공업 사무직노조 파업 앞두고 협상 재개하나, 쟁점은 '생산직과 복지 차등' '성과급 인상' - 비즈니스포스트",
+                "date": "2026-11-11"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pZG5qWmY1UnFMenVSazFveHozZlVCbXNfY0JzSUlqeWF6ZmdTWE00WWNLSkpGaE9pYm5COFI0aFZoMXVhakVFX24zTWw5MzR2Tlg1cGQwYmhlaEnSAWBBVV95cUxPQnZhcGV4NU9lVW1NQVZrZzVtcXJTZ1ZIZlgzN3V1M2Jfa29NUjc0X2xyNU40SVVrMXQ0Q0U0Q3VsRWl2YzZ3Tk9wYkZBQ29ra2dVWU5fN29LdDRDR3duR0E?oc=5",
+                "title": "효성중공업, 미국 빅테크와 3천865억원 변압기 공급 계약 - 연합뉴스",
+                "date": "2026-09-15"
+              }
+            ]
+          },
+          {
+            "code": "GEV",
+            "name": "GE Vernova",
+            "market": "US",
+            "theme": "전력기기",
+            "newsStage": "news_signal",
+            "newsMatches": 7,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_applicable",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_applicable",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXQzamUxcm13czNaMEZ4bnRoT2Q5Ykdnd2pGc0tFZW11MGpNaTAzdjl3OENOTU1uM2VoSVBHWE1Ud1ZkcXZwVTB1NFFmQklMSUdKUVpaNXB2c19WdmtoVHJCNjVORXR3cE1ibXVfQ3ZXc002ejBUX2ZhR0VHVmgzbktja29nTnZSNG5HNjVKb1ZlbmdTR3JPUjA5aUdlcW5NeU5nOF9ZbHdfVzZPVkxZbXd6SC1xZw?oc=5",
+                "title": "GE Vernova in $9B deal to buy high-voltage manufacturer as gas turbine orders slow - Utility Dive",
+                "date": "2026-10-29"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZV9nczZ1QmcwTGV2MWkxeVJvbzN3cTNHejMtVUFqNFFJY3ItVkhsR1pGZmU1cDZheVdDQlVQUXFUNG15YXdMdThpY09tbTVDNmJVLVhVMHRtNWZuVE1rbFM5T0s2S3JSdUx3X1JSakJoNVRsR05BbWRZUTdyZ3RnaFlhQ0liRVdLcUQxSFB0THJTYVBEU1dwdlhfNWNveHh4SnM5bnc3cXhiVUZNb2k2SnhCdw?oc=5",
+                "title": "GE Vernova to spend $34.5M expanding Louisiana transformer manufacturing capacity - Utility Dive",
+                "date": "2026-11-10"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnpiZDNtTHd6SzJzTXFHUmJ6RkFsMWxuZ2ZKRDFNRHB6SkpWa1RPbmdUZkM1MUUyck1XR1Fuamh2cnl4LVE5ekdUQWhUZkgxNHAyMFlPZENjTWxWM20yVFFGZlNhSnJyYlhwT21vNERQZUJfeE9hMElaZEV2cW1yZUZqbHAxSDJPSE54SnBnYUcwczA5SXZPajU2YUotZ0gxMlIxUk0xWTJzc3VxaFZrSzlTcngtZDNPYnNRYXF3NzJVaDRZQ1NR?oc=5",
+                "title": "GE Vernova-powered projects receive 2026 POWER Magazine Awards for advancements in energy efficiency and decarbonization - GE Vernova",
+                "date": "2026-10-05"
+              }
+            ]
+          }
+        ],
+        "reason": "뉴스·공시 접수·거래대금(설정 시) 관찰. 외국인/기관 수급 등 5대 절대 기준 미검증"
+      },
+      {
+        "theme": "로봇·자율주행",
+        "status": "observation_only",
+        "criteria": {
+          "turnover": "not_verified",
+          "flows": "not_verified",
+          "index": "not_verified",
+          "spread": "not_verified",
+          "macro": "not_verified"
+        },
+        "missingIndicators": [
+          "증시 거래대금 순위·시가총액",
+          "외국인·기관/연기금 3~5일 누적 수급",
+          "지수 견인·하방 방어",
+          "대장주→2·3등주→부품·소재 확산",
+          "글로벌 CAPEX·정책·신고가"
+        ],
+        "relatedStocks": [
+          {
+            "code": "277810",
+            "name": "레인보우로보틱스",
+            "market": "KR",
+            "theme": "로봇",
+            "newsStage": "news_signal",
+            "newsMatches": 22,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_configured",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_connected",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtQWU2bmdfOHlSWnUybk9CX2xSY3FJazZya0lMckExTk1sTUNFWWN4UjYtbDBsYmdQbmlSanUwa0VIS25aWG9Fc2ZsOV8wY2IzbFhuOGV5c1NSVjVEcUdhVzNzZEdPVDc1aUlQanAxSEY?oc=5",
+                "title": "레인보우로보틱스 \"양팔로봇, 57일 만에 개발…산업용 휴머노이드 확대\" - 연합인포맥스",
+                "date": "2026-11-04"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqTEVyZVNsdGg3ZFEwNEoteFJZN2VDX1Y2TmJRUU9oX00yVm1aY3F3S3dvaFJnb1BQWkhvODBQMnd1dTYwUS1BRDVLTWlfSmhrVF9QN3R3aVdWS3R5MG9naGRad3FHYXVtNk9ER2NnY2hTTU0?oc=5",
+                "title": "유진투자 \"레인보우로보틱스 성장 궤도, 삼성전자와 휴머노이드 협력이 핵심\" - 비즈니스포스트",
+                "date": "2026-11-23"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sV3EtdW85NTA3VVcwWlpFWVJvTEJXUEMzWlktOTBhNWlOOXgyWlRYVy1VUTdKYkdvdkM1R045U1U4VEdUZXViSzk0MUNJRzBUMC1nVXNyNDdmbGM1bmNnRGFtMkNqMWlINmV6TQ?oc=5",
+                "title": "레인보우로보틱스, 삼성전자 협력에 성장 본격화…로봇 양산 기대감↑ - 프라임경제",
+                "date": "2026-11-22"
+              }
+            ]
+          },
+          {
+            "code": "TSLA",
+            "name": "Tesla",
+            "market": "US",
+            "theme": "로봇·자율주행",
+            "newsStage": "news_signal",
+            "newsMatches": 7,
+            "officialStatus": "not_configured",
+            "filingCount": 0,
+            "marketDailyStatus": "not_applicable",
+            "turnoverRank": null,
+            "marketDataDate": null,
+            "legacyFlowStatus": "not_applicable",
+            "legacyFlowDate": null,
+            "sourceLinks": [
+              {
+                "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rRTRZdEQyQ0tYemI0R0tuYi04TWhxWEVoRGx6M3h3MWpWTzhRdnpvZTk4R2tSV09GX2dNS0p6ckxOMkpDd3NCbEViY1ZtOUNOU0JjejU5VjhoVTRIRjZ2SHBiOG0wbXY0NmVBUmFUTDFWZ01LSmZraHN4TdIBgAFBVV95cUxPdzZSSklMOG1fb1hCcUpGSmpyVDAxVlZuXzZ4ZDEwdkJhX2xoWXdVb1V5Vkp0b0tkekhaVHhoa2szSC0tejZ6aTYtb1JJUWo4aG90ZTN5UURiS19sMGhCUHFxZUdhdk9rd3JaN0xRVVk3OGZ0VkhZSjFDMU11dUJIVw?oc=5",
+                "title": "Tesla beats on earnings and sales even as auto revenue declines - CNBC",
+                "date": "2026-10-21"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUs2dGZKcXM0TldoNEJPdjNSbzVQMVB0UkpkTzhreFpwc2VuRjUteDZ2TzNtTGhNZDZkSEd4RTdFMzVsWkxpTWRDOTRzWVNpSlVXOVNkVlVYZU93ZzQ1aGVVUklHdUpLbWxuME1rWEU3WEFkUkgxa3E2TXkwdllpLVNPMjVKYVREV0NRVlFaRjJWQU1KMUxrX2hGRlZiZnJhQ3pLMlpTMk5XMDB5RWc?oc=5",
+                "title": "Italy gives green light to Tesla self-driving system ahead of EU approval - Reuters",
+                "date": "2026-11-20"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3Z3REp5RGw2dXhwWEtJNEw2dHh6OUNsX2thc0llSTdDR0kyWUtrVENkOHdJSVhEZThnaC1DdHNvblJXX3BjQWdRTVJfWlMtbUM2U0UwaXFqdmR0QXhwei1tX1VIX0dhZkVkLU1CaEVZQ0xJenZpLU54LTFjNEszT3pJYkREMzI3TjA4RWNPZ1oyQ0FXQXlhTE8ySFQ4bUpzS3h3?oc=5",
+                "title": "Tesla plans to acquire German manufacturing systems group EMAG - Reuters",
                 "date": "2026-11-27"
               }
             ]
@@ -1670,9 +2042,9 @@
                 "date": "2026-10-16"
               },
               {
-                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGVpQU1xc0hpTG9jZEFZTGFHY3JUeHc1aTdOZEROMW1oX1B1LWEySDBNTXg1RF9wVlpfSzAxNjc5N2hQWks5eGFET3V3YVZjbV9SblBQakE0c3M4Y2paejJuLTVoQ25UVGJpRjNQTnBTblIyc0ZSeDN5SkdVelhKbDJPc25TYUU?oc=5",
-                "title": "원자로 실물 제작 나선 두산에너빌리티…뉴스케일은 대형 계약 전 숨고르기 - 글로벌이코노믹",
-                "date": "2026-11-07"
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY25QSkxCbnRNbTViR2VuYjN4RG5CRFl3RHRkUnMweWwwaUpiR3pOWEpWZDM0Xy1JWFdidWtIRlNlV2ZXX3l2VlF0WGtyMjdTY01EQ05COEJtVGRVaFNhOEtDSml2dkV1ZjJ5aFFkNVhJWWh3elhtS3lfNExSQXNtbTQ2ZkI3aVk2?oc=5",
+                "title": "기후 위기 탈출구 찾는 인도네시아, 두산에너빌리티 창원 원전 주기기 공장 직접 살폈다 - 글로벌이코노믹",
+                "date": "2026-11-09"
               },
               {
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oX0gzaEFRX1pYOHoxNGlvdXJ1YTJsczBIMkF0VzFDSlVrWVNZLWg0UE1JSERPcnRfR3RXYmR5QS05THlSdzdjcDJVZEkxdEdlOW1zWnZBLVJZbEVWcDloeXJjbTZ1UWRfWXQ5anVsd2hQWFZYMnfSAWZBVV95cUxNZ0pUbEhCejdTdF95ZXRYdzBWM2tCaGw5QzZGMXo1eWZCSzkxanU2MU1URjhJeDV2Mkl1R29MOFhDR2xZNkkxRHNwMTJ3LWhxWjVWQ3JmUGtTcnMzVGVHMGlNNXJOMkE?oc=5",
@@ -1717,144 +2089,6 @@
         "reason": "뉴스·공시 접수·거래대금(설정 시) 관찰. 외국인/기관 수급 등 5대 절대 기준 미검증"
       },
       {
-        "theme": "전력망·전력기기",
-        "status": "observation_only",
-        "criteria": {
-          "turnover": "not_verified",
-          "flows": "not_verified",
-          "index": "not_verified",
-          "spread": "not_verified",
-          "macro": "not_verified"
-        },
-        "missingIndicators": [
-          "증시 거래대금 순위·시가총액",
-          "외국인·기관/연기금 3~5일 누적 수급",
-          "지수 견인·하방 방어",
-          "대장주→2·3등주→부품·소재 확산",
-          "글로벌 CAPEX·정책·신고가"
-        ],
-        "relatedStocks": [
-          {
-            "code": "267260",
-            "name": "HD현대일렉트릭",
-            "market": "KR",
-            "theme": "전력망",
-            "newsStage": "news_signal",
-            "newsMatches": 13,
-            "officialStatus": "not_configured",
-            "filingCount": 0,
-            "marketDailyStatus": "not_configured",
-            "turnoverRank": null,
-            "marketDataDate": null,
-            "legacyFlowStatus": "not_connected",
-            "legacyFlowDate": null,
-            "sourceLinks": [
-              {
-                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTjhHeVFGXy1zUmZuUFMwbmJMUzlwUjJmdmdvcUZqdl8wQmpuZjV4Z1hEUWZvZk9HeElQLWRJVW9mYUtRSWp5SHFMUHdVT0pUMG94WjhyQnB2QjBic1NBekhGWlhlbDhUbG9zcTN2OW81Zw?oc=5",
-                "title": "HD현대일렉트릭, 美 전력시장 입지 강화…AI 데이터센터 수주 확대 - 프라임경제",
-                "date": "2026-10-13"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jNUdQRjZ3eXNyWFduS1JlWmlxRkVBSzRwNWxYTGVfaDFoOWV4ZjQtNlZ3WlE3dVc3WmlwdEVMTU8tVmNLM3c4TFVuRWRJalRHUm5ucWFpd0VsZw?oc=5",
-                "title": "美서 수주 쏟아지는데 주가는 반토막…HD현대일렉트릭, 회복 가능성은? - 한국경제",
-                "date": "2026-10-02"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSWEF0OEJBZkFnTnNaZV9rS1ZLSU5keXJNUkpmbVhRUWY4d2hNVUdTUzJfQ3NMRDdzV1RJRUFMdFdKZXNnQmZaWEpUbEoySUtWUWxPUHZJV3F1UGVkVkxz?oc=5",
-                "title": "HD현대일렉트릭 \"빅테크 발주 요구 계속…내년 배전변압기 매출 3000억원 전망\" - MTN 머니투데이방송",
-                "date": "2026-10-27"
-              }
-            ]
-          },
-          {
-            "code": "GEV",
-            "name": "GE Vernova",
-            "market": "US",
-            "theme": "전력기기",
-            "newsStage": "news_signal",
-            "newsMatches": 8,
-            "officialStatus": "not_configured",
-            "filingCount": 0,
-            "marketDailyStatus": "not_applicable",
-            "turnoverRank": null,
-            "marketDataDate": null,
-            "legacyFlowStatus": "not_applicable",
-            "legacyFlowDate": null,
-            "sourceLinks": [
-              {
-                "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFIya25NanlSdXBFYmoydFIzU2NTSDVCaXFBWHFJN1FXaDhoUjBWeFZodkJzZzlRMWwzZHA4NDRhUGxxU202eFBrdnl1bXd1UUZYU0I5NHIyMXFjazJMdUZlTENzcm1EUmV2UUY1eURSZ21KN2E1d0E2QTBPc1JnMGE5Y0hTUjN3Y1BlYWNybDU1TGJoMk1uRkM4ZDlxWUJaMlFQX1JWeDlpaVlRNlJjbFB3VWlwUFVrUEtSLUpn?oc=5",
-                "title": "GE Vernova to Buy Grid-Equipment Manufacturer for $9 Billion as Energy Demand Grows - WSJ",
-                "date": "2026-10-28"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXQzamUxcm13czNaMEZ4bnRoT2Q5Ykdnd2pGc0tFZW11MGpNaTAzdjl3OENOTU1uM2VoSVBHWE1Ud1ZkcXZwVTB1NFFmQklMSUdKUVpaNXB2c19WdmtoVHJCNjVORXR3cE1ibXVfQ3ZXc002ejBUX2ZhR0VHVmgzbktja29nTnZSNG5HNjVKb1ZlbmdTR3JPUjA5aUdlcW5NeU5nOF9ZbHdfVzZPVkxZbXd6SC1xZw?oc=5",
-                "title": "GE Vernova in $9B deal to buy high-voltage manufacturer as gas turbine orders slow - Utility Dive",
-                "date": "2026-10-29"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObF9CRlpMQ1Vnb3hHT19ZaXJ2UjFrOVdORXRNVEp6TnZSMjRlcFpKVllVdDNTYWQ2V3FpMnRLMlI0SEhmQmh3bDBrUHI0SEQtaFFiQ0tyTzVteFpWb19lMkZyaThLLS13UExxVG1EaVNaZGxEZHFJYXBDVUI4cVpNU3dGSGc3amJUcEFMdGlES3FFVl9IeHg0X3UtMEQtR25SYWtNTEFSS3pQRGNUZEE?oc=5",
-                "title": "GE Vernova boosts grid push with $9 billion Trench deal, lifts revenue forecast - Reuters",
-                "date": "2026-10-28"
-              }
-            ]
-          }
-        ],
-        "reason": "뉴스·공시 접수·거래대금(설정 시) 관찰. 외국인/기관 수급 등 5대 절대 기준 미검증"
-      },
-      {
-        "theme": "로봇·자율주행",
-        "status": "observation_only",
-        "criteria": {
-          "turnover": "not_verified",
-          "flows": "not_verified",
-          "index": "not_verified",
-          "spread": "not_verified",
-          "macro": "not_verified"
-        },
-        "missingIndicators": [
-          "증시 거래대금 순위·시가총액",
-          "외국인·기관/연기금 3~5일 누적 수급",
-          "지수 견인·하방 방어",
-          "대장주→2·3등주→부품·소재 확산",
-          "글로벌 CAPEX·정책·신고가"
-        ],
-        "relatedStocks": [
-          {
-            "code": "277810",
-            "name": "레인보우로보틱스",
-            "market": "KR",
-            "theme": "로봇",
-            "newsStage": "news_signal",
-            "newsMatches": 28,
-            "officialStatus": "not_configured",
-            "filingCount": 0,
-            "marketDailyStatus": "not_configured",
-            "turnoverRank": null,
-            "marketDataDate": null,
-            "legacyFlowStatus": "not_connected",
-            "legacyFlowDate": null,
-            "sourceLinks": [
-              {
-                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtQWU2bmdfOHlSWnUybk9CX2xSY3FJazZya0lMckExTk1sTUNFWWN4UjYtbDBsYmdQbmlSanUwa0VIS25aWG9Fc2ZsOV8wY2IzbFhuOGV5c1NSVjVEcUdhVzNzZEdPVDc1aUlQanAxSEY?oc=5",
-                "title": "레인보우로보틱스 \"양팔로봇, 57일 만에 개발…산업용 휴머노이드 확대\" - 연합인포맥스",
-                "date": "2026-11-04"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43Qi1icGpXc2JadFBjempmWWxDdGtHTUJQVllILXFRM0NUdVpac2o1aWp3eWhsU1I5VDVSZmtxWW5aWWdRMjBxTVQ5Wk9yS0hsMzBKWWI3MG90YS15aHcw?oc=5",
-                "title": "[K-피지컬AI] ①삼성 품에 안긴 레인보우로보틱스…로봇 사업 역할 어디까지 - 스마트투데이",
-                "date": "2026-10-01"
-              },
-              {
-                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRVFwbEl0UmlLMEZhN0NqN0NnUkV2bG9hYkR4aHpqLWk5TTQ1aDcyMDlWZklPNDNDbjYyQjBHNjRfSmRFNWdyY1RUQ2RSWURuSFI0MTJDOG1oc2NxNi1xZmJYQW1xaDZT?oc=5",
-                "title": "레인보우로보틱스, 협동로봇 넘어 휴머노이드…상반기 매출비 40% 돌파 - 녹색경제신문",
-                "date": "2026-08-31"
-              }
-            ]
-          }
-        ],
-        "reason": "뉴스·공시 접수·거래대금(설정 시) 관찰. 외국인/기관 수급 등 5대 절대 기준 미검증"
-      },
-      {
         "theme": "바이오",
         "status": "observation_only",
         "criteria": {
@@ -1878,7 +2112,7 @@
             "market": "KR",
             "theme": "바이오",
             "newsStage": "news_signal",
-            "newsMatches": 15,
+            "newsMatches": 16,
             "officialStatus": "not_configured",
             "filingCount": 0,
             "marketDailyStatus": "not_configured",
@@ -1893,14 +2127,14 @@
                 "date": "2026-11-10"
               },
               {
-                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZnRvRVZvckhVN2M1WTJlb1d6dHNUREQ3dlZZWmZpNDZ0Q0RUUmVKNXFmZXNhTTM3d1BUbDRQRzRwTEs1OFNDS3hZTldjOUhMVE1EdkpR?oc=5",
-                "title": "셀트리온, 코센틱스 바이오시밀러 호주 품목허가 신청 - 데일리팜",
-                "date": "2026-11-12"
-              },
-              {
                 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrTHNwckRnNnp3YVpJQ0h4WDY4czRYSlV5STYyVjAyd3Y2Z2FkeHpXSjAzNE9mRWs5OUc1d0o0ZkRzdmljNVBPbTRCMkNZRENRSS1fQUtKb19vLXpjUE9KR0hRNThZN25J?oc=5",
                 "title": "씽크풀 : [실적속보]셀트리온, 올해 3Q 매출액 급증 1조5755억원... 전년동기比 53%↑ (연결) - ThinkPool",
                 "date": "2026-11-16"
+              },
+              {
+                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZnRvRVZvckhVN2M1WTJlb1d6dHNUREQ3dlZZWmZpNDZ0Q0RUUmVKNXFmZXNhTTM3d1BUbDRQRzRwTEs1OFNDS3hZTldjOUhMVE1EdkpR?oc=5",
+                "title": "셀트리온, 코센틱스 바이오시밀러 호주 품목허가 신청 - 데일리팜",
+                "date": "2026-11-12"
               }
             ]
           }
@@ -1931,7 +2165,7 @@
             "market": "KR",
             "theme": "유리기판·첨단소재",
             "newsStage": "news_signal",
-            "newsMatches": 22,
+            "newsMatches": 18,
             "officialStatus": "not_configured",
             "filingCount": 0,
             "marketDailyStatus": "not_configured",
@@ -1984,7 +2218,7 @@
             "market": "KR",
             "theme": "플랜트·자동화",
             "newsStage": "news_signal",
-            "newsMatches": 27,
+            "newsMatches": 25,
             "officialStatus": "not_configured",
             "filingCount": 0,
             "marketDailyStatus": "not_configured",
@@ -2017,6 +2251,46 @@
     "confirmedLeaders": [],
     "oneYearWatch": [
       {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "KR",
+        "theme": "AI·HBM",
+        "newsStage": "news_signal",
+        "newsMatches": 5,
+        "officialStatus": "not_configured",
+        "filingCount": 0,
+        "marketDailyStatus": "not_configured",
+        "turnoverRank": null,
+        "marketDataDate": null,
+        "legacyFlowStatus": "not_connected",
+        "legacyFlowDate": null,
+        "sourceLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RbWFPRmUyMjltVDdGN0JoYnVham1kVHJuLWY0NmxVYUxMckNGWTl3NUdDcFlma1k1RTBwZmFZNWVPb25oQWpPR09BRkFxMEM1a0NzYlhwR3hmcFFCdGFoallB?oc=5",
+            "title": "SK하이닉스, 2026년 3분기 경영실적 발표 - SK hynix",
+            "date": "2026-10-28"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vdGd0a2hvcUc3TFl1SUlOVExDa3NnQUVkaUQ3WE41MjlPLThmSnBxU1NmLVc5RkY2OU4wbl9vZEZkS21BV1JRNGxYQmQxS2Y1LV9nRW9aaVJoSzjSAWBBVV95cUxPQy1lUlk1RDh5aW1tQktCQ09Ed1NjSnM2ZXZWWWJXWW9Id01nQm9BN3htb0hJWVRUR0l4X2xMb3MwS2tkOEVibEw0SG9rbVBWaU4xMUJXUkNrUnhIckpkcWI?oc=5",
+            "title": "SK하이닉스, '파격적 성과급' 기대감 속 하반기 생산직 채용 - 연합뉴스",
+            "date": "2026-11-11"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80UzRVZmRBMDItcXlRemt0N1h0d3doTFgtajFOeHFBVlQzSEFBV3JPdmxDeFJ0dHhIYVpjWnhvanJnYkNjekxIOU1ubmhfMUFjWWZ5LXp1N3U2Zw?oc=5",
+            "title": "\"SK하이닉스, 3분기 영업익 80조 '깜짝 실적'…목표가↑\"-메리츠 - 한국경제",
+            "date": "2026-10-12"
+          }
+        ],
+        "status": "observation_only",
+        "futureHorizon": "unverified",
+        "requiredNext": [
+          "거래대금 증가 추세",
+          "외국인·기관 연속 수급",
+          "수주·재무 내용 검증",
+          "밸류체인 확산"
+        ]
+      },
+      {
         "code": "042700",
         "name": "한미반도체",
         "market": "KR",
@@ -2042,9 +2316,9 @@
             "date": "2026-11-05"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oNHd2ZE4wcVVFU2YtcUp6STFOOHpsZnVibnB3SnF1QzdfR2szMEY0aFVWSldCOXBYdzktOG1vblNXanV3WjRqTlhwUGQzdUI1N0RadFhjNV9vSUxpdkwxaTNR?oc=5",
-            "title": "한미반도체, 세미콘 웨스트 출격… HBM4 본더·2.5D 패키징 장비로 美 정조준 - 디지털데일리",
-            "date": "2026-10-14"
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiekhCRkwwb0c4U2tXdzNVTG9DbU1PSVhZeVVhZ1VGWTJLWVZlY2FuTi1ENm5sdkszLWJ1aVZVOEFnTEo1NjR4LU10LXZzeUZ3RzFZRmx2Q25wQnhxSXlfdjc4UjhLT0NfZ2c?oc=5",
+            "title": "“삼성그룹 환영”…15년 전 ‘특허 악연’ 털어낸 한미반도체 - 한겨레",
+            "date": "2026-10-07"
           }
         ],
         "status": "observation_only",
@@ -2062,7 +2336,7 @@
         "market": "KR",
         "theme": "유리기판·첨단소재",
         "newsStage": "news_signal",
-        "newsMatches": 22,
+        "newsMatches": 18,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2117,9 +2391,9 @@
             "date": "2026-10-16"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGVpQU1xc0hpTG9jZEFZTGFHY3JUeHc1aTdOZEROMW1oX1B1LWEySDBNTXg1RF9wVlpfSzAxNjc5N2hQWks5eGFET3V3YVZjbV9SblBQakE0c3M4Y2paejJuLTVoQ25UVGJpRjNQTnBTblIyc0ZSeDN5SkdVelhKbDJPc25TYUU?oc=5",
-            "title": "원자로 실물 제작 나선 두산에너빌리티…뉴스케일은 대형 계약 전 숨고르기 - 글로벌이코노믹",
-            "date": "2026-11-07"
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY25QSkxCbnRNbTViR2VuYjN4RG5CRFl3RHRkUnMweWwwaUpiR3pOWEpWZDM0Xy1JWFdidWtIRlNlV2ZXX3l2VlF0WGtyMjdTY01EQ05COEJtVGRVaFNhOEtDSml2dkV1ZjJ5aFFkNVhJWWh3elhtS3lfNExSQXNtbTQ2ZkI3aVk2?oc=5",
+            "title": "기후 위기 탈출구 찾는 인도네시아, 두산에너빌리티 창원 원전 주기기 공장 직접 살폈다 - 글로벌이코노믹",
+            "date": "2026-11-09"
           },
           {
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oX0gzaEFRX1pYOHoxNGlvdXJ1YTJsczBIMkF0VzFDSlVrWVNZLWg0UE1JSERPcnRfR3RXYmR5QS05THlSdzdjcDJVZEkxdEdlOW1zWnZBLVJZbEVWcDloeXJjbTZ1UWRfWXQ5anVsd2hQWFZYMnfSAWZBVV95cUxNZ0pUbEhCejdTdF95ZXRYdzBWM2tCaGw5QzZGMXo1eWZCSzkxanU2MU1URjhJeDV2Mkl1R29MOFhDR2xZNkkxRHNwMTJ3LWhxWjVWQ3JmUGtTcnMzVGVHMGlNNXJOMkE?oc=5",
@@ -2142,7 +2416,7 @@
         "market": "KR",
         "theme": "전력망",
         "newsStage": "news_signal",
-        "newsMatches": 13,
+        "newsMatches": 14,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2177,12 +2451,52 @@
         ]
       },
       {
+        "code": "298040",
+        "name": "효성중공업",
+        "market": "KR",
+        "theme": "전력기기",
+        "newsStage": "news_signal",
+        "newsMatches": 21,
+        "officialStatus": "not_configured",
+        "filingCount": 0,
+        "marketDailyStatus": "not_configured",
+        "turnoverRank": null,
+        "marketDataDate": null,
+        "legacyFlowStatus": "not_connected",
+        "legacyFlowDate": null,
+        "sourceLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNmpXbG5kSUcxT01VMkpFZ1llVmF0SU9BUHJjV2hOWlFjYWhXTXFWdlVmdjFsVnBIZEN2SUpROEFBdUc5XzU5UndRT3Q0MU84MnREQjhaX1JCUQ?oc=5",
+            "title": "효성중공업, 3분기 실적 눈높이 하향에 6%대 약세 - 한국경제",
+            "date": "2026-10-12"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50cGNnOWpaUDlnRHBWczQtU0xkSmxtS0N3MmdFYXY4Z0JzUWxmSmJuSEFGRERNVk9ydDFmNlRyaFpHRXNwVFFhUmlCa1ZGRFRSeEJNRUFoTVVJSDl0RnYxMTA1eGpaalRLQlVaNXpXN3djeXM?oc=5",
+            "title": "효성중공업 사무직노조 파업 앞두고 협상 재개하나, 쟁점은 '생산직과 복지 차등' '성과급 인상' - 비즈니스포스트",
+            "date": "2026-11-11"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pZG5qWmY1UnFMenVSazFveHozZlVCbXNfY0JzSUlqeWF6ZmdTWE00WWNLSkpGaE9pYm5COFI0aFZoMXVhakVFX24zTWw5MzR2Tlg1cGQwYmhlaEnSAWBBVV95cUxPQnZhcGV4NU9lVW1NQVZrZzVtcXJTZ1ZIZlgzN3V1M2Jfa29NUjc0X2xyNU40SVVrMXQ0Q0U0Q3VsRWl2YzZ3Tk9wYkZBQ29ra2dVWU5fN29LdDRDR3duR0E?oc=5",
+            "title": "효성중공업, 미국 빅테크와 3천865억원 변압기 공급 계약 - 연합뉴스",
+            "date": "2026-09-15"
+          }
+        ],
+        "status": "observation_only",
+        "futureHorizon": "unverified",
+        "requiredNext": [
+          "거래대금 증가 추세",
+          "외국인·기관 연속 수급",
+          "수주·재무 내용 검증",
+          "밸류체인 확산"
+        ]
+      },
+      {
         "code": "277810",
         "name": "레인보우로보틱스",
         "market": "KR",
         "theme": "로봇",
         "newsStage": "news_signal",
-        "newsMatches": 28,
+        "newsMatches": 22,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2197,14 +2511,14 @@
             "date": "2026-11-04"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43Qi1icGpXc2JadFBjempmWWxDdGtHTUJQVllILXFRM0NUdVpac2o1aWp3eWhsU1I5VDVSZmtxWW5aWWdRMjBxTVQ5Wk9yS0hsMzBKWWI3MG90YS15aHcw?oc=5",
-            "title": "[K-피지컬AI] ①삼성 품에 안긴 레인보우로보틱스…로봇 사업 역할 어디까지 - 스마트투데이",
-            "date": "2026-10-01"
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqTEVyZVNsdGg3ZFEwNEoteFJZN2VDX1Y2TmJRUU9oX00yVm1aY3F3S3dvaFJnb1BQWkhvODBQMnd1dTYwUS1BRDVLTWlfSmhrVF9QN3R3aVdWS3R5MG9naGRad3FHYXVtNk9ER2NnY2hTTU0?oc=5",
+            "title": "유진투자 \"레인보우로보틱스 성장 궤도, 삼성전자와 휴머노이드 협력이 핵심\" - 비즈니스포스트",
+            "date": "2026-11-23"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRVFwbEl0UmlLMEZhN0NqN0NnUkV2bG9hYkR4aHpqLWk5TTQ1aDcyMDlWZklPNDNDbjYyQjBHNjRfSmRFNWdyY1RUQ2RSWURuSFI0MTJDOG1oc2NxNi1xZmJYQW1xaDZT?oc=5",
-            "title": "레인보우로보틱스, 협동로봇 넘어 휴머노이드…상반기 매출비 40% 돌파 - 녹색경제신문",
-            "date": "2026-08-31"
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sV3EtdW85NTA3VVcwWlpFWVJvTEJXUEMzWlktOTBhNWlOOXgyWlRYVy1VUTdKYkdvdkM1R045U1U4VEdUZXViSzk0MUNJRzBUMC1nVXNyNDdmbGM1bmNnRGFtMkNqMWlINmV6TQ?oc=5",
+            "title": "레인보우로보틱스, 삼성전자 협력에 성장 본격화…로봇 양산 기대감↑ - 프라임경제",
+            "date": "2026-11-22"
           }
         ],
         "status": "observation_only",
@@ -2222,7 +2536,7 @@
         "market": "KR",
         "theme": "방산",
         "newsStage": "news_signal",
-        "newsMatches": 21,
+        "newsMatches": 20,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2257,12 +2571,52 @@
         ]
       },
       {
+        "code": "012450",
+        "name": "한화에어로스페이스",
+        "market": "KR",
+        "theme": "방산·우주",
+        "newsStage": "news_signal",
+        "newsMatches": 15,
+        "officialStatus": "not_configured",
+        "filingCount": 0,
+        "marketDailyStatus": "not_configured",
+        "turnoverRank": null,
+        "marketDataDate": null,
+        "legacyFlowStatus": "not_connected",
+        "legacyFlowDate": null,
+        "sourceLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0ZNeWkwMndhdGFQLUZJbC03QWJPWHE4Mlo4Y1lQNElmT3BkY1JQbWRnemlpRGJHUi1wNnNIVVY3SUV4bk50QlkxZElSMnVQV0ptcUREZWM5U0RkQVJwU2NXU0tfOGdabmNiWHVoRDNsWEJtWjhTSHZZdnR4RHlOaERzSXJ1UTZ5QnRZWWVB0gFmQVVfeXFMT1plb1dBUm9nNk9idy14OGF0NExNWE1kTDllSHJDU1dLcVg1RDM3UXJlVmgwS2VLNEtqQTZ4S2VYQXo4WkZUSTJLTDY5ZjJaalFHNF92VV92M0lQRFpSUkF2dmNMTkJR?oc=5",
+            "title": "한화에어로스페이스, 유도미사일 ‘천무’ 폴란드 공장 착공…“방산 협력 확대 이정표” - 동아일보",
+            "date": "2026-11-05"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EY1QtX3Fzcy1nY1BJU2lNdktfemxldVJYRGFDTWNvbXFucHZScEJ4WkEtVmVoSXpUZGRLMzg1YzZHZlpveVhBd3JGblBlWm9pZndqclU2N25VekRkV3c?oc=5",
+            "title": "천무, 지상 넘어 바다로…한화에어로스페이스, 美 해양방산 시장 공략 - 뉴스투데이",
+            "date": "2026-11-09"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xaDd3YmVadTljWjBqeEZXM1hRVm5NTTBJazJXQU1yZXRGSkZkbFhTcEtvNGEwa2VDeDhMUmlRV2t2cmNZN1Y2RnZBM1E2cmFPSU5RTDRnV25OaGhPY1pV?oc=5",
+            "title": "대신證 \"한화에어로스페이스, 3분기 실적 기대 하회…목표가 4.6%↓\" - 뉴스1",
+            "date": "2026-10-12"
+          }
+        ],
+        "status": "observation_only",
+        "futureHorizon": "unverified",
+        "requiredNext": [
+          "거래대금 증가 추세",
+          "외국인·기관 연속 수급",
+          "수주·재무 내용 검증",
+          "밸류체인 확산"
+        ]
+      },
+      {
         "code": "079550",
         "name": "LIG넥스원",
         "market": "KR",
         "theme": "방산",
         "newsStage": "news_signal",
-        "newsMatches": 11,
+        "newsMatches": 15,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2302,7 +2656,7 @@
         "market": "KR",
         "theme": "플랜트·자동화",
         "newsStage": "news_signal",
-        "newsMatches": 27,
+        "newsMatches": 25,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2342,7 +2696,7 @@
         "market": "KR",
         "theme": "배터리",
         "newsStage": "news_signal",
-        "newsMatches": 12,
+        "newsMatches": 10,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2382,7 +2736,7 @@
         "market": "KR",
         "theme": "배터리",
         "newsStage": "news_signal",
-        "newsMatches": 14,
+        "newsMatches": 16,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2392,19 +2746,19 @@
         "legacyFlowDate": null,
         "sourceLinks": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95cVY4eXFBX25VTXE2X05SY1VSM1l5NmxBZGNQdDV5NG4zYTNaa241STg5SUIyQVJhbU1Xai1Qd1pPYXAydC1iNnhYZkhkTEhXWkZYSnV3cUliZw?oc=5",
-            "title": "삼성SDI, '역대 최대' ESS 정부계약 63% 수주 - 한국경제",
-            "date": "2026-11-27"
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5May1ZSUxYaGRFdWFCVXZtWkpjQmJfdi1HXzVpUmtLTEM4cC1ab1BQM2ZNTkhXUXpVYUxQWmZReXlXWjh6VHJkU2lrdTNxRXUzUnhpaTBqaHZGcHfSAWBBVV95cUxOOUR3RFNLTkpjMGVGQkhzLWxIRW9BY1pMOE0yaWRWTDZJOGVKSGRYSjNZYTlZVFpYaUxuSnh6ZkU4LVR4MlRmQTBNOWcyd3dwTnVZc1U4WlNYOHdjWE1PcEE?oc=5",
+            "title": "3분기 K배터리 실적전망은…LG엔솔·삼성SDI '맑음' SK온 '흐림' - 연합뉴스",
+            "date": "2026-10-19"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjNiT0ZxRGlqeFBkYnZvSl93UFJlakhWcXhfbGdfVUR0alFoNkdTbU9Mby1VeEF2eVpkeUtMeURPWTFTNlFZZm9pQjdxcTdhYkxiWUJ3VHNBekh5Mll6NUR3bDB1LWhsNnNrU0pnZVhkdDJJNFBtN1NaOTlScDdsaW5UaWlNTE55TzNIUXlGYw?oc=5",
-            "title": "삼성SDI, 美서 수조원대 ESS 배터리 수주…블랙록 소유 에너지 기업에 공급 - 조선일보",
-            "date": "2026-11-16"
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YdU1PUVpGQ1FyZlJ4UzZ6bWVNeWROS3FyNGQ3ZzdXWmtVOWtUSWJtUXhTcWVDbE1hSmtqUHhNV0pvVTdyR1pkSUFOZkxyQQ?oc=5",
+            "title": "ESS 올라탄 K배터리…LG엔솔·삼성SDI 3분기 실적 기대감↑ - 전자신문",
+            "date": "2026-10-12"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Qb29iMmdxR2RocHpISW9XX2VrakhJSnRVM0hIVVM4Uzd5NTBVYlJXYUJ0UHgtRFRQTjRlV0lGWTBLYU5ycW0wdjc4NE5LNHota091azZzcGxSUTJsM1ZSbjUxTC1LUFZQZVl4cC1Udm8?oc=5",
-            "title": "삼성SDI, 美서 총 27GWH·수조원 규모 LFP 배터리 수주…'탈중국 각형 LFP'로 신뢰 구축 - 위키리크스한국",
-            "date": "2026-11-16"
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRmxiWi1tV1V6My1zOXpoZEhJUmxNb2g4SF9wUHdrUmNaSmQtWUtvYW1RNGtEMVliSUR0Qlk3RHp5UjVUNzBPSWxZQVZWbXhsVVNYTml5ZkgwYXR0YVM2QlpGX1hXQXVYS2pYY29jbUo?oc=5",
+            "title": "증권가, 삼성SDI 3Q 실적 호조 예상…\"일회성 요인 반영\" - 연합인포맥스",
+            "date": "2026-10-11"
           }
         ],
         "status": "observation_only",
@@ -2462,7 +2816,7 @@
         "market": "KR",
         "theme": "바이오",
         "newsStage": "news_signal",
-        "newsMatches": 15,
+        "newsMatches": 16,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2477,14 +2831,14 @@
             "date": "2026-11-10"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZnRvRVZvckhVN2M1WTJlb1d6dHNUREQ3dlZZWmZpNDZ0Q0RUUmVKNXFmZXNhTTM3d1BUbDRQRzRwTEs1OFNDS3hZTldjOUhMVE1EdkpR?oc=5",
-            "title": "셀트리온, 코센틱스 바이오시밀러 호주 품목허가 신청 - 데일리팜",
-            "date": "2026-11-12"
-          },
-          {
             "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrTHNwckRnNnp3YVpJQ0h4WDY4czRYSlV5STYyVjAyd3Y2Z2FkeHpXSjAzNE9mRWs5OUc1d0o0ZkRzdmljNVBPbTRCMkNZRENRSS1fQUtKb19vLXpjUE9KR0hRNThZN25J?oc=5",
             "title": "씽크풀 : [실적속보]셀트리온, 올해 3Q 매출액 급증 1조5755억원... 전년동기比 53%↑ (연결) - ThinkPool",
             "date": "2026-11-16"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZnRvRVZvckhVN2M1WTJlb1d6dHNUREQ3dlZZWmZpNDZ0Q0RUUmVKNXFmZXNhTTM3d1BUbDRQRzRwTEs1OFNDS3hZTldjOUhMVE1EdkpR?oc=5",
+            "title": "셀트리온, 코센틱스 바이오시밀러 호주 품목허가 신청 - 데일리팜",
+            "date": "2026-11-12"
           }
         ],
         "status": "observation_only",
@@ -2502,7 +2856,7 @@
         "market": "KR",
         "theme": "전고체",
         "newsStage": "news_signal",
-        "newsMatches": 12,
+        "newsMatches": 15,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2542,7 +2896,7 @@
         "market": "US",
         "theme": "AI·클라우드",
         "newsStage": "news_signal",
-        "newsMatches": 8,
+        "newsMatches": 9,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_applicable",
@@ -2557,13 +2911,13 @@
             "date": "2026-10-28"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE5iQ1RBMElPMEZPMXU2bzJoYWM2V0Nsakp5Y2NQVFBJQ1dRTU5wVmxFTE4wZDk5a1J1akZxRTBQVnJwTEpQRC1ENkF6WFFCbUZIV2lpdVR5NGZhM3ZvVUhHRzI5UTZRcm82dFJvOV85VGhRNG83UEJOa0x2bHhaNDlUYlk?oc=5",
-            "title": "Alphabet’s Revenue Rises 25% as Profit Falls - The New York Times",
-            "date": "2026-10-28"
-          },
-          {
             "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajBhM1htcElGckpqVEh4RzlEdTM3emlCNXFUUHhWd2JBSTROUEYzOUNrSkxSWm1wVHZNbEl0TDVCbEZ5WnBSMVRkY3ZQZTJOQTgxYXJXa1daRDZMRmUwc1c0bWExV29zcGhJM1Q3eWc0M2RCblVoTUxzX19qUG0wVUNlT1N3QU5uNE02aDhjNW13LVlaY0dib203U3J2Um9PUWsySlEzTFlLbkFRc25jbHA5TkFpbzlBX3pJUmhGX0E?oc=5",
             "title": "Alphabet stock sinks as search woes cause revenue miss, cash burn worsens - Reuters",
+            "date": "2026-10-29"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jam9HMHZIWF9Qa012UFpWSDdXR05uS19yQTdoNnhxQzF5TE9KQ1VSYm1RR2YtZ2pvelkzUnQ4QncyamJtOXEwUk0xMGdFdWJIWFkyM0h4UGFmcVlWRHQ3angtYzl3ZTJsUkJENlpnS3hXWUZNdUh6WlBGNNIBgAFBVV95cUxNNHc4N2kwVENwVmxsU1pPY0FkX1FDd2FlYW83MDlFd2QweG02NkdoQU5lMmZCVVh3bXhLclJzVXAxcTF5ZU5uQXAtZGp3Qy1ZdWFpWUszT1hQNXhIMVhYZFR3aXF3a0NhaUF1T05XcnNIUHVMZEVBdGpKT3NZVFI1WQ?oc=5",
+            "title": "Alphabet earnings miss reflects first real sign that AI is taking a bite out of search - CNBC",
             "date": "2026-10-29"
           }
         ],
@@ -2592,6 +2946,11 @@
         "legacyFlowDate": null,
         "sourceLinks": [
           {
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanREUmFuT0RSems3bEUyNFpONmlWMU9xdkZ3S0stcUplY3dTVWhrREY3aHJWcU1vczF0MnJnaWRvMzlscEI4SVpKZl9qQ0NmRmtIUzVfbElqMVRULXdtN0Z2NUZZSHZJaEpwY0RUaFNJRnNZV0NJYlc0b1dtQTZMWUZDbzRHZUlzaEtnXzQ2T1lwSW43M2NfRjVzWFFVSVA2YmNHVUxuSXpKWlZoMzFldVNiOWo0anpwX0gzZEx3VHZiZkpKaXJVc0VvRWtPbk4tTWdUeG16TjRmdw?oc=5",
+            "title": "Hock Tan Just Put a $230 Billion Number on Broadcom's 2028 AI Revenue. That Is 4 Times This Year's. - The Motley Fool",
+            "date": "2026-09-03"
+          },
+          {
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd2w3NzJtb0xha0ZJazRHS09nRUVPanNPN192RmRWOGVxdW52QThWZzVwbG9VVmNpT1F6MkZaQVdjV09aMU9razJCVUpfckppUllpQWZCN3hIeHh6VkhhLWRWRC11QWRkSjhMaFlQQ1pyWVFCZ0VsQ2RiWmw?oc=5",
             "title": "Broadcom Stock Falls on Report Google is Cutting AI Chip Shipments - Barron's",
             "date": "2026-11-20"
@@ -2600,11 +2959,6 @@
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnFmSEVidVJwbDBTVjFsaFdzYTFSUnlPVmdnSXVEZ0I2dkhjNnQ0MUZFb2xHU0RpaU1jNzRxNGxUS3U5NlJyVWxiQXRsV1RPdlZLR2tIakNDSEI2ZkZUeFIwekhIQ1RkQVNPeWlaekVKTzh3bm81cDVFWmlRbEXSAYQBQVVfeXFMTWRuaWdHVEM0cXZrNXYwRHVOVmNIVTBnQm5Cejk3ZENUUURlMVZRN3ZPTmtXaVFFbTI3OGR6LXZnWUdOWVhpNWpLNnAxTF93cmVzclJyLXJQTk1MalQ3c25rbkZvNnNMYThxcGoxQ1ozYnVTOVhkRXB0VjhxaGJxYkF0RjY2?oc=5",
             "title": "Broadcom delivers strong earnings view as CEO touts growth with AI labs - CNBC",
             "date": "2026-09-02"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHh1WkJDLVhvYm9rSDdOOU5xeUVOSU5rb2QtaUUyOXR4N0xfbDA4WExleC1zRldoME9mNWRxalJZV3JnUTAwZV9XanFJbnVNSE05cHIzTnpsSzFqbTBocnR6UEFYSlZIT2hWWnVrbUNsRHF5OFgta0Nqd1NUN3hweHBPQTFYb19LZE1WcmlTeEhTMVlOaXctbWhiMHBwQnpURllncEVQQi0?oc=5",
-            "title": "Broadcom (AVGO) Q3 2026 Earnings Call Transcript - The Motley Fool",
-            "date": "2026-09-09"
           }
         ],
         "status": "observation_only",
@@ -2622,7 +2976,7 @@
         "market": "US",
         "theme": "AI·국방",
         "newsStage": "news_signal",
-        "newsMatches": 4,
+        "newsMatches": 11,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_applicable",
@@ -2632,18 +2986,58 @@
         "legacyFlowDate": null,
         "sourceLinks": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUk4cTNlaVJoVXctREtOajV2aTExV0VoRGo1MVlfeVVUd2tEeWZnaEx6S1pJTWF1LUphbDc2aXdtZzhHLWRhNzhhN0VRQ2FKbXA2MWc1YmEybXZMOUhfU0ZVR28ycXF3TWtsYmUwQ09VdTZlZzZoR29tbXBxUlFGdkhpYmhlWTExdTBlZ2tnZDBnQ3hGNnVYRzJYeGZiMkk2M0h3?oc=5",
-            "title": "What Does Palantir Technologies (PLTR) Maven Expansion Mean For Its AI Growth? - Yahoo Finance",
-            "date": "2026-10-07"
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEpWOXlxcGpIbUFqZy1OMXZJSU9fUldSdm10eHU2eFZKaGNPOUZIZ0dfckNSZU56UUtqVlFVc1NIeHgtbERKY2YtOFdnMFNsVDE2N3MybFZma2w4UHVZZS1KNEhrX1lpa2xLNndLS0lHQ1YweWhKNzBtWlZqNVdGZEw1R0JwRjFSWTVYSXFyWjF5d3JOMXQ4WDBnSkFhM0hKX2hlRHdLbmw4enpSZUZjS09rMHh3X3A3Z1VmOFBYU2ZuTGUx?oc=5",
+            "title": "Palantir Profit Soars as U.S. Commercial Revenue Overtakes Government Business - WSJ",
+            "date": "2026-11-03"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wdkIzdGt1UWFvU0E0ZUlmQWhkdG5GaWJvZVc4UDZYaHFnYU9yOWNkdU5xekxFTDJWTERpcDJSN2VIcWI0M01qYlBHSVRhU2FBaE1VOEU1VHJodFgtX2FhYm5IQjBnMkpDSWNlWktFWmlrdFRJSlHSAXtBVV95cUxQVzlMd0xTcFNwb2dGc3dTR1RLYzVWUV9qcGFmRV9TM19rVm9uLWY5OTBkVXRHVFhPa0REbko0dENhaDBNbHduU2pwN2lkT0p3Tll6N0ZPeEQ1emphekVOdlYxSHM4b0NUalZaZGZmM2J6aTVfcnJ4UHQycEU?oc=5",
-            "title": "Palantir reports booming U.S. commercial revenue growth, topping government for first time - CNBC",
-            "date": "2026-11-02"
+            "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQU0VfNkpxZHpZUWR6SGR6ZXcwNzR3emdHQ251V1k0Zy13TGxyOE9NRjlHOHdNZ1NRM18tNTQzNmFSZ1BuRWlxN1Y4SXhjOEJqVF93bG9DdTZ6eHVKMk1SOXIweWRIUTdsbWFmeUlsZVk3LWZJcTNnajFlN09VM3hTSXpRMXlldHZmMmJuUEluM0dnMjhHbUVzazAzaGdmdGV0REpianNYdF9QQ3hTMWdQRE5mWjFSMm5Qc19rVUFLMWJMeEQtR3puckVWZFhDRWNqblhyTG9SeVF1eGNDaEFkZklLdkxUbm40SjVvUFB1UkowN1pyb05GN3VlczVUWHNreFM1QnZCVEpPcWpyUEg0RDZiOFFzckJ5WGhlLQ?oc=5",
+            "title": "Palantir beats Q3 earnings estimates, stock falls over worries of slowing revenue growth - Yahoo Finance",
+            "date": "2026-11-03"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE9acGJ4ZnNpRGhDSXVvN1lpUWNyQTlJalVfQ25acTN3Q0JuTW9ydHFPb3paNUx4MEQxQUhpSnVfV0xwaEVvblo3NG8xOGtMZHlLdEs0Qi1iSGVhM1RYcVg4ZlhjU0VfYW9ReFk2cU1DdXVWMzVweElzQjkyN0ZZUFZjTDNaZmk4TF9jTnhGZDVDRnRuVWxaaUhxckxQTEJQYVJmTERxRFlGaFpNSGc?oc=5",
-            "title": "Poland signs contract with Palantir worth $300 mln over 5 years - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmaHVqdkxNZVdKWERyTmp6U1VTRHdub05tMHZSRHlrd0MwajF1aDdWeW5YT2JHMXpSeTR5a3RXcG1PeUQ4S244U2xLT1NYTlRaajVDb0RGN1FlTjJINk1QQmdrRzFRMVhpa2ZuNU1PbTR5cWVtcGVtVlIybw?oc=5",
+            "title": "Palantir Stock Tumbles as Wall Street Finds Problems in Big Earnings Beat - Barron's",
+            "date": "2026-11-03"
+          }
+        ],
+        "status": "observation_only",
+        "futureHorizon": "unverified",
+        "requiredNext": [
+          "거래대금 증가 추세",
+          "외국인·기관 연속 수급",
+          "수주·재무 내용 검증",
+          "밸류체인 확산"
+        ]
+      },
+      {
+        "code": "TSLA",
+        "name": "Tesla",
+        "market": "US",
+        "theme": "로봇·자율주행",
+        "newsStage": "news_signal",
+        "newsMatches": 7,
+        "officialStatus": "not_configured",
+        "filingCount": 0,
+        "marketDailyStatus": "not_applicable",
+        "turnoverRank": null,
+        "marketDataDate": null,
+        "legacyFlowStatus": "not_applicable",
+        "legacyFlowDate": null,
+        "sourceLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rRTRZdEQyQ0tYemI0R0tuYi04TWhxWEVoRGx6M3h3MWpWTzhRdnpvZTk4R2tSV09GX2dNS0p6ckxOMkpDd3NCbEViY1ZtOUNOU0JjejU5VjhoVTRIRjZ2SHBiOG0wbXY0NmVBUmFUTDFWZ01LSmZraHN4TdIBgAFBVV95cUxPdzZSSklMOG1fb1hCcUpGSmpyVDAxVlZuXzZ4ZDEwdkJhX2xoWXdVb1V5Vkp0b0tkekhaVHhoa2szSC0tejZ6aTYtb1JJUWo4aG90ZTN5UURiS19sMGhCUHFxZUdhdk9rd3JaN0xRVVk3OGZ0VkhZSjFDMU11dUJIVw?oc=5",
+            "title": "Tesla beats on earnings and sales even as auto revenue declines - CNBC",
+            "date": "2026-10-21"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUs2dGZKcXM0TldoNEJPdjNSbzVQMVB0UkpkTzhreFpwc2VuRjUteDZ2TzNtTGhNZDZkSEd4RTdFMzVsWkxpTWRDOTRzWVNpSlVXOVNkVlVYZU93ZzQ1aGVVUklHdUpLbWxuME1rWEU3WEFkUkgxa3E2TXkwdllpLVNPMjVKYVREV0NRVlFaRjJWQU1KMUxrX2hGRlZiZnJhQ3pLMlpTMk5XMDB5RWc?oc=5",
+            "title": "Italy gives green light to Tesla self-driving system ahead of EU approval - Reuters",
+            "date": "2026-11-20"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3Z3REp5RGw2dXhwWEtJNEw2dHh6OUNsX2thc0llSTdDR0kyWUtrVENkOHdJSVhEZThnaC1DdHNvblJXX3BjQWdRTVJfWlMtbUM2U0UwaXFqdmR0QXhwei1tX1VIX0dhZkVkLU1CaEVZQ0xJenZpLU54LTFjNEszT3pJYkREMzI3TjA4RWNPZ1oyQ0FXQXlhTE8ySFQ4bUpzS3h3?oc=5",
+            "title": "Tesla plans to acquire German manufacturing systems group EMAG - Reuters",
             "date": "2026-11-27"
           }
         ],
@@ -2662,7 +3056,7 @@
         "market": "US",
         "theme": "전력기기",
         "newsStage": "news_signal",
-        "newsMatches": 8,
+        "newsMatches": 7,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_applicable",
@@ -2672,19 +3066,19 @@
         "legacyFlowDate": null,
         "sourceLinks": [
           {
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFIya25NanlSdXBFYmoydFIzU2NTSDVCaXFBWHFJN1FXaDhoUjBWeFZodkJzZzlRMWwzZHA4NDRhUGxxU202eFBrdnl1bXd1UUZYU0I5NHIyMXFjazJMdUZlTENzcm1EUmV2UUY1eURSZ21KN2E1d0E2QTBPc1JnMGE5Y0hTUjN3Y1BlYWNybDU1TGJoMk1uRkM4ZDlxWUJaMlFQX1JWeDlpaVlRNlJjbFB3VWlwUFVrUEtSLUpn?oc=5",
-            "title": "GE Vernova to Buy Grid-Equipment Manufacturer for $9 Billion as Energy Demand Grows - WSJ",
-            "date": "2026-10-28"
-          },
-          {
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXQzamUxcm13czNaMEZ4bnRoT2Q5Ykdnd2pGc0tFZW11MGpNaTAzdjl3OENOTU1uM2VoSVBHWE1Ud1ZkcXZwVTB1NFFmQklMSUdKUVpaNXB2c19WdmtoVHJCNjVORXR3cE1ibXVfQ3ZXc002ejBUX2ZhR0VHVmgzbktja29nTnZSNG5HNjVKb1ZlbmdTR3JPUjA5aUdlcW5NeU5nOF9ZbHdfVzZPVkxZbXd6SC1xZw?oc=5",
             "title": "GE Vernova in $9B deal to buy high-voltage manufacturer as gas turbine orders slow - Utility Dive",
             "date": "2026-10-29"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObF9CRlpMQ1Vnb3hHT19ZaXJ2UjFrOVdORXRNVEp6TnZSMjRlcFpKVllVdDNTYWQ2V3FpMnRLMlI0SEhmQmh3bDBrUHI0SEQtaFFiQ0tyTzVteFpWb19lMkZyaThLLS13UExxVG1EaVNaZGxEZHFJYXBDVUI4cVpNU3dGSGc3amJUcEFMdGlES3FFVl9IeHg0X3UtMEQtR25SYWtNTEFSS3pQRGNUZEE?oc=5",
-            "title": "GE Vernova boosts grid push with $9 billion Trench deal, lifts revenue forecast - Reuters",
-            "date": "2026-10-28"
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZV9nczZ1QmcwTGV2MWkxeVJvbzN3cTNHejMtVUFqNFFJY3ItVkhsR1pGZmU1cDZheVdDQlVQUXFUNG15YXdMdThpY09tbTVDNmJVLVhVMHRtNWZuVE1rbFM5T0s2S3JSdUx3X1JSakJoNVRsR05BbWRZUTdyZ3RnaFlhQ0liRVdLcUQxSFB0THJTYVBEU1dwdlhfNWNveHh4SnM5bnc3cXhiVUZNb2k2SnhCdw?oc=5",
+            "title": "GE Vernova to spend $34.5M expanding Louisiana transformer manufacturing capacity - Utility Dive",
+            "date": "2026-11-10"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnpiZDNtTHd6SzJzTXFHUmJ6RkFsMWxuZ2ZKRDFNRHB6SkpWa1RPbmdUZkM1MUUyck1XR1Fuamh2cnl4LVE5ekdUQWhUZkgxNHAyMFlPZENjTWxWM20yVFFGZlNhSnJyYlhwT21vNERQZUJfeE9hMElaZEV2cW1yZUZqbHAxSDJPSE54SnBnYUcwczA5SXZPajU2YUotZ0gxMlIxUk0xWTJzc3VxaFZrSzlTcngtZDNPYnNRYXF3NzJVaDRZQ1NR?oc=5",
+            "title": "GE Vernova-powered projects receive 2026 POWER Magazine Awards for advancements in energy efficiency and decarbonization - GE Vernova",
+            "date": "2026-10-05"
           }
         ],
         "status": "observation_only",
@@ -2740,6 +3134,48 @@
     "confirmedOneYearCandidates": [],
     "aiReviewQueue": [
       {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "KR",
+        "theme": "AI·HBM",
+        "newsStage": "news_signal",
+        "newsMatches": 5,
+        "officialStatus": "not_configured",
+        "filingCount": 0,
+        "marketDailyStatus": "not_configured",
+        "turnoverRank": null,
+        "marketDataDate": null,
+        "legacyFlowStatus": "not_connected",
+        "legacyFlowDate": null,
+        "sourceLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RbWFPRmUyMjltVDdGN0JoYnVham1kVHJuLWY0NmxVYUxMckNGWTl3NUdDcFlma1k1RTBwZmFZNWVPb25oQWpPR09BRkFxMEM1a0NzYlhwR3hmcFFCdGFoallB?oc=5",
+            "title": "SK하이닉스, 2026년 3분기 경영실적 발표 - SK hynix",
+            "date": "2026-10-28"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vdGd0a2hvcUc3TFl1SUlOVExDa3NnQUVkaUQ3WE41MjlPLThmSnBxU1NmLVc5RkY2OU4wbl9vZEZkS21BV1JRNGxYQmQxS2Y1LV9nRW9aaVJoSzjSAWBBVV95cUxPQy1lUlk1RDh5aW1tQktCQ09Ed1NjSnM2ZXZWWWJXWW9Id01nQm9BN3htb0hJWVRUR0l4X2xMb3MwS2tkOEVibEw0SG9rbVBWaU4xMUJXUkNrUnhIckpkcWI?oc=5",
+            "title": "SK하이닉스, '파격적 성과급' 기대감 속 하반기 생산직 채용 - 연합뉴스",
+            "date": "2026-11-11"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80UzRVZmRBMDItcXlRemt0N1h0d3doTFgtajFOeHFBVlQzSEFBV3JPdmxDeFJ0dHhIYVpjWnhvanJnYkNjekxIOU1ubmhfMUFjWWZ5LXp1N3U2Zw?oc=5",
+            "title": "\"SK하이닉스, 3분기 영업익 80조 '깜짝 실적'…목표가↑\"-메리츠 - 한국경제",
+            "date": "2026-10-12"
+          }
+        ],
+        "status": "review_required",
+        "checks": {
+          "publicNews": "observed",
+          "filingSubmitted": "unavailable",
+          "filingContent": "not_verified",
+          "financials": "not_connected",
+          "investorFlow": "not_connected",
+          "marketDaily": "not_configured",
+          "valuation": "not_connected"
+        }
+      },
+      {
         "code": "042700",
         "name": "한미반도체",
         "market": "KR",
@@ -2765,9 +3201,9 @@
             "date": "2026-11-05"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oNHd2ZE4wcVVFU2YtcUp6STFOOHpsZnVibnB3SnF1QzdfR2szMEY0aFVWSldCOXBYdzktOG1vblNXanV3WjRqTlhwUGQzdUI1N0RadFhjNV9vSUxpdkwxaTNR?oc=5",
-            "title": "한미반도체, 세미콘 웨스트 출격… HBM4 본더·2.5D 패키징 장비로 美 정조준 - 디지털데일리",
-            "date": "2026-10-14"
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiekhCRkwwb0c4U2tXdzNVTG9DbU1PSVhZeVVhZ1VGWTJLWVZlY2FuTi1ENm5sdkszLWJ1aVZVOEFnTEo1NjR4LU10LXZzeUZ3RzFZRmx2Q25wQnhxSXlfdjc4UjhLT0NfZ2c?oc=5",
+            "title": "“삼성그룹 환영”…15년 전 ‘특허 악연’ 털어낸 한미반도체 - 한겨레",
+            "date": "2026-10-07"
           }
         ],
         "status": "review_required",
@@ -2787,7 +3223,7 @@
         "market": "KR",
         "theme": "유리기판·첨단소재",
         "newsStage": "news_signal",
-        "newsMatches": 22,
+        "newsMatches": 18,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2844,9 +3280,9 @@
             "date": "2026-10-16"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGVpQU1xc0hpTG9jZEFZTGFHY3JUeHc1aTdOZEROMW1oX1B1LWEySDBNTXg1RF9wVlpfSzAxNjc5N2hQWks5eGFET3V3YVZjbV9SblBQakE0c3M4Y2paejJuLTVoQ25UVGJpRjNQTnBTblIyc0ZSeDN5SkdVelhKbDJPc25TYUU?oc=5",
-            "title": "원자로 실물 제작 나선 두산에너빌리티…뉴스케일은 대형 계약 전 숨고르기 - 글로벌이코노믹",
-            "date": "2026-11-07"
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY25QSkxCbnRNbTViR2VuYjN4RG5CRFl3RHRkUnMweWwwaUpiR3pOWEpWZDM0Xy1JWFdidWtIRlNlV2ZXX3l2VlF0WGtyMjdTY01EQ05COEJtVGRVaFNhOEtDSml2dkV1ZjJ5aFFkNVhJWWh3elhtS3lfNExSQXNtbTQ2ZkI3aVk2?oc=5",
+            "title": "기후 위기 탈출구 찾는 인도네시아, 두산에너빌리티 창원 원전 주기기 공장 직접 살폈다 - 글로벌이코노믹",
+            "date": "2026-11-09"
           },
           {
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oX0gzaEFRX1pYOHoxNGlvdXJ1YTJsczBIMkF0VzFDSlVrWVNZLWg0UE1JSERPcnRfR3RXYmR5QS05THlSdzdjcDJVZEkxdEdlOW1zWnZBLVJZbEVWcDloeXJjbTZ1UWRfWXQ5anVsd2hQWFZYMnfSAWZBVV95cUxNZ0pUbEhCejdTdF95ZXRYdzBWM2tCaGw5QzZGMXo1eWZCSzkxanU2MU1URjhJeDV2Mkl1R29MOFhDR2xZNkkxRHNwMTJ3LWhxWjVWQ3JmUGtTcnMzVGVHMGlNNXJOMkE?oc=5",
@@ -2871,7 +3307,7 @@
         "market": "KR",
         "theme": "전력망",
         "newsStage": "news_signal",
-        "newsMatches": 13,
+        "newsMatches": 14,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2908,12 +3344,54 @@
         }
       },
       {
+        "code": "298040",
+        "name": "효성중공업",
+        "market": "KR",
+        "theme": "전력기기",
+        "newsStage": "news_signal",
+        "newsMatches": 21,
+        "officialStatus": "not_configured",
+        "filingCount": 0,
+        "marketDailyStatus": "not_configured",
+        "turnoverRank": null,
+        "marketDataDate": null,
+        "legacyFlowStatus": "not_connected",
+        "legacyFlowDate": null,
+        "sourceLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNmpXbG5kSUcxT01VMkpFZ1llVmF0SU9BUHJjV2hOWlFjYWhXTXFWdlVmdjFsVnBIZEN2SUpROEFBdUc5XzU5UndRT3Q0MU84MnREQjhaX1JCUQ?oc=5",
+            "title": "효성중공업, 3분기 실적 눈높이 하향에 6%대 약세 - 한국경제",
+            "date": "2026-10-12"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50cGNnOWpaUDlnRHBWczQtU0xkSmxtS0N3MmdFYXY4Z0JzUWxmSmJuSEFGRERNVk9ydDFmNlRyaFpHRXNwVFFhUmlCa1ZGRFRSeEJNRUFoTVVJSDl0RnYxMTA1eGpaalRLQlVaNXpXN3djeXM?oc=5",
+            "title": "효성중공업 사무직노조 파업 앞두고 협상 재개하나, 쟁점은 '생산직과 복지 차등' '성과급 인상' - 비즈니스포스트",
+            "date": "2026-11-11"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pZG5qWmY1UnFMenVSazFveHozZlVCbXNfY0JzSUlqeWF6ZmdTWE00WWNLSkpGaE9pYm5COFI0aFZoMXVhakVFX24zTWw5MzR2Tlg1cGQwYmhlaEnSAWBBVV95cUxPQnZhcGV4NU9lVW1NQVZrZzVtcXJTZ1ZIZlgzN3V1M2Jfa29NUjc0X2xyNU40SVVrMXQ0Q0U0Q3VsRWl2YzZ3Tk9wYkZBQ29ra2dVWU5fN29LdDRDR3duR0E?oc=5",
+            "title": "효성중공업, 미국 빅테크와 3천865억원 변압기 공급 계약 - 연합뉴스",
+            "date": "2026-09-15"
+          }
+        ],
+        "status": "review_required",
+        "checks": {
+          "publicNews": "observed",
+          "filingSubmitted": "unavailable",
+          "filingContent": "not_verified",
+          "financials": "not_connected",
+          "investorFlow": "not_connected",
+          "marketDaily": "not_configured",
+          "valuation": "not_connected"
+        }
+      },
+      {
         "code": "277810",
         "name": "레인보우로보틱스",
         "market": "KR",
         "theme": "로봇",
         "newsStage": "news_signal",
-        "newsMatches": 28,
+        "newsMatches": 22,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2928,14 +3406,14 @@
             "date": "2026-11-04"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43Qi1icGpXc2JadFBjempmWWxDdGtHTUJQVllILXFRM0NUdVpac2o1aWp3eWhsU1I5VDVSZmtxWW5aWWdRMjBxTVQ5Wk9yS0hsMzBKWWI3MG90YS15aHcw?oc=5",
-            "title": "[K-피지컬AI] ①삼성 품에 안긴 레인보우로보틱스…로봇 사업 역할 어디까지 - 스마트투데이",
-            "date": "2026-10-01"
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqTEVyZVNsdGg3ZFEwNEoteFJZN2VDX1Y2TmJRUU9oX00yVm1aY3F3S3dvaFJnb1BQWkhvODBQMnd1dTYwUS1BRDVLTWlfSmhrVF9QN3R3aVdWS3R5MG9naGRad3FHYXVtNk9ER2NnY2hTTU0?oc=5",
+            "title": "유진투자 \"레인보우로보틱스 성장 궤도, 삼성전자와 휴머노이드 협력이 핵심\" - 비즈니스포스트",
+            "date": "2026-11-23"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRVFwbEl0UmlLMEZhN0NqN0NnUkV2bG9hYkR4aHpqLWk5TTQ1aDcyMDlWZklPNDNDbjYyQjBHNjRfSmRFNWdyY1RUQ2RSWURuSFI0MTJDOG1oc2NxNi1xZmJYQW1xaDZT?oc=5",
-            "title": "레인보우로보틱스, 협동로봇 넘어 휴머노이드…상반기 매출비 40% 돌파 - 녹색경제신문",
-            "date": "2026-08-31"
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sV3EtdW85NTA3VVcwWlpFWVJvTEJXUEMzWlktOTBhNWlOOXgyWlRYVy1VUTdKYkdvdkM1R045U1U4VEdUZXViSzk0MUNJRzBUMC1nVXNyNDdmbGM1bmNnRGFtMkNqMWlINmV6TQ?oc=5",
+            "title": "레인보우로보틱스, 삼성전자 협력에 성장 본격화…로봇 양산 기대감↑ - 프라임경제",
+            "date": "2026-11-22"
           }
         ],
         "status": "review_required",
@@ -2955,7 +3433,7 @@
         "market": "KR",
         "theme": "방산",
         "newsStage": "news_signal",
-        "newsMatches": 21,
+        "newsMatches": 20,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -2992,12 +3470,54 @@
         }
       },
       {
+        "code": "012450",
+        "name": "한화에어로스페이스",
+        "market": "KR",
+        "theme": "방산·우주",
+        "newsStage": "news_signal",
+        "newsMatches": 15,
+        "officialStatus": "not_configured",
+        "filingCount": 0,
+        "marketDailyStatus": "not_configured",
+        "turnoverRank": null,
+        "marketDataDate": null,
+        "legacyFlowStatus": "not_connected",
+        "legacyFlowDate": null,
+        "sourceLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0ZNeWkwMndhdGFQLUZJbC03QWJPWHE4Mlo4Y1lQNElmT3BkY1JQbWRnemlpRGJHUi1wNnNIVVY3SUV4bk50QlkxZElSMnVQV0ptcUREZWM5U0RkQVJwU2NXU0tfOGdabmNiWHVoRDNsWEJtWjhTSHZZdnR4RHlOaERzSXJ1UTZ5QnRZWWVB0gFmQVVfeXFMT1plb1dBUm9nNk9idy14OGF0NExNWE1kTDllSHJDU1dLcVg1RDM3UXJlVmgwS2VLNEtqQTZ4S2VYQXo4WkZUSTJLTDY5ZjJaalFHNF92VV92M0lQRFpSUkF2dmNMTkJR?oc=5",
+            "title": "한화에어로스페이스, 유도미사일 ‘천무’ 폴란드 공장 착공…“방산 협력 확대 이정표” - 동아일보",
+            "date": "2026-11-05"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EY1QtX3Fzcy1nY1BJU2lNdktfemxldVJYRGFDTWNvbXFucHZScEJ4WkEtVmVoSXpUZGRLMzg1YzZHZlpveVhBd3JGblBlWm9pZndqclU2N25VekRkV3c?oc=5",
+            "title": "천무, 지상 넘어 바다로…한화에어로스페이스, 美 해양방산 시장 공략 - 뉴스투데이",
+            "date": "2026-11-09"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xaDd3YmVadTljWjBqeEZXM1hRVm5NTTBJazJXQU1yZXRGSkZkbFhTcEtvNGEwa2VDeDhMUmlRV2t2cmNZN1Y2RnZBM1E2cmFPSU5RTDRnV25OaGhPY1pV?oc=5",
+            "title": "대신證 \"한화에어로스페이스, 3분기 실적 기대 하회…목표가 4.6%↓\" - 뉴스1",
+            "date": "2026-10-12"
+          }
+        ],
+        "status": "review_required",
+        "checks": {
+          "publicNews": "observed",
+          "filingSubmitted": "unavailable",
+          "filingContent": "not_verified",
+          "financials": "not_connected",
+          "investorFlow": "not_connected",
+          "marketDaily": "not_configured",
+          "valuation": "not_connected"
+        }
+      },
+      {
         "code": "079550",
         "name": "LIG넥스원",
         "market": "KR",
         "theme": "방산",
         "newsStage": "news_signal",
-        "newsMatches": 11,
+        "newsMatches": 15,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -3039,7 +3559,7 @@
         "market": "KR",
         "theme": "플랜트·자동화",
         "newsStage": "news_signal",
-        "newsMatches": 27,
+        "newsMatches": 25,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -3081,7 +3601,7 @@
         "market": "KR",
         "theme": "배터리",
         "newsStage": "news_signal",
-        "newsMatches": 12,
+        "newsMatches": 10,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -3123,7 +3643,7 @@
         "market": "KR",
         "theme": "배터리",
         "newsStage": "news_signal",
-        "newsMatches": 14,
+        "newsMatches": 16,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -3133,19 +3653,19 @@
         "legacyFlowDate": null,
         "sourceLinks": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95cVY4eXFBX25VTXE2X05SY1VSM1l5NmxBZGNQdDV5NG4zYTNaa241STg5SUIyQVJhbU1Xai1Qd1pPYXAydC1iNnhYZkhkTEhXWkZYSnV3cUliZw?oc=5",
-            "title": "삼성SDI, '역대 최대' ESS 정부계약 63% 수주 - 한국경제",
-            "date": "2026-11-27"
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5May1ZSUxYaGRFdWFCVXZtWkpjQmJfdi1HXzVpUmtLTEM4cC1ab1BQM2ZNTkhXUXpVYUxQWmZReXlXWjh6VHJkU2lrdTNxRXUzUnhpaTBqaHZGcHfSAWBBVV95cUxOOUR3RFNLTkpjMGVGQkhzLWxIRW9BY1pMOE0yaWRWTDZJOGVKSGRYSjNZYTlZVFpYaUxuSnh6ZkU4LVR4MlRmQTBNOWcyd3dwTnVZc1U4WlNYOHdjWE1PcEE?oc=5",
+            "title": "3분기 K배터리 실적전망은…LG엔솔·삼성SDI '맑음' SK온 '흐림' - 연합뉴스",
+            "date": "2026-10-19"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjNiT0ZxRGlqeFBkYnZvSl93UFJlakhWcXhfbGdfVUR0alFoNkdTbU9Mby1VeEF2eVpkeUtMeURPWTFTNlFZZm9pQjdxcTdhYkxiWUJ3VHNBekh5Mll6NUR3bDB1LWhsNnNrU0pnZVhkdDJJNFBtN1NaOTlScDdsaW5UaWlNTE55TzNIUXlGYw?oc=5",
-            "title": "삼성SDI, 美서 수조원대 ESS 배터리 수주…블랙록 소유 에너지 기업에 공급 - 조선일보",
-            "date": "2026-11-16"
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YdU1PUVpGQ1FyZlJ4UzZ6bWVNeWROS3FyNGQ3ZzdXWmtVOWtUSWJtUXhTcWVDbE1hSmtqUHhNV0pvVTdyR1pkSUFOZkxyQQ?oc=5",
+            "title": "ESS 올라탄 K배터리…LG엔솔·삼성SDI 3분기 실적 기대감↑ - 전자신문",
+            "date": "2026-10-12"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Qb29iMmdxR2RocHpISW9XX2VrakhJSnRVM0hIVVM4Uzd5NTBVYlJXYUJ0UHgtRFRQTjRlV0lGWTBLYU5ycW0wdjc4NE5LNHota091azZzcGxSUTJsM1ZSbjUxTC1LUFZQZVl4cC1Udm8?oc=5",
-            "title": "삼성SDI, 美서 총 27GWH·수조원 규모 LFP 배터리 수주…'탈중국 각형 LFP'로 신뢰 구축 - 위키리크스한국",
-            "date": "2026-11-16"
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRmxiWi1tV1V6My1zOXpoZEhJUmxNb2g4SF9wUHdrUmNaSmQtWUtvYW1RNGtEMVliSUR0Qlk3RHp5UjVUNzBPSWxZQVZWbXhsVVNYTml5ZkgwYXR0YVM2QlpGX1hXQXVYS2pYY29jbUo?oc=5",
+            "title": "증권가, 삼성SDI 3Q 실적 호조 예상…\"일회성 요인 반영\" - 연합인포맥스",
+            "date": "2026-10-11"
           }
         ],
         "status": "review_required",
@@ -3207,7 +3727,7 @@
         "market": "KR",
         "theme": "바이오",
         "newsStage": "news_signal",
-        "newsMatches": 15,
+        "newsMatches": 16,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -3222,14 +3742,14 @@
             "date": "2026-11-10"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZnRvRVZvckhVN2M1WTJlb1d6dHNUREQ3dlZZWmZpNDZ0Q0RUUmVKNXFmZXNhTTM3d1BUbDRQRzRwTEs1OFNDS3hZTldjOUhMVE1EdkpR?oc=5",
-            "title": "셀트리온, 코센틱스 바이오시밀러 호주 품목허가 신청 - 데일리팜",
-            "date": "2026-11-12"
-          },
-          {
             "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrTHNwckRnNnp3YVpJQ0h4WDY4czRYSlV5STYyVjAyd3Y2Z2FkeHpXSjAzNE9mRWs5OUc1d0o0ZkRzdmljNVBPbTRCMkNZRENRSS1fQUtKb19vLXpjUE9KR0hRNThZN25J?oc=5",
             "title": "씽크풀 : [실적속보]셀트리온, 올해 3Q 매출액 급증 1조5755억원... 전년동기比 53%↑ (연결) - ThinkPool",
             "date": "2026-11-16"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZnRvRVZvckhVN2M1WTJlb1d6dHNUREQ3dlZZWmZpNDZ0Q0RUUmVKNXFmZXNhTTM3d1BUbDRQRzRwTEs1OFNDS3hZTldjOUhMVE1EdkpR?oc=5",
+            "title": "셀트리온, 코센틱스 바이오시밀러 호주 품목허가 신청 - 데일리팜",
+            "date": "2026-11-12"
           }
         ],
         "status": "review_required",
@@ -3249,7 +3769,7 @@
         "market": "KR",
         "theme": "전고체",
         "newsStage": "news_signal",
-        "newsMatches": 12,
+        "newsMatches": 15,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_configured",
@@ -3291,7 +3811,7 @@
         "market": "US",
         "theme": "AI·클라우드",
         "newsStage": "news_signal",
-        "newsMatches": 8,
+        "newsMatches": 9,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_applicable",
@@ -3306,13 +3826,13 @@
             "date": "2026-10-28"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE5iQ1RBMElPMEZPMXU2bzJoYWM2V0Nsakp5Y2NQVFBJQ1dRTU5wVmxFTE4wZDk5a1J1akZxRTBQVnJwTEpQRC1ENkF6WFFCbUZIV2lpdVR5NGZhM3ZvVUhHRzI5UTZRcm82dFJvOV85VGhRNG83UEJOa0x2bHhaNDlUYlk?oc=5",
-            "title": "Alphabet’s Revenue Rises 25% as Profit Falls - The New York Times",
-            "date": "2026-10-28"
-          },
-          {
             "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajBhM1htcElGckpqVEh4RzlEdTM3emlCNXFUUHhWd2JBSTROUEYzOUNrSkxSWm1wVHZNbEl0TDVCbEZ5WnBSMVRkY3ZQZTJOQTgxYXJXa1daRDZMRmUwc1c0bWExV29zcGhJM1Q3eWc0M2RCblVoTUxzX19qUG0wVUNlT1N3QU5uNE02aDhjNW13LVlaY0dib203U3J2Um9PUWsySlEzTFlLbkFRc25jbHA5TkFpbzlBX3pJUmhGX0E?oc=5",
             "title": "Alphabet stock sinks as search woes cause revenue miss, cash burn worsens - Reuters",
+            "date": "2026-10-29"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jam9HMHZIWF9Qa012UFpWSDdXR05uS19yQTdoNnhxQzF5TE9KQ1VSYm1RR2YtZ2pvelkzUnQ4QncyamJtOXEwUk0xMGdFdWJIWFkyM0h4UGFmcVlWRHQ3angtYzl3ZTJsUkJENlpnS3hXWUZNdUh6WlBGNNIBgAFBVV95cUxNNHc4N2kwVENwVmxsU1pPY0FkX1FDd2FlYW83MDlFd2QweG02NkdoQU5lMmZCVVh3bXhLclJzVXAxcTF5ZU5uQXAtZGp3Qy1ZdWFpWUszT1hQNXhIMVhYZFR3aXF3a0NhaUF1T05XcnNIUHVMZEVBdGpKT3NZVFI1WQ?oc=5",
+            "title": "Alphabet earnings miss reflects first real sign that AI is taking a bite out of search - CNBC",
             "date": "2026-10-29"
           }
         ],
@@ -3343,6 +3863,11 @@
         "legacyFlowDate": null,
         "sourceLinks": [
           {
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanREUmFuT0RSems3bEUyNFpONmlWMU9xdkZ3S0stcUplY3dTVWhrREY3aHJWcU1vczF0MnJnaWRvMzlscEI4SVpKZl9qQ0NmRmtIUzVfbElqMVRULXdtN0Z2NUZZSHZJaEpwY0RUaFNJRnNZV0NJYlc0b1dtQTZMWUZDbzRHZUlzaEtnXzQ2T1lwSW43M2NfRjVzWFFVSVA2YmNHVUxuSXpKWlZoMzFldVNiOWo0anpwX0gzZEx3VHZiZkpKaXJVc0VvRWtPbk4tTWdUeG16TjRmdw?oc=5",
+            "title": "Hock Tan Just Put a $230 Billion Number on Broadcom's 2028 AI Revenue. That Is 4 Times This Year's. - The Motley Fool",
+            "date": "2026-09-03"
+          },
+          {
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd2w3NzJtb0xha0ZJazRHS09nRUVPanNPN192RmRWOGVxdW52QThWZzVwbG9VVmNpT1F6MkZaQVdjV09aMU9razJCVUpfckppUllpQWZCN3hIeHh6VkhhLWRWRC11QWRkSjhMaFlQQ1pyWVFCZ0VsQ2RiWmw?oc=5",
             "title": "Broadcom Stock Falls on Report Google is Cutting AI Chip Shipments - Barron's",
             "date": "2026-11-20"
@@ -3351,11 +3876,6 @@
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnFmSEVidVJwbDBTVjFsaFdzYTFSUnlPVmdnSXVEZ0I2dkhjNnQ0MUZFb2xHU0RpaU1jNzRxNGxUS3U5NlJyVWxiQXRsV1RPdlZLR2tIakNDSEI2ZkZUeFIwekhIQ1RkQVNPeWlaekVKTzh3bm81cDVFWmlRbEXSAYQBQVVfeXFMTWRuaWdHVEM0cXZrNXYwRHVOVmNIVTBnQm5Cejk3ZENUUURlMVZRN3ZPTmtXaVFFbTI3OGR6LXZnWUdOWVhpNWpLNnAxTF93cmVzclJyLXJQTk1MalQ3c25rbkZvNnNMYThxcGoxQ1ozYnVTOVhkRXB0VjhxaGJxYkF0RjY2?oc=5",
             "title": "Broadcom delivers strong earnings view as CEO touts growth with AI labs - CNBC",
             "date": "2026-09-02"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHh1WkJDLVhvYm9rSDdOOU5xeUVOSU5rb2QtaUUyOXR4N0xfbDA4WExleC1zRldoME9mNWRxalJZV3JnUTAwZV9XanFJbnVNSE05cHIzTnpsSzFqbTBocnR6UEFYSlZIT2hWWnVrbUNsRHF5OFgta0Nqd1NUN3hweHBPQTFYb19LZE1WcmlTeEhTMVlOaXctbWhiMHBwQnpURllncEVQQi0?oc=5",
-            "title": "Broadcom (AVGO) Q3 2026 Earnings Call Transcript - The Motley Fool",
-            "date": "2026-09-09"
           }
         ],
         "status": "review_required",
@@ -3375,7 +3895,7 @@
         "market": "US",
         "theme": "AI·국방",
         "newsStage": "news_signal",
-        "newsMatches": 4,
+        "newsMatches": 11,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_applicable",
@@ -3385,18 +3905,60 @@
         "legacyFlowDate": null,
         "sourceLinks": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUk4cTNlaVJoVXctREtOajV2aTExV0VoRGo1MVlfeVVUd2tEeWZnaEx6S1pJTWF1LUphbDc2aXdtZzhHLWRhNzhhN0VRQ2FKbXA2MWc1YmEybXZMOUhfU0ZVR28ycXF3TWtsYmUwQ09VdTZlZzZoR29tbXBxUlFGdkhpYmhlWTExdTBlZ2tnZDBnQ3hGNnVYRzJYeGZiMkk2M0h3?oc=5",
-            "title": "What Does Palantir Technologies (PLTR) Maven Expansion Mean For Its AI Growth? - Yahoo Finance",
-            "date": "2026-10-07"
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEpWOXlxcGpIbUFqZy1OMXZJSU9fUldSdm10eHU2eFZKaGNPOUZIZ0dfckNSZU56UUtqVlFVc1NIeHgtbERKY2YtOFdnMFNsVDE2N3MybFZma2w4UHVZZS1KNEhrX1lpa2xLNndLS0lHQ1YweWhKNzBtWlZqNVdGZEw1R0JwRjFSWTVYSXFyWjF5d3JOMXQ4WDBnSkFhM0hKX2hlRHdLbmw4enpSZUZjS09rMHh3X3A3Z1VmOFBYU2ZuTGUx?oc=5",
+            "title": "Palantir Profit Soars as U.S. Commercial Revenue Overtakes Government Business - WSJ",
+            "date": "2026-11-03"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wdkIzdGt1UWFvU0E0ZUlmQWhkdG5GaWJvZVc4UDZYaHFnYU9yOWNkdU5xekxFTDJWTERpcDJSN2VIcWI0M01qYlBHSVRhU2FBaE1VOEU1VHJodFgtX2FhYm5IQjBnMkpDSWNlWktFWmlrdFRJSlHSAXtBVV95cUxQVzlMd0xTcFNwb2dGc3dTR1RLYzVWUV9qcGFmRV9TM19rVm9uLWY5OTBkVXRHVFhPa0REbko0dENhaDBNbHduU2pwN2lkT0p3Tll6N0ZPeEQ1emphekVOdlYxSHM4b0NUalZaZGZmM2J6aTVfcnJ4UHQycEU?oc=5",
-            "title": "Palantir reports booming U.S. commercial revenue growth, topping government for first time - CNBC",
-            "date": "2026-11-02"
+            "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQU0VfNkpxZHpZUWR6SGR6ZXcwNzR3emdHQ251V1k0Zy13TGxyOE9NRjlHOHdNZ1NRM18tNTQzNmFSZ1BuRWlxN1Y4SXhjOEJqVF93bG9DdTZ6eHVKMk1SOXIweWRIUTdsbWFmeUlsZVk3LWZJcTNnajFlN09VM3hTSXpRMXlldHZmMmJuUEluM0dnMjhHbUVzazAzaGdmdGV0REpianNYdF9QQ3hTMWdQRE5mWjFSMm5Qc19rVUFLMWJMeEQtR3puckVWZFhDRWNqblhyTG9SeVF1eGNDaEFkZklLdkxUbm40SjVvUFB1UkowN1pyb05GN3VlczVUWHNreFM1QnZCVEpPcWpyUEg0RDZiOFFzckJ5WGhlLQ?oc=5",
+            "title": "Palantir beats Q3 earnings estimates, stock falls over worries of slowing revenue growth - Yahoo Finance",
+            "date": "2026-11-03"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE9acGJ4ZnNpRGhDSXVvN1lpUWNyQTlJalVfQ25acTN3Q0JuTW9ydHFPb3paNUx4MEQxQUhpSnVfV0xwaEVvblo3NG8xOGtMZHlLdEs0Qi1iSGVhM1RYcVg4ZlhjU0VfYW9ReFk2cU1DdXVWMzVweElzQjkyN0ZZUFZjTDNaZmk4TF9jTnhGZDVDRnRuVWxaaUhxckxQTEJQYVJmTERxRFlGaFpNSGc?oc=5",
-            "title": "Poland signs contract with Palantir worth $300 mln over 5 years - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmaHVqdkxNZVdKWERyTmp6U1VTRHdub05tMHZSRHlrd0MwajF1aDdWeW5YT2JHMXpSeTR5a3RXcG1PeUQ4S244U2xLT1NYTlRaajVDb0RGN1FlTjJINk1QQmdrRzFRMVhpa2ZuNU1PbTR5cWVtcGVtVlIybw?oc=5",
+            "title": "Palantir Stock Tumbles as Wall Street Finds Problems in Big Earnings Beat - Barron's",
+            "date": "2026-11-03"
+          }
+        ],
+        "status": "review_required",
+        "checks": {
+          "publicNews": "observed",
+          "filingSubmitted": "unavailable",
+          "filingContent": "not_verified",
+          "financials": "not_connected",
+          "investorFlow": "not_connected",
+          "marketDaily": "not_applicable",
+          "valuation": "not_connected"
+        }
+      },
+      {
+        "code": "TSLA",
+        "name": "Tesla",
+        "market": "US",
+        "theme": "로봇·자율주행",
+        "newsStage": "news_signal",
+        "newsMatches": 7,
+        "officialStatus": "not_configured",
+        "filingCount": 0,
+        "marketDailyStatus": "not_applicable",
+        "turnoverRank": null,
+        "marketDataDate": null,
+        "legacyFlowStatus": "not_applicable",
+        "legacyFlowDate": null,
+        "sourceLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rRTRZdEQyQ0tYemI0R0tuYi04TWhxWEVoRGx6M3h3MWpWTzhRdnpvZTk4R2tSV09GX2dNS0p6ckxOMkpDd3NCbEViY1ZtOUNOU0JjejU5VjhoVTRIRjZ2SHBiOG0wbXY0NmVBUmFUTDFWZ01LSmZraHN4TdIBgAFBVV95cUxPdzZSSklMOG1fb1hCcUpGSmpyVDAxVlZuXzZ4ZDEwdkJhX2xoWXdVb1V5Vkp0b0tkekhaVHhoa2szSC0tejZ6aTYtb1JJUWo4aG90ZTN5UURiS19sMGhCUHFxZUdhdk9rd3JaN0xRVVk3OGZ0VkhZSjFDMU11dUJIVw?oc=5",
+            "title": "Tesla beats on earnings and sales even as auto revenue declines - CNBC",
+            "date": "2026-10-21"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUs2dGZKcXM0TldoNEJPdjNSbzVQMVB0UkpkTzhreFpwc2VuRjUteDZ2TzNtTGhNZDZkSEd4RTdFMzVsWkxpTWRDOTRzWVNpSlVXOVNkVlVYZU93ZzQ1aGVVUklHdUpLbWxuME1rWEU3WEFkUkgxa3E2TXkwdllpLVNPMjVKYVREV0NRVlFaRjJWQU1KMUxrX2hGRlZiZnJhQ3pLMlpTMk5XMDB5RWc?oc=5",
+            "title": "Italy gives green light to Tesla self-driving system ahead of EU approval - Reuters",
+            "date": "2026-11-20"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3Z3REp5RGw2dXhwWEtJNEw2dHh6OUNsX2thc0llSTdDR0kyWUtrVENkOHdJSVhEZThnaC1DdHNvblJXX3BjQWdRTVJfWlMtbUM2U0UwaXFqdmR0QXhwei1tX1VIX0dhZkVkLU1CaEVZQ0xJenZpLU54LTFjNEszT3pJYkREMzI3TjA4RWNPZ1oyQ0FXQXlhTE8ySFQ4bUpzS3h3?oc=5",
+            "title": "Tesla plans to acquire German manufacturing systems group EMAG - Reuters",
             "date": "2026-11-27"
           }
         ],
@@ -3417,7 +3979,7 @@
         "market": "US",
         "theme": "전력기기",
         "newsStage": "news_signal",
-        "newsMatches": 8,
+        "newsMatches": 7,
         "officialStatus": "not_configured",
         "filingCount": 0,
         "marketDailyStatus": "not_applicable",
@@ -3427,19 +3989,19 @@
         "legacyFlowDate": null,
         "sourceLinks": [
           {
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFIya25NanlSdXBFYmoydFIzU2NTSDVCaXFBWHFJN1FXaDhoUjBWeFZodkJzZzlRMWwzZHA4NDRhUGxxU202eFBrdnl1bXd1UUZYU0I5NHIyMXFjazJMdUZlTENzcm1EUmV2UUY1eURSZ21KN2E1d0E2QTBPc1JnMGE5Y0hTUjN3Y1BlYWNybDU1TGJoMk1uRkM4ZDlxWUJaMlFQX1JWeDlpaVlRNlJjbFB3VWlwUFVrUEtSLUpn?oc=5",
-            "title": "GE Vernova to Buy Grid-Equipment Manufacturer for $9 Billion as Energy Demand Grows - WSJ",
-            "date": "2026-10-28"
-          },
-          {
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXQzamUxcm13czNaMEZ4bnRoT2Q5Ykdnd2pGc0tFZW11MGpNaTAzdjl3OENOTU1uM2VoSVBHWE1Ud1ZkcXZwVTB1NFFmQklMSUdKUVpaNXB2c19WdmtoVHJCNjVORXR3cE1ibXVfQ3ZXc002ejBUX2ZhR0VHVmgzbktja29nTnZSNG5HNjVKb1ZlbmdTR3JPUjA5aUdlcW5NeU5nOF9ZbHdfVzZPVkxZbXd6SC1xZw?oc=5",
             "title": "GE Vernova in $9B deal to buy high-voltage manufacturer as gas turbine orders slow - Utility Dive",
             "date": "2026-10-29"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObF9CRlpMQ1Vnb3hHT19ZaXJ2UjFrOVdORXRNVEp6TnZSMjRlcFpKVllVdDNTYWQ2V3FpMnRLMlI0SEhmQmh3bDBrUHI0SEQtaFFiQ0tyTzVteFpWb19lMkZyaThLLS13UExxVG1EaVNaZGxEZHFJYXBDVUI4cVpNU3dGSGc3amJUcEFMdGlES3FFVl9IeHg0X3UtMEQtR25SYWtNTEFSS3pQRGNUZEE?oc=5",
-            "title": "GE Vernova boosts grid push with $9 billion Trench deal, lifts revenue forecast - Reuters",
-            "date": "2026-10-28"
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZV9nczZ1QmcwTGV2MWkxeVJvbzN3cTNHejMtVUFqNFFJY3ItVkhsR1pGZmU1cDZheVdDQlVQUXFUNG15YXdMdThpY09tbTVDNmJVLVhVMHRtNWZuVE1rbFM5T0s2S3JSdUx3X1JSakJoNVRsR05BbWRZUTdyZ3RnaFlhQ0liRVdLcUQxSFB0THJTYVBEU1dwdlhfNWNveHh4SnM5bnc3cXhiVUZNb2k2SnhCdw?oc=5",
+            "title": "GE Vernova to spend $34.5M expanding Louisiana transformer manufacturing capacity - Utility Dive",
+            "date": "2026-11-10"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnpiZDNtTHd6SzJzTXFHUmJ6RkFsMWxuZ2ZKRDFNRHB6SkpWa1RPbmdUZkM1MUUyck1XR1Fuamh2cnl4LVE5ekdUQWhUZkgxNHAyMFlPZENjTWxWM20yVFFGZlNhSnJyYlhwT21vNERQZUJfeE9hMElaZEV2cW1yZUZqbHAxSDJPSE54SnBnYUcwczA5SXZPajU2YUotZ0gxMlIxUk0xWTJzc3VxaFZrSzlTcngtZDNPYnNRYXF3NzJVaDRZQ1NR?oc=5",
+            "title": "GE Vernova-powered projects receive 2026 POWER Magazine Awards for advancements in energy efficiency and decarbonization - GE Vernova",
+            "date": "2026-10-05"
           }
         ],
         "status": "review_required",
@@ -3829,8 +4391,8 @@
     },
     "counts": {
       "observedThemes": 9,
-      "watchStocks": 18,
-      "reviewRequired": 18,
+      "watchStocks": 22,
+      "reviewRequired": 22,
       "confirmedLeaders": 0,
       "confirmedOneYearCandidates": 0,
       "verifiedRecommendations": 0
