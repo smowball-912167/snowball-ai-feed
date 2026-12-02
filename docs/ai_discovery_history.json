@@ -996,5 +996,36 @@
         "rank": 3
       }
     ]
+  },
+  {
+    "at": "2026-12-02T11:59:47Z",
+    "status": "ok",
+    "scanned": 48,
+    "completed": 48,
+    "newsSignals": 47,
+    "sourceObservations": {
+      "independent_blog": 40,
+      "broker_research": 0,
+      "professional_or_general_media": 289,
+      "corporate": 0,
+      "unknown": 0
+    },
+    "rankedThemesTop3": [
+      {
+        "theme": "AI·반도체",
+        "score": 10,
+        "rank": 1
+      },
+      {
+        "theme": "우주·방산",
+        "score": 10,
+        "rank": 2
+      },
+      {
+        "theme": "로봇·자율주행",
+        "score": 10,
+        "rank": 3
+      }
+    ]
   }
 ]
