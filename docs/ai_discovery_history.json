@@ -1368,5 +1368,36 @@
         "rank": 3
       }
     ]
+  },
+  {
+    "at": "2026-12-04T11:23:43Z",
+    "status": "ok",
+    "scanned": 48,
+    "completed": 48,
+    "newsSignals": 47,
+    "sourceObservations": {
+      "independent_blog": 50,
+      "broker_research": 0,
+      "professional_or_general_media": 279,
+      "corporate": 0,
+      "unknown": 0
+    },
+    "rankedThemesTop3": [
+      {
+        "theme": "AI·반도체",
+        "score": 10,
+        "rank": 1
+      },
+      {
+        "theme": "우주·방산",
+        "score": 10,
+        "rank": 2
+      },
+      {
+        "theme": "전력망·전력기기",
+        "score": 10,
+        "rank": 3
+      }
+    ]
   }
 ]
