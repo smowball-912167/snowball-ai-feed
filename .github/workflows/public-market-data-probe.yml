@@ -22,7 +22,7 @@ jobs:
           from pathlib import Path
 
           UA = "Mozilla/5.0 (compatible; SnowballPublicDataProbe/1.0)"
-          results = []
+          results = []\n          payloads = []
 
           def get(url):
               req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json,text/html,*/*"})
@@ -176,7 +176,7 @@ jobs:
                     "generatedAt":datetime.datetime.now(datetime.timezone.utc).isoformat(),
                     "networkContext":"GitHub Actions ubuntu-latest",
                     "paidApiCalls":0,"results":results}
-          Path("market_probe.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          Path("market_probe.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")\n          Path("market_probe_payloads.json").write_text(json.dumps({"generatedAt":report["generatedAt"],"payloads":payloads},ensure_ascii=False,indent=2),encoding="utf-8")
           with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
               f.write("# Public market data probe\\n\\n")
               f.write("| Provider | Market | HTTP | Bytes | Parsed data | Price | Change |\\n|---|---|---:|---:|---|---:|---:|\\n")
@@ -195,6 +195,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: public-market-data-probe
-          path: market_probe.json
+          path: |\n            market_probe.json\n            market_probe_payloads.json
           retention-days: 14
           if-no-files-found: warn
