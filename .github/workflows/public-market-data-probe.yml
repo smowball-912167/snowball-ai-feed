@@ -53,7 +53,7 @@ jobs:
                       quotes = (chart.get("indicators",{}).get("quote") or [{}])[0]
                       closes = quotes.get("close") or []
                       stamps = chart.get("timestamp") or []
-                      bars = [{"timestamp":stamps[i],"close":closes[i]} for i in range(min(len(stamps),len(closes))) if closes[i] is not None]
+                      bars = [{"timestamp":stamps[i],"date":datetime.datetime.fromtimestamp(stamps[i],datetime.timezone.utc).date().isoformat(),"close":closes[i]} for i in range(min(len(stamps),len(closes))) if closes[i] is not None]
                       item.update({"price":meta.get("regularMarketPrice"),
                                    "previousClose":meta.get("regularMarketPreviousClose") or meta.get("previousClose"),
                                    "chartPreviousClose":meta.get("chartPreviousClose"),
@@ -94,11 +94,47 @@ jobs:
               try:
                   data = json.loads(r["body"])
                   item["price"] = data.get("closePrice")
+                  item["lastClosePrice"] = data.get("lastClosePrice")
                   item["change"] = data.get("compareToPreviousClosePrice")
                   item["changeRate"] = data.get("fluctuationsRatio")
                   item["localTradedAt"] = data.get("localTradedAt")
                   item["marketStatus"] = data.get("marketStatus")
                   item["dataReceived"] = bool(item.get("price"))
+              except Exception as e:
+                  item["parseError"] = type(e).__name__ + ": " + str(e)[:140]
+                  item["dataReceived"] = False
+              results.append(item)
+
+          # Exact NAVER endpoints used by the app for stock quotes and theme daily candles.
+          stock_code = "005930"
+          for label, url in [
+              ("NAVER realtime polling", "https://polling.finance.naver.com/api/realtime?query=SERVICE_ITEM:"+stock_code),
+              ("NAVER stock basic fallback", "https://m.stock.naver.com/api/stock/"+stock_code+"/basic"),
+              ("NAVER stock daily chart", "https://api.stock.naver.com/chart/domestic/item/"+stock_code+"?periodType=dayCandle&startDateTime=20261104&endDateTime=20261209")
+          ]:
+              r = get(url)
+              item = {"provider":label,"market":"KR stock 005930","symbol":stock_code,"url":url,
+                      "http":r["http"],"contentType":r["content_type"],"bytes":r["bytes"],
+                      "elapsedMs":r["elapsed_ms"],"error":r["error"],
+                      "receivedAt":datetime.datetime.now(datetime.timezone.utc).isoformat()}
+              try:
+                  data = json.loads(r["body"])
+                  if label == "NAVER realtime polling":
+                      rows = data.get("result",{}).get("areas",[])
+                      quote = rows[0].get("datas",[{}])[0] if rows else {}
+                      item.update({"price":quote.get("nv"),"previousClose":quote.get("sv"),
+                                   "change":quote.get("cv"),"changeRate":quote.get("cr"),
+                                   "localTradedAt":quote.get("localTradedAt"),"dataReceived":bool(quote.get("nv"))})
+                  elif label == "NAVER stock basic fallback":
+                      item.update({"price":data.get("closePrice"),"previousClose":data.get("lastClosePrice"),
+                                   "change":data.get("compareToPreviousClosePrice"),
+                                   "changeRate":data.get("fluctuationsRatio"),
+                                   "localTradedAt":data.get("localTradedAt"),"dataReceived":bool(data.get("closePrice"))})
+                  else:
+                      rows = data if isinstance(data,list) else data.get("content",data.get("items",[]))
+                      item["rowCount"] = len(rows) if isinstance(rows,list) else None
+                      item["sample"] = rows[-2:] if isinstance(rows,list) else None
+                      item["dataReceived"] = bool(rows)
               except Exception as e:
                   item["parseError"] = type(e).__name__ + ": " + str(e)[:140]
                   item["dataReceived"] = False
