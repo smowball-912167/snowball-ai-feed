@@ -52,12 +52,16 @@ jobs:
                       meta = chart.get("meta") or {}
                       quotes = (chart.get("indicators",{}).get("quote") or [{}])[0]
                       closes = quotes.get("close") or []
+                      stamps = chart.get("timestamp") or []
+                      bars = [{"timestamp":stamps[i],"close":closes[i]} for i in range(min(len(stamps),len(closes))) if closes[i] is not None]
                       item.update({"price":meta.get("regularMarketPrice"),
                                    "previousClose":meta.get("regularMarketPreviousClose") or meta.get("previousClose"),
                                    "chartPreviousClose":meta.get("chartPreviousClose"),
                                    "regularMarketTime":meta.get("regularMarketTime"),
-                                   "lastDailyClose":next((v for v in reversed(closes) if v is not None),None),
-                                   "timestampCount":len(chart.get("timestamp") or [])})
+                                   "latestDailyClose":bars[-1] if bars else None,
+                                   "previousDailyClose":bars[-2] if len(bars)>1 else None,
+                                   "dailyBars":bars[-5:],
+                                   "timestampCount":len(stamps)})
               except Exception as e:
                   item["parseError"] = type(e).__name__ + ": " + str(e)[:140]
               item["dataReceived"] = bool(item.get("price") is not None or item.get("lastDailyClose") is not None)
@@ -78,6 +82,27 @@ jobs:
                               "priceText":price,"changeText":change,
                               "markerPresent":bool(price),"dataReceived":bool(price),
                               "receivedAt":datetime.datetime.now(datetime.timezone.utc).isoformat()})
+
+          # NAVER's public mobile JSON endpoint is probed separately from its desktop HTML page.
+          for market, code in [("KOSPI","KOSPI"),("KOSDAQ","KOSDAQ")]:
+              url = "https://m.stock.naver.com/api/index/" + code + "/basic"
+              r = get(url)
+              item = {"provider":"NAVER Finance Mobile API","market":market,"symbol":code,"url":url,
+                      "http":r["http"],"contentType":r["content_type"],"bytes":r["bytes"],
+                      "elapsedMs":r["elapsed_ms"],"error":r["error"],
+                      "receivedAt":datetime.datetime.now(datetime.timezone.utc).isoformat()}
+              try:
+                  data = json.loads(r["body"])
+                  item["price"] = data.get("closePrice")
+                  item["change"] = data.get("compareToPreviousClosePrice")
+                  item["changeRate"] = data.get("fluctuationsRatio")
+                  item["localTradedAt"] = data.get("localTradedAt")
+                  item["marketStatus"] = data.get("marketStatus")
+                  item["dataReceived"] = bool(item.get("price"))
+              except Exception as e:
+                  item["parseError"] = type(e).__name__ + ": " + str(e)[:140]
+                  item["dataReceived"] = False
+              results.append(item)
 
           report = {"schema":"snowball.public_market_probe.v1",
                     "generatedAt":datetime.datetime.now(datetime.timezone.utc).isoformat(),
