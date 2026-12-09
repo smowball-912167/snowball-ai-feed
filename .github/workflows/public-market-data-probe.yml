@@ -105,6 +105,27 @@ jobs:
                   item["dataReceived"] = False
               results.append(item)
 
+          # Query2 cross-check: detect missing daily bars even when query1 returns HTTP 200.
+          for symbol, label in [("^KS11","KOSPI"),("^KQ11","KOSDAQ")]:
+              url = "https://query2.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(symbol) + "?range=10d&interval=1d&includePrePost=false"
+              r = get(url)
+              item = {"provider":"Yahoo Finance query2","market":label,"symbol":symbol,"url":url,
+                      "http":r["http"],"contentType":r["content_type"],"bytes":r["bytes"],
+                      "elapsedMs":r["elapsed_ms"],"error":r["error"],
+                      "receivedAt":datetime.datetime.now(datetime.timezone.utc).isoformat()}
+              try:
+                  chart = (json.loads(r["body"]).get("chart",{}).get("result") or [None])[0]
+                  if chart:
+                      q = (chart.get("indicators",{}).get("quote") or [{}])[0]
+                      stamps = chart.get("timestamp") or []
+                      closes = q.get("close") or []
+                      item["dailyBars"] = [{"date":datetime.datetime.fromtimestamp(stamps[i],datetime.timezone.utc).date().isoformat(),"close":closes[i]} for i in range(min(len(stamps),len(closes))) if closes[i] is not None]
+                      item["dataReceived"] = bool(item["dailyBars"])
+              except Exception as e:
+                  item["parseError"] = type(e).__name__ + ": " + str(e)[:140]
+                  item["dataReceived"] = False
+              results.append(item)
+
           # Exact NAVER endpoints used by the app for stock quotes and theme daily candles.
           stock_code = "005930"
           for label, url in [
@@ -131,9 +152,20 @@ jobs:
                                    "changeRate":data.get("fluctuationsRatio"),
                                    "localTradedAt":data.get("localTradedAt"),"dataReceived":bool(data.get("closePrice"))})
                   else:
-                      rows = data if isinstance(data,list) else data.get("content",data.get("items",[]))
-                      item["rowCount"] = len(rows) if isinstance(rows,list) else None
-                      item["sample"] = rows[-2:] if isinstance(rows,list) else None
+                      rows = []
+                      def walk(node):
+                          if isinstance(node,list):
+                              for child in node: walk(child)
+                          elif isinstance(node,dict):
+                              date = str(node.get("localTradedAt") or node.get("localDateTime") or node.get("localDate") or node.get("tradeDate") or node.get("bizdate") or node.get("bizDate") or node.get("date") or "")
+                              close = node.get("closePrice",node.get("currentPrice",node.get("close",node.get("closingPrice"))))
+                              if date and close is not None: rows.append({"date":date,"close":close})
+                              for child in node.values():
+                                  if isinstance(child,(dict,list)): walk(child)
+                      walk(data)
+                      item["rowCount"] = len(rows)
+                      item["sample"] = rows[-3:]
+                      item["topLevelKeys"] = list(data.keys())[:20] if isinstance(data,dict) else None
                       item["dataReceived"] = bool(rows)
               except Exception as e:
                   item["parseError"] = type(e).__name__ + ": " + str(e)[:140]
