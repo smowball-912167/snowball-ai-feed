@@ -1,0 +1,89 @@
+name: SNOWBALL Gemini task research
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: read
+  issues: write
+  actions: read
+concurrency:
+  group: snowball-gemini-task-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  preflight:
+    if: ${{ github.event.repository.private == false && startsWith(github.event.issue.title, '[Gemini 조사]') && contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) }}
+    runs-on: ubuntu-latest
+    outputs:
+      valid: ${{ steps.check.outputs.valid }}
+    steps:
+      - name: Validate research task without calling Gemini
+        id: check
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python - <<'PY'
+          import os,sys
+          title=os.environ.get('ISSUE_TITLE','')
+          body=os.environ.get('ISSUE_BODY','')
+          if not title.startswith('[Gemini 조사]') or len(body.strip())<100 or len(body)>12000:
+              print('valid=false')
+              print('::error::Invalid Gemini research task')
+              sys.exit(1)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('valid=true\\n')
+          print('PASS: task payload validated; Gemini API was not called.')
+          print('approval_marker_present='+str('GEMINI_PAID_APPROVED: true' in body))
+          PY
+  gemini:
+    needs: preflight
+    if: ${{ needs.preflight.result == 'success' && needs.preflight.outputs.valid == 'true' && contains(github.event.issue.body, 'GEMINI_PAID_APPROVED: true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Call Gemini for approved research task
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TASK_TITLE: ${{ github.event.issue.title }}
+          TASK_BODY: ${{ github.event.issue.body }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPOSITORY: ${{ github.repository }}
+          GH_ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request,urllib.error,pathlib
+          key=os.environ.get('GEMINI_API_KEY','').strip()
+          model=os.environ.get('GEMINI_MODEL','').strip()
+          if not key or not model:
+              raise SystemExit('GEMINI_SECRET_OR_MODEL_NOT_CONFIGURED')
+          body=os.environ['TASK_BODY']
+          prompt='You are a research-only analyst for the SNOWBALL Android market intelligence app. Do not write or modify code. Research the task below using verifiable public and official sources. Separate confirmed facts from hypotheses. For every source provide publisher, exact URL, access date, data fields, update frequency, historical depth, licensing/cost constraints, and known limitations. Never fabricate endpoints or values. Return a concise Korean report with an executive summary, source matrix, validation steps, and unresolved gaps.\\n\\n'+body
+          url='https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent?key='+key
+          payload={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'temperature':0.2,'maxOutputTokens':8192}}
+          req=urllib.request.Request(url,data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'},method='POST')
+          try:
+              with urllib.request.urlopen(req,timeout=180) as res: data=json.loads(res.read())
+          except urllib.error.HTTPError as e:
+              raise SystemExit('GEMINI_HTTP_'+str(e.code)+': '+e.read(1200).decode('utf-8','replace'))
+          parts=data.get('candidates',[{}])[0].get('content',{}).get('parts',[])
+          report='\\n'.join(p.get('text','') for p in parts if p.get('text'))
+          if not report.strip(): raise SystemExit('GEMINI_EMPTY_RESPONSE')
+          pathlib.Path('GEMINI_RESEARCH_REPORT.md').write_text(report,encoding='utf-8')
+          usage=data.get('usageMetadata',{})
+          pathlib.Path('GEMINI_USAGE.json').write_text(json.dumps({'model':model,'usage':usage},ensure_ascii=False,indent=2),encoding='utf-8')
+          print('Gemini research completed; report and usage saved as artifacts.')
+          PY
+      - name: Upload research report and usage metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: snowball-gemini-research-${{ github.event.issue.number }}
+          path: |
+            GEMINI_RESEARCH_REPORT.md
+            GEMINI_USAGE.json
+          retention-days: 30
+      - name: Publish research artifact link
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const url='https://github.com/'+context.repo.owner+'/'+context.repo.repo+'/actions/runs/'+context.runId;
+            await github.rest.issues.createComment({owner:context.repo.owner,repo:context.repo.repo,issue_number:context.issue.number,body:'Gemini 조사 실행 완료. 보고서/사용량 메타데이터는 Actions artifact에서 확인하십시오.\\n'+url});
