@@ -18,7 +18,7 @@ jobs:
         shell: bash
         run: |
           python - <<'PY'
-          import datetime, html, json, os, re, time, urllib.error, urllib.request
+          import datetime, html, json, os, re, time, urllib.error, urllib.parse, urllib.request
           from pathlib import Path
 
           UA = "Mozilla/5.0 (compatible; SnowballPublicDataProbe/1.0)"
@@ -70,8 +70,8 @@ jobs:
               def extract(pattern):
                   m = re.search(pattern, body, re.S)
                   return html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else None
-              price = extract(r'id=["\\']now_value["\\'][^>]*>(.*?)</')
-              change = extract(r'id=["\\']change_value_and_rate["\\'][^>]*>(.*?)</')
+              price = extract(r'id=[^>]*now_value[^>]*>(.*?)</')
+              change = extract(r'id=[^>]*change_value_and_rate[^>]*>(.*?)</')
               results.append({"provider":"NAVER Finance","market":market,"symbol":code,"url":url,
                               "http":r["http"],"contentType":r["content_type"],"bytes":r["bytes"],
                               "elapsedMs":r["elapsed_ms"],"error":r["error"],
