@@ -1,4 +1,4 @@
-name: Hyean MTN connection readiness (no external API)
+name: Hyean MTN key and model metadata check (no generation)
 on:
   push:
     branches:
@@ -10,7 +10,7 @@ permissions:
 jobs:
   readiness:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 3
     steps:
       - name: Check configuration presence only (no key values, no API requests)
         env:
@@ -30,3 +30,29 @@ jobs:
             fi
           done
           echo 'READINESS ONLY: external API requests = 0'
+      - name: One read-only request per API (no video generation, no data saved)
+        if: ${{ github.run_attempt == 1 }}
+        env:
+          YT_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          MTN_GEMINI_KEY: ${{ secrets.HYEAN_MTN_GEMINI_API_KEY }}
+        run: |
+          set +x
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          def check(name,url,key,validator):
+              try:
+                  if not key:
+                      print(name + ': missing')
+                      return
+                  r=urllib.request.urlopen(urllib.request.Request(url,headers={'x-goog-api-key':key}),timeout=20)
+                  d=json.load(r)
+                  print(name + ': ' + ('confirmed' if validator(d) else 'unexpected metadata'))
+              except urllib.error.HTTPError as e:
+                  print(name + ': HTTP ' + str(e.code))
+              except Exception:
+                  print(name + ': network/response error')
+          channel='UClErHbdZKUnD1NyIUeQWvuQ'
+          check('YouTube official channel','https://www.googleapis.com/youtube/v3/channels?part=id&id='+channel,os.environ.get('YT_KEY'),lambda d:any(i.get('id')==channel for i in d.get('items',[])))
+          check('Gemini Flash-Lite model','https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite',os.environ.get('MTN_GEMINI_KEY'),lambda d:d.get('name')=='models/gemini-3.1-flash-lite' and 'generateContent' in d.get('supportedGenerationMethods',[]))
+          print('Video/text generation requests: 0; API response bodies not logged or saved')
+          PY
