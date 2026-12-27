@@ -30,40 +30,44 @@ jobs:
             fi
           done
           echo 'READINESS ONLY: external API requests = 0'
-      - name: Verify corrected YouTube secret (one read-only request)
+      - name: Check secret shape and canonical YouTube endpoint (read-only)
         if: ${{ github.run_attempt == 1 }}
         env:
           YT_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           MTN_GEMINI_KEY: ${{ secrets.HYEAN_MTN_GEMINI_API_KEY }}
+          PAID_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           set +x
           python3 - <<'PY'
-          import os, json, urllib.request, urllib.error, urllib.parse
-          def check(name,url,key,validator):
-              try:
-                  if not key:
-                      print(name + ': missing')
-                      return
-                  if name.startswith('YouTube'):
-                      url += '&' + urllib.parse.urlencode({'key':key})
-                      headers={}
-                  else:
-                      headers={'x-goog-api-key':key}
-                  r=urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=20)
-                  d=json.load(r)
-                  print(name + ': ' + ('confirmed' if validator(d) else 'unexpected metadata'))
-              except urllib.error.HTTPError as e:
-                  try:
-                      obj=json.load(e).get('error',{})
-                      known={'API_KEY_INVALID','API_KEY_SERVICE_BLOCKED','API_KEY_HTTP_REFERRER_BLOCKED','API_KEY_IP_ADDRESS_BLOCKED','API_KEY_ANDROID_APP_BLOCKED','API_KEY_IOS_APP_BLOCKED','SERVICE_DISABLED','PERMISSION_DENIED','INVALID_ARGUMENT','quotaExceeded','keyInvalid','accessNotConfigured','badRequest','required','forbidden','invalidParameter'}
-                      reason=next((x.get('reason') for x in obj.get('details',[])+obj.get('errors',[]) if isinstance(x,dict) and x.get('reason') in known),None)
-                      if reason is None and obj.get('status') in known: reason=obj['status']
-                  except Exception: reason=None
-                  print(name + ': HTTP ' + str(e.code) + (' '+reason if reason else ''))
-              except Exception:
-                  print(name + ': network/response error')
+          import os, re, json, urllib.request, urllib.error, urllib.parse
+          raw=os.environ.get('YT_KEY','')
+          key=raw.strip()
+          valid=bool(re.fullmatch(r'AIza[A-Za-z0-9_-]{35}',key))
+          duplicate=bool(key and key in {os.environ.get('MTN_GEMINI_KEY','').strip(),os.environ.get('PAID_GEMINI_KEY','').strip()})
+          print('YouTube key typical Google API format: '+('yes' if valid else 'no'))
+          print('Leading/trailing whitespace: '+('yes' if raw!=key else 'no'))
+          print('Matches a registered Gemini key: '+('yes' if duplicate else 'no'))
+          if not valid or duplicate:
+              print('API request skipped: check credential type')
+              raise SystemExit(0)
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
           channel='UClErHbdZKUnD1NyIUeQWvuQ'
-          check('YouTube official channel','https://www.googleapis.com/youtube/v3/channels?part=id&id='+channel,os.environ.get('YT_KEY'),lambda d:any(i.get('id')==channel for i in d.get('items',[])))
-          print('Gemini model metadata previously confirmed; not repeated')
-          print('Video/text generation requests: 0; API response bodies not logged or saved')
+          url='https://youtube.googleapis.com/youtube/v3/channels?'+urllib.parse.urlencode({'part':'id','id':channel})
+          try:
+              req=urllib.request.Request(url,headers={'x-goog-api-key':key,'Accept':'application/json'})
+              with urllib.request.build_opener(NoRedirect()).open(req,timeout=20) as r:
+                  obj=json.load(r)
+              print('YouTube canonical endpoint: '+('confirmed' if any(i.get('id')==channel for i in obj.get('items',[])) else 'unexpected metadata'))
+          except urllib.error.HTTPError as e:
+              try:
+                  obj=json.load(e).get('error',{})
+                  known={'API_KEY_INVALID','API_KEY_SERVICE_BLOCKED','API_KEY_HTTP_REFERRER_BLOCKED','API_KEY_IP_ADDRESS_BLOCKED','API_KEY_ANDROID_APP_BLOCKED','API_KEY_IOS_APP_BLOCKED','SERVICE_DISABLED','PERMISSION_DENIED','INVALID_ARGUMENT','UNAUTHENTICATED','quotaExceeded','keyInvalid','accessNotConfigured','badRequest','required','forbidden','invalidParameter','authError','loginRequired'}
+                  reasons=[x.get('reason') for x in obj.get('details',[])+obj.get('errors',[]) if isinstance(x,dict) and x.get('reason') in known]
+                  if obj.get('status') in known: reasons.append(obj['status'])
+              except Exception: reasons=[]
+              print('YouTube canonical endpoint: HTTP '+str(e.code)+' '+','.join(sorted(set(reasons))))
+          except Exception:
+              print('YouTube canonical endpoint: network/response error')
+          print('Video/text generation requests: 0; no key values or response bodies logged')
           PY
