@@ -1,0 +1,31 @@
+name: Hyean MTN connection readiness (no external API)
+on:
+  push:
+    branches:
+      - review/hyean-mtn-api-readiness-20261227
+    paths:
+      - .github/workflows/hyean-mtn-api-readiness.yml
+permissions:
+  contents: read
+jobs:
+  readiness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check configuration presence only (no key values, no API requests)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HYEAN_MTN_APPROVAL_JSON: ${{ secrets.HYEAN_MTN_APPROVAL_JSON }}
+          HYEAN_MTN_GEMINI_MODEL: ${{ vars.HYEAN_MTN_GEMINI_MODEL }}
+        shell: bash
+        run: |
+          set +x
+          for n in YOUTUBE_API_KEY GEMINI_API_KEY HYEAN_MTN_APPROVAL_JSON HYEAN_MTN_GEMINI_MODEL; do
+            if test -n "${!n}"; then
+              printf '%s configured\n' "$n"
+            else
+              printf '%s missing\n' "$n"
+            fi
+          done
+          echo 'READINESS ONLY: external API requests = 0'
