@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   readiness:
-    if: ${{ github.run_attempt == 1 && github.event.head_commit.message == 'One isolated MTN video test 2026-12-27' }}
+    if: ${{ github.run_attempt == 1 && github.event.head_commit.message == 'One isolated MTN video test next approved run' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -50,8 +50,13 @@ jobs:
               print('TEST BLOCKED: source/date/program mismatch');print('KST publication date and hour: '+date.strftime('%F %H'));raise SystemExit(1)
           print('Official video metadata: verified; KST publication '+date.strftime('%F %H:%M'))
           print('Public video duration: '+v.get('contentDetails',{}).get('duration','unknown'))
-          prompt='영상 화면에서 확인되는 사실만 한국어로 짧게 자기 말로 요약. 화면 문구를 그대로 옮기거나 음성/자막 전사하지 말 것. 주요 이슈 최대 8개, 제목과 핵심 1~3개 간결히, 경제 수치와 날짜는 정확히; 개별주가 제외, 주요 급등락은 종목명 및 등락률만. 화면에 없는 내용 추정 금지. 투자 권유 및 목표가 금지. 각 이슈 확인 시점 MM:SS. JSON만: {"issues":[{"title":"...","highlights":["..."],"items":["..."],"rows":[],"frameTime":"MM:SS"}],"sections":[{"time":"MM:SS-MM:SS","topic":"...","summary":"..."}]}.'
+          prompt='영상 화면에서 확인되는 사실만 한국어로 짧게 자기 말로 요약. 화면 문구를 그대로 옮기거나 음성/자막 전사하지 말 것. 주요 이슈 최대 8개, 제목과 핵심 1~3개 간결히, 경제 수치와 날짜는 정확히; 개별주가 제외, 주요 급등락은 종목명 및 등락률만. 화면에 없는 내용 추정 금지. 투자 권유 및 목표가 금지. 각 이슈 확인 시점 MM:SS. JSON만: {"issues":[{"title":"...","highlights":["..."],"items":["..."],"frameTime":"MM:SS"}],"sections":[{"time":"MM:SS-MM:SS","topic":"...","summary":"..."}]}.'
           body={'contents':[{'parts':[{'file_data':{'file_uri':'https://www.youtube.com/watch?v='+vid}},{'text':prompt}]}],'generationConfig':{'maxOutputTokens':3500,'temperature':0.2,'responseMimeType':'application/json'}}
+          scalar={'type':'STRING'}
+          strings={'type':'ARRAY','items':scalar}
+          item={'type':'OBJECT','properties':{'title':scalar,'highlights':strings,'items':strings,'frameTime':scalar},'required':['title','highlights','items','frameTime']}
+          section={'type':'OBJECT','properties':{'time':scalar,'topic':scalar,'summary':scalar},'required':['time','topic','summary']}
+          body['generationConfig']['responseSchema']={'type':'OBJECT','properties':{'issues':{'type':'ARRAY','items':item,'minItems':1,'maxItems':8},'sections':{'type':'ARRAY','items':section,'minItems':1,'maxItems':8}},'required':['issues','sections']}
           print('Gemini generation attempt: 1 (no retry, dedicated key only)',flush=True)
           try: d=request('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',k,body,120)
           except Exception as e: fail('Gemini generation',e)
@@ -61,12 +66,19 @@ jobs:
           try:
               t=''.join(x.get('text','') for x in c.get('content',{}).get('parts',[]) if not x.get('thought'))
               obj=json.loads(t); issues=obj['issues']; sections=obj['sections']
-              assert isinstance(issues,list) and 1<=len(issues)<=8 and isinstance(sections,list) and sections
+              if not isinstance(issues,list) or not 1<=len(issues)<=8: raise ValueError('issues_count')
+              if not isinstance(sections,list) or not sections: raise ValueError('sections_missing')
               for i in issues:
-                  assert isinstance(i.get('title'),str) and i['title'] and isinstance(i.get('highlights'),list) and isinstance(i.get('items'),list) and i.get('rows')==[] and re.fullmatch(r'\d{1,2}:\d{2}',i['frameTime'])
-              for s in sections: assert all(isinstance(s.get(f),str) and s[f] for f in ('time','topic','summary'))
-          except Exception:
-              print('Gemini response: invalid compact summary');raise SystemExit(1)
+                  if not isinstance(i.get('title'),str) or not i['title']: raise ValueError('title_missing')
+                  if not isinstance(i.get('highlights'),list) or not isinstance(i.get('items'),list): raise ValueError('items_shape')
+                  i['rows']=[]
+                  if not re.fullmatch(r'\d{1,2}:\d{2}',str(i.get('frameTime',''))): raise ValueError('frame_time')
+              for s in sections:
+                  if not all(isinstance(s.get(f),str) and s[f] for f in ('time','topic','summary')): raise ValueError('section_fields')
+          except Exception as e:
+              allowed={'issues_count','sections_missing','title_missing','items_shape','rows_not_empty','frame_time','section_fields'}
+              reason=str(e) if type(e) is ValueError and str(e) in allowed else 'parse_or_shape'
+              print('Gemini response: invalid compact summary; '+reason);raise SystemExit(1)
           print('Gemini response: valid JSON; issues='+str(len(issues))+'; sections='+str(len(sections)))
           usage=d.get('usageMetadata') or {}
           print('Token usage: input='+str(usage.get('promptTokenCount','unknown'))+'; output='+str(usage.get('candidatesTokenCount','unknown')))
@@ -79,3 +91,4 @@ jobs:
           print('ENCRYPTED_SUMMARY:'+base64.b64encode(enc).decode())
           print('No plaintext summary, raw response, video or secret published; no feed changes')
           PY
+
