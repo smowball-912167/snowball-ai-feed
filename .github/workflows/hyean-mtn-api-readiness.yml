@@ -30,7 +30,7 @@ jobs:
             fi
           done
           echo 'READINESS ONLY: external API requests = 0'
-      - name: Check secret shape and canonical YouTube endpoint (read-only)
+      - name: Confirm corrected YouTube credential and endpoint (read-only)
         if: ${{ github.run_attempt == 1 }}
         env:
           YT_KEY: ${{ secrets.YOUTUBE_API_KEY }}
