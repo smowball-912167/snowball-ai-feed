@@ -30,7 +30,7 @@ jobs:
             fi
           done
           echo 'READINESS ONLY: external API requests = 0'
-      - name: One read-only request per API (no video generation, no data saved)
+      - name: Verify corrected YouTube secret (one read-only request)
         if: ${{ github.run_attempt == 1 }}
         env:
           YT_KEY: ${{ secrets.YOUTUBE_API_KEY }}
