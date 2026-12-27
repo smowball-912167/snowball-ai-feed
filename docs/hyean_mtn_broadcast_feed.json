@@ -1,0 +1,15 @@
+{
+ "schema": "hyean-broadcast-feed/1",
+ "sourceId": "brief_mtn_invest_news7",
+ "outlet": "MTN",
+ "program": "투자뉴스7",
+ "generatedAt": null,
+ "status": "disabled",
+ "statusReason": "not_run",
+ "items": [],
+ "daily": {},
+ "collection": "automatic_official_youtube_screen_summary",
+ "rawTranscriptStored": false,
+ "videoStored": false,
+ "scoreImpact": false
+}
