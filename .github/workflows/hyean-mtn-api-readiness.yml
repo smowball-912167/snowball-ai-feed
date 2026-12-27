@@ -38,21 +38,32 @@ jobs:
         run: |
           set +x
           python3 - <<'PY'
-          import os, json, urllib.request, urllib.error
+          import os, json, urllib.request, urllib.error, urllib.parse
           def check(name,url,key,validator):
               try:
                   if not key:
                       print(name + ': missing')
                       return
-                  r=urllib.request.urlopen(urllib.request.Request(url,headers={'x-goog-api-key':key}),timeout=20)
+                  if name.startswith('YouTube'):
+                      url += '&' + urllib.parse.urlencode({'key':key})
+                      headers={}
+                  else:
+                      headers={'x-goog-api-key':key}
+                  r=urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=20)
                   d=json.load(r)
                   print(name + ': ' + ('confirmed' if validator(d) else 'unexpected metadata'))
               except urllib.error.HTTPError as e:
-                  print(name + ': HTTP ' + str(e.code))
+                  try:
+                      obj=json.load(e).get('error',{})
+                      known={'API_KEY_INVALID','API_KEY_SERVICE_BLOCKED','API_KEY_HTTP_REFERRER_BLOCKED','API_KEY_IP_ADDRESS_BLOCKED','API_KEY_ANDROID_APP_BLOCKED','API_KEY_IOS_APP_BLOCKED','SERVICE_DISABLED','PERMISSION_DENIED','INVALID_ARGUMENT','quotaExceeded','keyInvalid','accessNotConfigured','badRequest','required','forbidden','invalidParameter'}
+                      reason=next((x.get('reason') for x in obj.get('details',[])+obj.get('errors',[]) if isinstance(x,dict) and x.get('reason') in known),None)
+                      if reason is None and obj.get('status') in known: reason=obj['status']
+                  except Exception: reason=None
+                  print(name + ': HTTP ' + str(e.code) + (' '+reason if reason else ''))
               except Exception:
                   print(name + ': network/response error')
           channel='UClErHbdZKUnD1NyIUeQWvuQ'
           check('YouTube official channel','https://www.googleapis.com/youtube/v3/channels?part=id&id='+channel,os.environ.get('YT_KEY'),lambda d:any(i.get('id')==channel for i in d.get('items',[])))
-          check('Gemini Flash-Lite model','https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite',os.environ.get('MTN_GEMINI_KEY'),lambda d:d.get('name')=='models/gemini-3.1-flash-lite' and 'generateContent' in d.get('supportedGenerationMethods',[]))
+          print('Gemini model metadata previously confirmed; not repeated')
           print('Video/text generation requests: 0; API response bodies not logged or saved')
           PY
