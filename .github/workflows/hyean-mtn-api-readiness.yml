@@ -16,12 +16,13 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HYEAN_MTN_GEMINI_API_KEY: ${{ secrets.HYEAN_MTN_GEMINI_API_KEY }}
           HYEAN_MTN_APPROVAL_JSON: ${{ secrets.HYEAN_MTN_APPROVAL_JSON }}
           HYEAN_MTN_GEMINI_MODEL: ${{ vars.HYEAN_MTN_GEMINI_MODEL }}
         shell: bash
         run: |
           set +x
-          for n in YOUTUBE_API_KEY GEMINI_API_KEY HYEAN_MTN_APPROVAL_JSON HYEAN_MTN_GEMINI_MODEL; do
+          for n in YOUTUBE_API_KEY GEMINI_API_KEY HYEAN_MTN_GEMINI_API_KEY HYEAN_MTN_APPROVAL_JSON HYEAN_MTN_GEMINI_MODEL; do
             if test -n "${!n}"; then
               printf '%s configured\n' "$n"
             else
