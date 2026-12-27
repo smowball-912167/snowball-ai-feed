@@ -1,4 +1,4 @@
-name: Hyean MTN key and model metadata check (no generation)
+name: Hyean MTN isolated video probe (one free attempt)
 on:
   push:
     branches:
@@ -9,65 +9,73 @@ permissions:
   contents: read
 jobs:
   readiness:
+    if: ${{ github.run_attempt == 1 && github.event.head_commit.message == 'One isolated MTN video test 2026-12-27' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
-      - name: Check configuration presence only (no key values, no API requests)
-        env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          HYEAN_MTN_GEMINI_API_KEY: ${{ secrets.HYEAN_MTN_GEMINI_API_KEY }}
-          HYEAN_MTN_APPROVAL_JSON: ${{ secrets.HYEAN_MTN_APPROVAL_JSON }}
-          HYEAN_MTN_GEMINI_MODEL: ${{ vars.HYEAN_MTN_GEMINI_MODEL }}
-        shell: bash
-        run: |
-          set +x
-          for n in YOUTUBE_API_KEY GEMINI_API_KEY HYEAN_MTN_GEMINI_API_KEY HYEAN_MTN_APPROVAL_JSON HYEAN_MTN_GEMINI_MODEL; do
-            if test -n "${!n}"; then
-              printf '%s configured\n' "$n"
-            else
-              printf '%s missing\n' "$n"
-            fi
-          done
-          echo 'READINESS ONLY: external API requests = 0'
-      - name: Confirm corrected YouTube credential and endpoint (read-only)
-        if: ${{ github.run_attempt == 1 }}
+      - name: One isolated public-video analysis using dedicated free project
         env:
           YT_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           MTN_GEMINI_KEY: ${{ secrets.HYEAN_MTN_GEMINI_API_KEY }}
-          PAID_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OTHER_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           set +x
           python3 - <<'PY'
-          import os, re, json, urllib.request, urllib.error, urllib.parse
-          raw=os.environ.get('YT_KEY','')
-          key=raw.strip()
-          valid=bool(re.fullmatch(r'AIza[A-Za-z0-9_-]{35}',key))
-          duplicate=bool(key and key in {os.environ.get('MTN_GEMINI_KEY','').strip(),os.environ.get('PAID_GEMINI_KEY','').strip()})
-          print('YouTube key typical Google API format: '+('yes' if valid else 'no'))
-          print('Leading/trailing whitespace: '+('yes' if raw!=key else 'no'))
-          print('Matches a registered Gemini key: '+('yes' if duplicate else 'no'))
-          if not valid or duplicate:
-              print('API request skipped: check credential type')
-              raise SystemExit(0)
+          import os,re,json,urllib.request,urllib.error,urllib.parse,datetime,base64,tempfile,subprocess
+          from pathlib import Path
+          k=os.environ.get('MTN_GEMINI_KEY','').strip()
+          y=os.environ.get('YT_KEY','').strip()
+          p=os.environ.get('OTHER_GEMINI_KEY','').strip()
+          if not k or not y or not p or k in (y,p):
+              print('TEST BLOCKED: dedicated credentials not distinct'); raise SystemExit(1)
           class NoRedirect(urllib.request.HTTPRedirectHandler):
               def redirect_request(self,*args,**kwargs): return None
-          channel='UClErHbdZKUnD1NyIUeQWvuQ'
-          url='https://youtube.googleapis.com/youtube/v3/channels?'+urllib.parse.urlencode({'part':'id','id':channel})
+          opener=urllib.request.build_opener(NoRedirect())
+          def request(url,key,body=None,timeout=20):
+              h={'x-goog-api-key':key,'Accept':'application/json'}
+              if body is not None: h['Content-Type']='application/json'
+              req=urllib.request.Request(url,headers=h,data=None if body is None else json.dumps(body,ensure_ascii=False).encode())
+              with opener.open(req,timeout=timeout) as r:
+                  return json.loads(r.read(1000001))
+          def fail(label,e):
+              print(label+': HTTP '+str(e.code) if isinstance(e,urllib.error.HTTPError) else label+': network/parse error')
+              raise SystemExit(1)
+          vid='Q3ScslwCmME'
+          url='https://youtube.googleapis.com/youtube/v3/videos?'+urllib.parse.urlencode({'part':'snippet,status,contentDetails','id':vid})
+          try: v=request(url,y)['items'][0]
+          except Exception as e: fail('Video metadata',e)
+          s=v.get('snippet',{})
+          date=datetime.datetime.fromisoformat(s['publishedAt'].replace('Z','+00:00')).astimezone(datetime.timezone(datetime.timedelta(hours=9)))
+          if (s.get('channelId')!='UClErHbdZKUnD1NyIUeQWvuQ' or '투자뉴스7' not in s.get('title','') or '브리핑' not in s.get('title','') or v.get('status',{}).get('privacyStatus')!='public' or date.date().isoformat()!='2026-12-23'):
+              print('TEST BLOCKED: source/date/program mismatch');print('KST publication date and hour: '+date.strftime('%F %H'));raise SystemExit(1)
+          print('Official video metadata: verified; KST publication '+date.strftime('%F %H:%M'))
+          print('Public video duration: '+v.get('contentDetails',{}).get('duration','unknown'))
+          prompt='영상 화면에서 확인되는 사실만 한국어로 짧게 자기 말로 요약. 화면 문구를 그대로 옮기거나 음성/자막 전사하지 말 것. 주요 이슈 최대 8개, 제목과 핵심 1~3개 간결히, 경제 수치와 날짜는 정확히; 개별주가 제외, 주요 급등락은 종목명 및 등락률만. 화면에 없는 내용 추정 금지. 투자 권유 및 목표가 금지. 각 이슈 확인 시점 MM:SS. JSON만: {"issues":[{"title":"...","highlights":["..."],"items":["..."],"rows":[],"frameTime":"MM:SS"}],"sections":[{"time":"MM:SS-MM:SS","topic":"...","summary":"..."}]}.'
+          body={'contents':[{'parts':[{'file_data':{'file_uri':'https://www.youtube.com/watch?v='+vid}},{'text':prompt}]}],'generationConfig':{'maxOutputTokens':3500,'temperature':0.2,'responseMimeType':'application/json'}}
+          print('Gemini generation attempt: 1 (no retry, dedicated key only)',flush=True)
+          try: d=request('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',k,body,120)
+          except Exception as e: fail('Gemini generation',e)
+          c=(d.get('candidates') or [{}])[0]
+          if c.get('finishReason')!='STOP':
+              print('Gemini generation: no completed candidate');raise SystemExit(1)
           try:
-              req=urllib.request.Request(url,headers={'x-goog-api-key':key,'Accept':'application/json'})
-              with urllib.request.build_opener(NoRedirect()).open(req,timeout=20) as r:
-                  obj=json.load(r)
-              print('YouTube canonical endpoint: '+('confirmed' if any(i.get('id')==channel for i in obj.get('items',[])) else 'unexpected metadata'))
-          except urllib.error.HTTPError as e:
-              try:
-                  obj=json.load(e).get('error',{})
-                  known={'API_KEY_INVALID','API_KEY_SERVICE_BLOCKED','API_KEY_HTTP_REFERRER_BLOCKED','API_KEY_IP_ADDRESS_BLOCKED','API_KEY_ANDROID_APP_BLOCKED','API_KEY_IOS_APP_BLOCKED','SERVICE_DISABLED','PERMISSION_DENIED','INVALID_ARGUMENT','UNAUTHENTICATED','quotaExceeded','keyInvalid','accessNotConfigured','badRequest','required','forbidden','invalidParameter','authError','loginRequired'}
-                  reasons=[x.get('reason') for x in obj.get('details',[])+obj.get('errors',[]) if isinstance(x,dict) and x.get('reason') in known]
-                  if obj.get('status') in known: reasons.append(obj['status'])
-              except Exception: reasons=[]
-              print('YouTube canonical endpoint: HTTP '+str(e.code)+' '+','.join(sorted(set(reasons))))
+              t=''.join(x.get('text','') for x in c.get('content',{}).get('parts',[]) if not x.get('thought'))
+              obj=json.loads(t); issues=obj['issues']; sections=obj['sections']
+              assert isinstance(issues,list) and 1<=len(issues)<=8 and isinstance(sections,list) and sections
+              for i in issues:
+                  assert isinstance(i.get('title'),str) and i['title'] and isinstance(i.get('highlights'),list) and isinstance(i.get('items'),list) and i.get('rows')==[] and re.fullmatch(r'\d{1,2}:\d{2}',i['frameTime'])
+              for s in sections: assert all(isinstance(s.get(f),str) and s[f] for f in ('time','topic','summary'))
           except Exception:
-              print('YouTube canonical endpoint: network/response error')
-          print('Video/text generation requests: 0; no key values or response bodies logged')
+              print('Gemini response: invalid compact summary');raise SystemExit(1)
+          print('Gemini response: valid JSON; issues='+str(len(issues))+'; sections='+str(len(sections)))
+          usage=d.get('usageMetadata') or {}
+          print('Token usage: input='+str(usage.get('promptTokenCount','unknown'))+'; output='+str(usage.get('candidatesTokenCount','unknown')))
+          # Encrypt only the compact summary for local inspection, never the raw API response.
+          with tempfile.TemporaryDirectory() as td:
+              cert=Path(td)/'cert.pem'
+              cert.write_bytes(base64.b64decode('LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURKVENDQWcyZ0F3SUJBZ0lVUWF4b2ljdWZRczByVlBPZ3RtS3FVTkZQc0NRd0RRWUpLb1pJaHZjTkFRRUwKQlFBd0lqRWdNQjRHQTFVRUF3d1hTSGxsWVc0Z2NISnBkbUYwWlNCMFpYTjBJRzl1Ykhrd0hoY05Nall4TWpJMwpNVEUxTkRFM1doY05Nall4TWpJNU1URTFOREUzV2pBaU1TQXdIZ1lEVlFRRERCZEllV1ZoYmlCd2NtbDJZWFJsCklIUmxjM1FnYjI1c2VUQ0NBU0l3RFFZSktvWklodmNOQVFFQkJRQURnZ0VQQURDQ0FRb0NnZ0VCQU1wV0NCVGUKMnpROXhRS08rdFRHbGNGd0hmczJhL1JxQVQ2UW43ZXBPYUhoKzVMWGdyNUtpQ1ZmVklzczVzUERaNnZkOXFwNQpqNlhmWjEycG05a0t3b3kwQkhGcTIySm8zM2UvVXhXd2NFM2RUN1hZalZ1QUJrVlp4d1dxcmtnaVJwYTArVmNyCmJzSHBEMFRsOHNuVm1malRvRjVzVk5KeTl0MDBHcW1mZU11Q1Vhd2UzUGRTaHl0Ni9MaE9KWXp5d0NhVkJvSDEKRGlDTXloay9KRHdKbjhVcllkVWFFVi9pZmNIVGE2dDIra2M0ZkVHT3gwSm8wajdXeW83UmNjM21xRnJqVjcxegovWHdlcFo0aWNCSXlVc0N4cysrYjU0N0krUlhwckwxTHE4UGdRU3VVTmlpeWNUbXI5RTd2aWdCYkhKZk9IY1Z5CmU5NTJKeU5VZEtuVE8xVUNBd0VBQWFOVE1GRXdIUVlEVlIwT0JCWUVGSnc3MXVJcUdvbE1EaWlsZjVhc0ZKNEsKc3RadE1COEdBMVVkSXdRWU1CYUFGSnc3MXVJcUdvbE1EaWlsZjVhc0ZKNEtzdFp0TUE4R0ExVWRFd0VCL3dRRgpNQU1CQWY4d0RRWUpLb1pJaHZjTkFRRUxCUUFEZ2dFQkFKU2w2Mjg2NjdrUGFXVzJKWk5iWk5HZ1BtZXVvNlYxClI1SkhsWXQzZG9ObWpuS05FL3FLQUxyOE1MUDFaN1YxWEg3SkI2dUowbkZrNVhIWFplUXZOU2l6d0RJbk5PN08KZFdTb0EwMkJsUmsyM1d1V01UaHFXcTJsTkpJeGtJcEZ4TDYvN3lDOHhqS0tjam96R3NzVmJPZWJaaE5aZ0lWNwpibGlWNC94UEVTMTJsRnlFV2pkajBxRkNmdDhKdHNaVXJic2EzK256UW82SDAxZHdLYTQ0YVVvY2t2T0NaekpwCm9uRTZjK1BValNRYU5Hd2UwZ29oU204TnF0VEJJdTlPMDl4SGh0NE53Mi9lMkRRMVdrQmdqZG90NExpZlorQkkKME0vYjVoeVdVSmNlREJQeDhMWi9MZmJBYlRmb0d0UDRTU0JhOGM4aDJPdEhJcHltblM4clNVUT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo='))
+              payload=json.dumps({'issues':issues,'sections':sections},ensure_ascii=False).encode()
+              enc=subprocess.run(['openssl','cms','-encrypt','-binary','-aes256','-outform','DER',str(cert)],input=payload,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,check=True).stdout
+          print('ENCRYPTED_SUMMARY:'+base64.b64encode(enc).decode())
+          print('No plaintext summary, raw response, video or secret published; no feed changes')
           PY
