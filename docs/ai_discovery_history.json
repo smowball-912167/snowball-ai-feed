@@ -1,19 +1,5 @@
 [
   {
-    "at": "2026-11-16T12:35:01Z",
-    "status": "ok",
-    "scanned": 24,
-    "completed": 24,
-    "newsSignals": 24,
-    "sourceObservations": {
-      "independent_blog": 17,
-      "broker_research": 0,
-      "professional_or_general_media": 223,
-      "corporate": 0,
-      "unknown": 0
-    }
-  },
-  {
     "at": "2026-11-17T04:59:57Z",
     "status": "partial",
     "scanned": 24,
@@ -2706,6 +2692,37 @@
       },
       {
         "theme": "로봇·자율주행",
+        "score": 10,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "at": "2026-12-30T03:11:44Z",
+    "status": "ok",
+    "scanned": 48,
+    "completed": 48,
+    "newsSignals": 48,
+    "sourceObservations": {
+      "independent_blog": 51,
+      "broker_research": 0,
+      "professional_or_general_media": 299,
+      "corporate": 1,
+      "unknown": 0
+    },
+    "rankedThemesTop3": [
+      {
+        "theme": "AI·반도체",
+        "score": 10,
+        "rank": 1
+      },
+      {
+        "theme": "우주·방산",
+        "score": 10,
+        "rank": 2
+      },
+      {
+        "theme": "전력망·전력기기",
         "score": 10,
         "rank": 3
       }
