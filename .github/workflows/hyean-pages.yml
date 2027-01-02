@@ -54,29 +54,54 @@ jobs:
           if [ "$got" = "0" ]; then
             curl -fsS --max-time 30 "$FEED_URL" -o in/hyean_research_feed.json || { echo "BLOCKED nothing_to_publish"; exit 1; }
           fi
-          python3 - "$MODE" <<'PY'
-          import json, sys
+          python3 - "$MODE" "$FEED_URL" "$got" <<'PY'
+          import json, re, sys, urllib.request
           from datetime import datetime, timedelta, timezone
-          feed = json.load(open("in/hyean_research_feed.json", encoding="utf-8"))
+          mode, url, got = sys.argv[1:4]
+          def load(name):
+              with open("in/" + name, encoding="utf-8") as f:
+                  return json.load(f)
+          feed = load("hyean_research_feed.json")
           assert feed.get("schema") == "hyean-research-feed/1"
           now = datetime.now(timezone.utc)
           keys = ("id", "sourceId", "axis", "title", "url", "publishedAt", "publishedDate", "autoCollected", "apiRefreshedAt")
-          keep, gone = [], []
-          for item in feed.get("items") or []:
-              fresh = item.get("axis") != "themeYoutube"
-              if not fresh:
-                  try:
-                      fresh = now - datetime.fromisoformat(item["apiRefreshedAt"]) <= timedelta(days=28)
-                  except (KeyError, TypeError, ValueError):
-                      fresh = False
-              if fresh and sys.argv[1] != "clear":
-                  keep.append({k: item[k] for k in keys if k in item})
-              else:
-                  gone.append(item.get("id"))
-          out = {"schema": feed["schema"], "generatedAt": feed.get("generatedAt"), "status": feed.get("status"),
-                 "items": keep, "removed": sorted(set((feed.get("removed") or []) + [g for g in gone if g]))[-2000:]}
-          json.dump(out, open("site/hyean_research_feed.json", "w", encoding="utf-8"), ensure_ascii=False)
-          print("DEPLOY items=%d removed_now=%d" % (len(keep), len(gone)))
+          gone = []
+          def fresh(item):
+              if item.get("axis") == "analyst":
+                  return True
+              try:
+                  return now - datetime.fromisoformat(item["apiRefreshedAt"]) <= timedelta(days=28)
+              except (KeyError, TypeError, ValueError):
+                  return False
+          def keep(rows):
+              out = []
+              for item in rows or []:
+                  if mode != "clear" and fresh(item):
+                      out.append({k: item[k] for k in keys if k in item})
+                  else:
+                      gone.append(item.get("id"))
+              return out
+          def save(name, data):
+              with open("site/" + name, "w", encoding="utf-8") as f:
+                  json.dump(data, f, ensure_ascii=False)
+          head = {"schema": feed["schema"], "generatedAt": feed.get("generatedAt"), "status": feed.get("status")}
+          items, archive = keep(feed.get("items")), []
+          for entry in (feed.get("archive") or []) if mode != "clear" else []:
+              month = str(entry.get("month"))
+              if not re.match(r"^\d{4}-\d{2}$", month):
+                  continue
+              name = "hyean_research_archive_%s.json" % month
+              if got == "0":       # 비공개 쪽을 못 읽으면 지금 게시 중인 월별 파일을 다시 거른다
+                  with urllib.request.urlopen(url.rsplit("/", 1)[0] + "/" + name, timeout=30) as r:
+                      with open("in/" + name, "wb") as f:
+                          f.write(r.read())
+              rows = keep(load(name).get("items"))
+              if rows:
+                  save(name, dict(head, items=rows, removed=[]))
+                  archive.append({"month": month, "count": len(rows)})
+          save("hyean_research_feed.json", dict(head, items=items, archive=archive,
+               removed=sorted(set((feed.get("removed") or []) + [g for g in gone if g]))[-2000:]))
+          print("DEPLOY recent=%d archive_months=%d removed_now=%d" % (len(items), len(archive), len(gone)))
           PY
       - uses: actions/upload-pages-artifact@v3
         with:
